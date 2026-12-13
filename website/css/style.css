@@ -1234,9 +1234,9 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
   border: 1px solid var(--line-soft);
 }
 
-/* The full top bar (stations, Fragen, Ressourcen, 7 languages) needs about
-   1100px; below that it ran off the right edge, so use the menu button. */
-@media (max-width: 1120px) {
+/* The full top bar (stations, Fragen, Ressourcen, 8 languages) needs about
+   1150px; below that it ran off the right edge, so use the menu button. */
+@media (max-width: 1180px) {
   .nav-stations { display: none; }
   .nav-toggle { display: inline-flex; }
   .brand .brand-text { display: inline; }

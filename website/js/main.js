@@ -124,7 +124,8 @@
   var lang = (document.documentElement.getAttribute("lang") || "de").slice(0, 2);
   var CH_PREFIXES = {
     de: "kapitel-", en: "chapter-", es: "capitulo-",
-    pt: "capitulo-", fr: "chapitre-", it: "capitolo-", hi: "adhyay-"
+    pt: "capitulo-", fr: "chapitre-", it: "capitolo-", hi: "adhyay-",
+    da: "kapitel-"
   };
   var CH_PREFIX = CH_PREFIXES[lang] || CH_PREFIXES.de;
   var CH_RE = /(?:kapitel|chapter|capitulo|capitolo|chapitre|adhyay)-(\d)/;
@@ -171,6 +172,12 @@
       resumeDone: "आपने यात्रा पूरी कर ली — पड़ाव VI फिर से देखें",
       resumeContinue: "अपनी यात्रा जारी रखें · पड़ाव ",
       pill: 'जहाँ छोड़ा था वहीं से जारी रखें <span class="arrow">↓</span>'
+    },
+    da: {
+      completed: "✓ Gennemført",
+      resumeDone: "Du har gennemført rejsen — besøg station VI igen",
+      resumeContinue: "Fortsæt din rejse · Station ",
+      pill: 'Læs videre, hvor du slap <span class="arrow">↓</span>'
     }
   };
   var T = STR[lang] || STR.de;
@@ -248,15 +255,18 @@
     pt: "Estação {n} de VI",
     fr: "Étape {n} sur VI",
     it: "Tappa {n} di VI",
-    hi: "पड़ाव {n} / VI"
+    hi: "पड़ाव {n} / VI",
+    da: "Station {n} af VI"
   };
   var TOC_LABEL = {
     de: "In diesem Kapitel", en: "In this chapter", es: "En este capítulo",
-    pt: "Neste capítulo", fr: "Dans ce chapitre", it: "In questo capitolo", hi: "इस अध्याय में"
+    pt: "Neste capítulo", fr: "Dans ce chapitre", it: "In questo capitolo", hi: "इस अध्याय में",
+    da: "I dette kapitel"
   };
   var CHIP_LABEL = {
     de: "Deine Reise", en: "Your journey", es: "Tu viaje",
-    pt: "Sua viagem", fr: "Ton voyage", it: "Il tuo viaggio", hi: "आपकी यात्रा"
+    pt: "Sua viagem", fr: "Ton voyage", it: "Il tuo viaggio", hi: "आपकी यात्रा",
+    da: "Din rejse"
   };
   var CHIP_ARIA = {
     de: "{d} von 6 Stationen abgeschlossen — zur Übersicht",
@@ -265,7 +275,8 @@
     pt: "{d} de 6 estações concluídas — voltar à visão geral",
     fr: "{d} étapes sur 6 terminées — retour à la vue d’ensemble",
     it: "{d} di 6 tappe completate — torna alla panoramica",
-    hi: "6 में से {d} पड़ाव पूर्ण — अवलोकन पर जाएँ"
+    hi: "6 में से {d} पड़ाव पूर्ण — अवलोकन पर जाएँ",
+    da: "{d} af 6 stationer gennemført — tilbage til oversigten"
   };
 
   /* "Station III von VI" in the chapter meta line */
@@ -424,7 +435,8 @@
     pt: { open: "Abrir menu", close: "Fechar menu" },
     fr: { open: "Ouvrir le menu", close: "Fermer le menu" },
     it: { open: "Apri il menu", close: "Chiudi il menu" },
-    hi: { open: "मेनू खोलें", close: "मेनू बंद करें" }
+    hi: { open: "मेनू खोलें", close: "मेनू बंद करें" },
+    da: { open: "Åbn menu", close: "Luk menu" }
   };
   var ML = MENU_LABELS[lang] || MENU_LABELS.de;
 
@@ -545,7 +557,8 @@
     pt: "Ler o versículo {ref} em quran.com",
     fr: "Lire le verset {ref} sur quran.com",
     it: "Leggi il versetto {ref} su quran.com",
-    hi: "quran.com पर आयत {ref} पढ़ें"
+    hi: "quran.com पर आयत {ref} पढ़ें",
+    da: "Læs vers {ref} på quran.com"
   };
   var refLabel = REF_LABEL[lang] || REF_LABEL.de;
 
@@ -642,12 +655,15 @@
             group: "Controlli di lettura" },
       hi: { listen: "इस पड़ाव को सुनें", playing: "पढ़ा जा रहा है …", paused: "रुका हुआ",
             play: "चलाएँ", pauseA: "रोकें", resume: "जारी रखें", stop: "पढ़ना बंद करें",
-            group: "वाचन नियंत्रण" }
+            group: "वाचन नियंत्रण" },
+      da: { listen: "Lyt til denne station", playing: "Læser højt …", paused: "På pause",
+            play: "Afspil", pauseA: "Sæt på pause", resume: "Fortsæt", stop: "Stop oplæsningen",
+            group: "Styring af oplæsning" }
     };
     var S = TTS[lang] || TTS.de;
     var BCP = {
       de: "de-DE", en: "en-US", es: "es-ES",
-      pt: "pt-BR", fr: "fr-FR", it: "it-IT", hi: "hi-IN"
+      pt: "pt-BR", fr: "fr-FR", it: "it-IT", hi: "hi-IN", da: "da-DK"
     };
 
     var ICON_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
