@@ -1234,7 +1234,9 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
   border: 1px solid var(--line-soft);
 }
 
-@media (max-width: 720px) {
+/* The full top bar (stations, Fragen, Ressourcen, 7 languages) needs about
+   1100px; below that it ran off the right edge, so use the menu button. */
+@media (max-width: 1120px) {
   .nav-stations { display: none; }
   .nav-toggle { display: inline-flex; }
   .brand .brand-text { display: inline; }
@@ -1795,3 +1797,19 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
   margin: 0 0 0.9rem;
 }
 .verwandt + .weiter { margin-top: 2rem; }
+
+/* ---------- Hindi: no wide letter-spacing on labels ----------
+   Devanagari letters join into conjuncts (e.g. संक्षिप्त); wide
+   letter-spacing pulls them apart. Same idea as the Hindi rule in home.css. */
+html[lang="hi"] :is(
+  .chapter-eyebrow, .chapter-meta, .chapter-toc summary,
+  .kurzantwort strong, .faq-answer strong, .faq-group-label, .faq-group-go,
+  .faq-more a, .faq-time, .prose .verwandt .verwandt-tag, .analogy-tag,
+  .excerpt-tag, .fazit-tag, .q-note-tag, .next-eyebrow, .next-back, .btn,
+  .nav-label, .nav-link, .mobile-menu-link, .mobile-menu-kicker, .brand-text,
+  .footer-brand, .footer-nav a, .footer-legal a, .station-fragen h2,
+  .station-fragen-all, .section-kicker, .lc-tag, .station-eyebrow,
+  .station-go, .tts-label, .resume-link, .resource-lang
+) {
+  letter-spacing: 0.02em;
+}
