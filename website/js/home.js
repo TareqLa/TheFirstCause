@@ -6,7 +6,7 @@
 (function () {
   "use strict";
 
-  var root = document.getElementById("beispiele");
+  var root = document.querySelector(".examples");
   if (!root) return;
 
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -76,22 +76,25 @@
   function startTyper(panel) {
     var box = panel.querySelector(".sc-typer");
     if (!box || reduced) return;
-    var T = "IM ANFANG";
-    var A = "ABCDEFGHIJKLMNOPQRSTUVWXYZ ";
+    /* Target phrase and keyboard come from the HTML, so every language
+       can use its own 9-character phrase and alphabet. */
+    var T = box.getAttribute("data-target") || "IM ANFANG";
+    var A = box.getAttribute("data-keys") || "ABCDEFGHIJKLMNOPQRSTUVWXYZ ";
+    var locale = document.documentElement.lang || "de";
     var el = box.querySelector(".try");
     var n = box.querySelector(".n");
     var cnt = 0, cs = "", fail = false;
     typeT = setInterval(function () {
       if (fail) { cs = ""; fail = false; }
       var p = cs.length;
-      var c = Math.random() < 0.2 ? T[p] : A[Math.floor(Math.random() * 27)];
+      var c = Math.random() < 0.2 ? T[p] : A[Math.floor(Math.random() * A.length)];
       cs += c;
       var ok = 0;
       for (var k = 0; k < cs.length && cs[k] === T[k]; k++) ok++;
       el.innerHTML = "<b>" + cs.slice(0, ok) + "</b>" + cs.slice(ok);
       if (cs[p] !== T[p] || cs.length >= T.length) fail = true;
       cnt += 1 + Math.floor(Math.random() * 35);
-      n.textContent = cnt.toLocaleString("de-DE");
+      n.textContent = cnt.toLocaleString(locale);
     }, 150);
   }
 

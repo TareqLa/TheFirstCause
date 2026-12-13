@@ -326,6 +326,11 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
 .sc-typer .target { font-size: 1.3rem; letter-spacing: 0.16em; color: #e2bd6f; margin-bottom: 4px; }
 .sc-typer .try { font-size: 1.3rem; letter-spacing: 0.16em; min-height: 28px; white-space: pre; }
 .sc-typer .try b { color: #7ee2a8; font-weight: 400; }
+/* Devanagari breaks apart with letter-spacing (headline stroke, vowel signs) */
+html[lang="hi"] .sc-typer .target,
+html[lang="hi"] .sc-typer .try { letter-spacing: 0; font-family: var(--sans); }
+html[lang="hi"] .home-kicker,
+html[lang="hi"] .ex-hook-label { letter-spacing: 0.02em; font-size: 0.82rem; }
 .sc-typer .try::after { content: "▌"; color: #e2bd6f; animation: sc-blink 1s infinite; }
 @keyframes sc-blink { 50% { opacity: 0; } }
 .sc-typer .cnt {
@@ -423,7 +428,7 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
 @keyframes sc-pass { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
 
 /* ---------- Below the examples: keep old sections, slightly tighter ---------- */
-.home #reise { padding-top: clamp(3rem, 8vw, 5rem); }
+.home .journey { padding-top: clamp(3rem, 8vw, 5rem); }
 
 /* ---------- Reduced motion: no animation, all text visible ---------- */
 @media (prefers-reduced-motion: reduce) {

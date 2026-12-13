@@ -2,9 +2,10 @@
 <html lang="hi">
 <head>
   <meta charset="UTF-8">
+  <script>document.documentElement.className += " js";</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>प्रथम कारण — क्या कोई सृष्टिकर्ता है? हर चीज़ की शुरुआत की ओर यात्रा</title>
-  <meta name="description" content="क्या ईश्वर है? क्या कोई सृष्टिकर्ता मौजूद है? छह पड़ावों की एक तार्किक यात्रा: क्या कुछ भी शून्य से उत्पन्न हो सकता है? ब्रह्मांड के पीछे प्रथम कारण क्या है? तर्कों की शृंखला का कदम दर कदम अनुसरण करें।">
+  <meta name="description" content="क्या कोई सृष्टिकर्ता है? पाँच उदाहरण, एक उत्तर – और छह पड़ावों में प्रथम कारण तक एक तार्किक यात्रा।">
   <link rel="canonical" href="https://whygodexists.org/hi/">
   <link rel="alternate" hreflang="de" href="https://whygodexists.org/">
   <link rel="alternate" hreflang="en" href="https://whygodexists.org/en/">
@@ -44,12 +45,14 @@
   </script>
   <link rel="stylesheet" href="../css/fonts.css">
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/home.css">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 </head>
-<body>
-  <a class="skip-link" href="#prastavana">सामग्री पर जाएँ</a>
+<body class="home">
+  <a class="skip-link" href="#udaharan">सामग्री पर जाएँ</a>
 
   <div class="progress-track"><span></span></div>
+  <div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
 
   <nav class="topnav">
     <a class="brand" href="index.html"><span class="brand-mark">✦</span> <span class="brand-text">प्रथम कारण</span></a>
@@ -75,55 +78,128 @@
     </div>
   </nav>
 
-  <!-- ============ HERO ============ -->
-  <header class="hero">
-    <canvas id="stars" aria-hidden="true" role="presentation"></canvas>
-    <p class="hero-kicker">छह पड़ावों की एक यात्रा</p>
-    <h1>हर चीज़ की शुरुआत की ओर यात्रा</h1>
-    <p class="hero-sub">क्या हो अगर आपके हाथों में ऐसे अकाट्य प्रमाण हों कि ब्रह्मांड का एक सृष्टिकर्ता होना ही चाहिए?</p>
-    <div class="hero-cta">
-      <a class="btn" href="#prastavana">यात्रा शुरू करें <span class="arrow">→</span></a>
-    </div>
+  <!-- ============ HEADING ============ -->
+  <header class="home-head">
+    <p class="home-kicker">क्या कोई सृष्टिकर्ता है?</p>
+    <h1>एक उदाहरण चुनिए। उत्तर हमेशा एक ही है।</h1>
     <div class="resume-banner" id="resumeBanner" hidden></div>
-    <span class="scroll-cue">↓</span>
   </header>
 
-  <!-- ============ प्रस्तावना ============ -->
-  <section class="section" id="prastavana">
-    <div class="section-inner">
-      <p class="section-kicker reveal">प्रस्तावना</p>
-      <h2 class="section-title reveal">यात्रा शुरू होने से पहले</h2>
-      <div class="ornament reveal"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
-
-      <div class="prose">
-        <p class="lead reveal">क्या हो अगर आपके हाथों में ऐसे अकाट्य प्रमाण हों कि ब्रह्मांड का एक सृष्टिकर्ता होना ही चाहिए? न कोई अंदरूनी एहसास, न कोई अटकलें और न कोई संदेह। एक तार्किक रूप से अनिवार्य निष्कर्ष।</p>
-        <p class="reveal">यह वेबसाइट आपको कदम दर कदम तर्कों की एक तार्किक शृंखला से गुज़ारती है, जो दिखाती है:</p>
-        <ul class="reveal">
-          <li>ब्रह्मांड स्वयं को उत्पन्न नहीं कर सकता।</li>
-          <li>वह अनादि काल से अस्तित्व में नहीं रह सकता।</li>
-          <li>और वह शून्य से उत्पन्न नहीं हो सकता।</li>
-        </ul>
-        <p class="reveal">ब्रह्मांड और जीवन की उत्पत्ति के लिए एकमात्र तार्किक निष्कर्ष एक सर्वशक्तिमान सृष्टिकर्ता है। न संयोग और न ही कोई चेतनाहीन शक्ति इसके लिए ज़िम्मेदार हो सकती है।</p>
-        <p class="reveal">तर्कों की यह शृंखला तर्कशास्त्र की अनिवार्य सच्चाइयों पर आधारित है। ये मानव या मशीनी प्रगति से स्वतंत्र रूप से मान्य हैं। क्योंकि एक तार्किक असंभवता हमेशा के लिए असंभव रहती है, ठीक वैसे ही जैसे 2&nbsp;+&nbsp;2 कभी 5 नहीं होगा।</p>
+  <main>
+    <!-- ============ EXAMPLES ============ -->
+    <section class="examples" id="udaharan" aria-label="उदाहरण">
+      <div class="ex-tabs" role="tablist" aria-label="उदाहरण">
+        <button type="button" class="ex-tab" role="tab" id="tab-affe" aria-controls="ex-affe" aria-selected="true" tabindex="0"><span aria-hidden="true">🧬</span> बंदर और डीएनए</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-haus" aria-controls="ex-haus" aria-selected="false" tabindex="-1"><span aria-hidden="true">🏠</span> घर</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-uhr" aria-controls="ex-uhr" aria-selected="false" tabindex="-1"><span aria-hidden="true">🔋</span> घड़ी</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-kaffee" aria-controls="ex-kaffee" aria-selected="false" tabindex="-1"><span aria-hidden="true">☕</span> कॉफ़ी</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-buch" aria-controls="ex-buch" aria-selected="false" tabindex="-1"><span aria-hidden="true">📖</span> उधार की किताब</button>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ प्रमाणों की शृंखला ============ -->
-  <section class="section" id="pramaan-shrinkhala" aria-label="तर्कों की तार्किक शृंखला">
-    <div class="section-inner">
-      <p class="section-kicker reveal">प्रमाणों की शृंखला</p>
-      <h2 class="section-title reveal">शून्य से प्रथम कारण तक — कदम दर कदम</h2>
-      <ol class="logic-chain">
-        <li class="reveal"><span class="lc-tag">पूर्वधारणा 1</span><span class="lc-text">शून्य से कुछ भी उत्पन्न नहीं होता।</span></li>
-        <li class="reveal"><span class="lc-tag">पूर्वधारणा 2</span><span class="lc-text">ब्रह्मांड ने अस्तित्व में आना शुरू किया।</span></li>
-        <li class="reveal"><span class="lc-tag">पूर्वधारणा 3</span><span class="lc-text">वह स्वयं अपना कारण नहीं हो सकता, अनादि नहीं हो सकता और संयोग से उत्पन्न नहीं हो सकता।</span></li>
-        <li class="reveal lc-conclusion"><span class="lc-tag">निष्कर्ष</span><span class="lc-text">एक अनिवार्य, अपनी इच्छा से कार्य करने वाला प्रथम कारण मौजूद है।</span></li>
-        <li class="reveal"><span class="lc-tag">उसके गुण</span><span class="lc-text">अनादि-अनंत · सर्वशक्तिमान · सर्वज्ञ · एकमात्र।</span></li>
-        <li class="reveal lc-question"><span class="lc-tag">प्रश्न</span><span class="lc-text">कौन-सा संदेश ठीक इसी कारण का वर्णन करता है?</span></li>
-      </ol>
-    </div>
-  </section>
+      <div class="ex-story">
+      <article class="ex-panel" id="ex-affe" role="tabpanel" aria-labelledby="tab-affe" data-scene="typer">
+        <h2 class="ex-title">बंदर और डीएनए</h2>
+        <div class="ex-hook"><p class="ex-hook-label">आपसे एक प्रश्न</p><p class="ex-hook-q">क्या आप इसे संभव मानते हैं कि एक बंदर पूरी किताब लिख दे?</p></div>
+        <div class="ex-scene tall" aria-hidden="true"><div class="sc-typer" data-target="पहला कारण" data-keys="अआइईउऊऋएऐओऔकखगघङचछजझञटठडढणतथदधनपफबभमयरलवशषसहािीुूृेैोौंःँ् "><div class="row"><span>लक्ष्य</span><span>59 कुंजियाँ · बेतरतीब</span></div><div class="target">पहला कारण</div><div class="try">_</div><div class="cnt"><span>प्रयास<br><strong class="n">0</strong></span><span class="r">सफलता<br><strong class="hit">0</strong></span></div></div></div>
+        <p class="ex-line t rv">विचार-प्रयोग: कल्पना कीजिए कि एक बंदर टाइपराइटर के सामने बैठा है और बेतरतीब ढंग से कुंजियाँ दबा रहा है।</p>
+        <p class="ex-line q rv">क्या वह कभी केवल दो शब्द “पहला कारण” भी सही लिख पाएगा?</p>
+        <p class="ex-line fact rv">इन 9 चिह्नों (रिक्त स्थान सहित) के लिए 86 लाख अरब से भी अधिक संभावनाएँ हैं – और उनमें से केवल एक सही है। यदि वह हर सेकंड एक कुंजी दबाए, तब भी उसे औसतन 2 अरब वर्षों से भी अधिक समय लगेगा।</p>
+        <p class="ex-line q rv">और पूरी किताब?</p>
+        <p class="ex-line no rv">बिल्कुल नहीं।</p>
+        <p class="ex-line t rv">अब अपने ही शरीर में देखिए: हर कोशिका में आपका डीएनए है – लगभग 3 अरब अक्षरों की एक किताब, सभी सही क्रम में।</p>
+        <p class="ex-line t rv">और डीएनए केवल एक किताब नहीं है। यह एक निर्माण-योजना है: इसमें निर्देश हैं कि आपका दिल, आपकी आँखें और आपका मस्तिष्क कैसे बनते हैं, हर हिस्सा कहाँ जाता है और उसे कब बनना है।</p>
+        <p class="ex-line q rv">क्या आप गंभीरता से दावा करेंगे कि एक बंदर ऐसा कुछ लिख सकता है?</p>
+        <p class="ex-line no rv">बिल्कुल नहीं।</p>
+        <p class="ex-line t rv">और संयोग भी नहीं। यदि बंदर दो शब्द भी नहीं लिख पाता, तो यह किताब अपने आप कैसे बन सकती थी?</p>
+        <p class="ex-line t rv">और इससे कोई फ़र्क़ नहीं पड़ता कि कितने ब्रह्मांड हों या कितने अरब वर्ष बीत जाएँ: <b>संयोग कभी भी डीएनए, जीवन और जो कुछ भी मौजूद है, उसे उत्पन्न नहीं कर सकता था।</b></p>
+        <div class="ex-bam rv"><p class="s">यह स्पष्ट रूप से सिद्ध करता है:</p><p class="b">हर किताब को एक लेखक की ज़रूरत होती है। जीवन की किताब को भी।</p></div>
+        <div class="ex-after rv">
+          <a class="ex-btn ex-btn-main" href="adhyay-1.html">पूरी यात्रा शुरू करें →</a>
+          <a class="ex-btn ex-btn-alt" href="prashn.html">मेरा एक विशेष प्रश्न है</a>
+          <button type="button" class="ex-more">एक और उदाहरण →</button>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-haus" role="tabpanel" aria-labelledby="tab-haus" data-scene="house">
+        <h2 class="ex-title">घर</h2>
+        <div class="ex-hook"><p class="ex-hook-label">आपसे एक प्रश्न</p><p class="ex-hook-q">क्या आप इसे संभव मानते हैं कि कोई घर अपने आप बन जाए, बिना किसी के उसके हिस्से जोड़े?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-house">🏠</div><div class="sc-trees"><span>🌲</span><span>🌳</span><span>🌲</span><span>🌳</span><span>🌲</span></div></div>
+        <p class="ex-line t rv">विचार-प्रयोग: कल्पना कीजिए कि आप एक ऐसे जंगल से गुज़र रहे हैं जहाँ कभी कोई मनुष्य नहीं गया।</p>
+        <p class="ex-line t rv">अचानक आप एक तैयार घर के सामने खड़े हैं – दीवारों, खिड़कियों, छत और एक दरवाज़े के साथ।</p>
+        <p class="ex-line q rv">क्या आप विश्वास करेंगे कि यह घर अपने आप बन गया?</p>
+        <p class="ex-line no rv">बिल्कुल नहीं।</p>
+        <p class="ex-line t rv">आप तुरंत जान जाएँगे: किसी ने इसकी योजना बनाई और इसे बनाया। एक घर को एक निर्माता की ज़रूरत होती है।</p>
+        <p class="ex-line t rv">ब्रह्मांड किसी भी घर से अनंत गुना बड़ा है और कहीं अधिक सटीकता से बना है। तो फिर वह स्वयं को कैसे रच सकता था?</p>
+        <p class="ex-line q rv">क्या आप गंभीरता से दावा करेंगे कि अगर बस काफ़ी देर इंतज़ार किया जाए, तो एक घर अपने आप बन जाता है?</p>
+        <p class="ex-line no rv">बिल्कुल नहीं।</p>
+        <p class="ex-line t rv">फिर भी कुछ लोग ब्रह्मांड के बारे में ठीक यही दावा करते हैं। जबकि तारे, ग्रह और प्रकृति के नियम, जिनके अनुसार सब कुछ चलता है, एक-दूसरे के साथ इतनी सटीकता से तालमेल में हैं, जितना दुनिया का कोई निर्माता कभी नहीं कर सकता।</p>
+        <div class="ex-bam rv"><p class="s">यह स्पष्ट रूप से सिद्ध करता है:</p><p class="b">ब्रह्मांड को एक सृष्टिकर्ता की आवश्यकता है।</p></div>
+        <div class="ex-after rv">
+          <a class="ex-btn ex-btn-main" href="adhyay-1.html">पूरी यात्रा शुरू करें →</a>
+          <a class="ex-btn ex-btn-alt" href="prashn.html">मेरा एक विशेष प्रश्न है</a>
+          <button type="button" class="ex-more">एक और उदाहरण →</button>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-uhr" role="tabpanel" aria-labelledby="tab-uhr" data-scene="battery">
+        <h2 class="ex-title">घड़ी</h2>
+        <div class="ex-hook"><p class="ex-hook-label">आपसे एक प्रश्न</p><p class="ex-hook-q">क्या आप इसे संभव मानते हैं कि कोई घड़ी हमेशा चलती रहे और उसकी बैटरी कभी ख़त्म न हो?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-battery"><i></i></div></div>
+        <p class="ex-line t rv">विचार-प्रयोग: एक ऐसी घड़ी की कल्पना कीजिए जो ऐसी बैटरियों से चलती है जिन्हें चार्ज नहीं किया जा सकता।</p>
+        <p class="ex-line t rv">हर सेकंड वह अपनी ऊर्जा का थोड़ा-सा हिस्सा ख़र्च करती है।</p>
+        <p class="ex-line q rv">यदि यह घड़ी अनंत काल से चल रही होती – तो क्या बैटरी अब भी भरी होती?</p>
+        <p class="ex-line no rv">बिल्कुल नहीं। वह बहुत पहले ख़ाली हो चुकी होती।</p>
+        <p class="ex-line t rv">ब्रह्मांड के साथ भी ऐसा ही है: वह अपनी ऊर्जा ख़र्च करता है। फिर भी तारे अब भी चमकते हैं और आकाशगंगाएँ अब भी गतिमान हैं।</p>
+        <p class="ex-line t rv">और सरल ढंग से कहें: ब्रह्मांड अनादि नहीं हो सकता। उसकी एक शुरुआत थी – और किसी ने उसे चलाया।</p>
+        <p class="ex-line q rv">क्या आप गंभीरता से दावा करेंगे कि कोई घड़ी हमेशा चलती रहती है और उसकी बैटरी कभी ख़त्म नहीं होती?</p>
+        <p class="ex-line no rv">बिल्कुल नहीं।</p>
+        <p class="ex-line t rv">और ब्रह्मांड भी नहीं। यह तथ्य कि तारे आज भी चमकते हैं, दिखाता है: ब्रह्मांड की घड़ी किसी समय चालू की गई थी। <b>और जिसने उसे चालू किया, वह स्वयं उसका हिस्सा नहीं हो सकता।</b></p>
+        <div class="ex-bam rv"><p class="s">यह स्पष्ट रूप से सिद्ध करता है:</p><p class="b">ब्रह्मांड को एक सृष्टिकर्ता की आवश्यकता है।</p></div>
+        <div class="ex-after rv">
+          <a class="ex-btn ex-btn-main" href="adhyay-1.html">पूरी यात्रा शुरू करें →</a>
+          <a class="ex-btn ex-btn-alt" href="prashn.html">मेरा एक विशेष प्रश्न है</a>
+          <button type="button" class="ex-more">एक और उदाहरण →</button>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-kaffee" role="tabpanel" aria-labelledby="tab-kaffee" data-scene="cup">
+        <h2 class="ex-title">कॉफ़ी</h2>
+        <div class="ex-hook"><p class="ex-hook-label">आपसे एक प्रश्न</p><p class="ex-hook-q">क्या आप इसे संभव मानते हैं कि अनंत काल तक मेज़ पर रखी कॉफ़ी अब भी गर्म हो?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-cup">☕<div class="sc-steam"><i></i><i></i><i></i></div></div><div class="sc-therm"><i></i></div></div>
+        <p class="ex-line t rv">विचार-प्रयोग: कल्पना कीजिए कि आप गर्म कॉफ़ी का एक कप मेज़ पर रखते हैं।</p>
+        <p class="ex-line t rv">कुछ देर बाद वह कमरे के तापमान पर आ जाता है।</p>
+        <p class="ex-line q rv">क्या कॉफ़ी का वह कप, जो अनंत काल से मेज़ पर रखा है, अब भी गर्म हो सकता है?</p>
+        <p class="ex-line no rv">बिल्कुल नहीं।</p>
+        <p class="ex-line t rv">यदि ब्रह्मांड अनादि होता, तो बहुत पहले ही हर जगह उसका तापमान समान हो चुका होता। फिर भी तारे अब भी जल रहे हैं, जबकि अंतरिक्ष ठंडा है।</p>
+        <p class="ex-line t rv">यह फिर से पुष्टि करता है: ब्रह्मांड की एक शुरुआत थी। और जिसकी शुरुआत होती है, उसे एक कारण की ज़रूरत होती है।</p>
+        <p class="ex-line q rv">क्या आप गंभीरता से दावा करेंगे कि अनंत काल से मेज़ पर रखी कॉफ़ी से अब भी भाप उठ रही है?</p>
+        <p class="ex-line no rv">बिल्कुल नहीं।</p>
+        <p class="ex-line t rv">विज्ञान इसकी पुष्टि करता है: ब्रह्मांड गर्म अवस्था में शुरू हुआ और तब से ठंडा हो रहा है। उस शुरुआत का बचा हुआ विकिरण आज परम शून्य से केवल लगभग 2.7 डिग्री ऊपर मापा जाता है। <b>एक शुरुआत, जिसे मापा जा सकता है।</b></p>
+        <div class="ex-bam rv"><p class="s">यह स्पष्ट रूप से सिद्ध करता है:</p><p class="b">ब्रह्मांड को एक सृष्टिकर्ता की आवश्यकता है।</p></div>
+        <div class="ex-after rv">
+          <a class="ex-btn ex-btn-main" href="adhyay-1.html">पूरी यात्रा शुरू करें →</a>
+          <a class="ex-btn ex-btn-alt" href="prashn.html">मेरा एक विशेष प्रश्न है</a>
+          <button type="button" class="ex-more">एक और उदाहरण →</button>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-buch" role="tabpanel" aria-labelledby="tab-buch" data-scene="chain">
+        <h2 class="ex-title">उधार की किताब</h2>
+        <div class="ex-hook"><p class="ex-hook-label">आपसे एक प्रश्न</p><p class="ex-hook-q">क्या आप इसे संभव मानते हैं कि आपको एक ऐसी किताब मिल जाए, जो वास्तव में किसी के पास है ही नहीं?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-chain"><span>🙂</span><b>←</b><span style="animation-delay:.3s">🙂</span><b>←</b><span style="animation-delay:.6s">🙂</span><b>←</b><span style="animation-delay:.9s">🙂</span><b>←</b><span class="dots">…</span></div></div>
+        <p class="ex-line t rv">विचार-प्रयोग: कल्पना कीजिए कि आप अफ़्रीकी हाथियों पर एक किताब उधार लेना चाहते हैं।</p>
+        <p class="ex-line t rv">आपके मित्र के पास वह नहीं है। उसे पहले ख़ुद किसी से उधार लेनी होगी। और उस व्यक्ति को भी – और यह सिलसिला बिना अंत के चलता रहता है।</p>
+        <p class="ex-line q rv">क्या वह किताब कभी आपके हाथों में आएगी?</p>
+        <p class="ex-line no rv">बिल्कुल नहीं।</p>
+        <p class="ex-line t rv">केवल तभी, जब कोई ऐसा हो जिसके पास वह किताब वास्तव में हो, वह कभी आप तक पहुँच सकती है।</p>
+        <p class="ex-line t rv">और सरल ढंग से कहें: प्रथम कारण के बिना कारणों की कोई शृंखला नहीं होती – और इसलिए न ब्रह्मांड होता, न आप।</p>
+        <p class="ex-line q rv">क्या आप गंभीरता से दावा करेंगे कि किताब फिर भी आप तक पहुँच जाती है, सिर्फ़ इसलिए कि शृंखला अनंत रूप से लंबी है?</p>
+        <p class="ex-line no rv">बिल्कुल नहीं। एक अनंत शृंखला इसे आसान नहीं, बल्कि असंभव बना देती है।</p>
+        <p class="ex-line t rv">लेकिन किताब आपके हाथों में है: आप मौजूद हैं, दुनिया मौजूद है। <b>तो शुरुआत में कोई ऐसा होना चाहिए जिसने उसे उधार नहीं लिया – एक ऐसा कारण, जिसे स्वयं किसी कारण की ज़रूरत नहीं।</b></p>
+        <div class="ex-bam rv"><p class="s">यह स्पष्ट रूप से सिद्ध करता है:</p><p class="b">एक प्रथम कारण है: सृष्टिकर्ता।</p></div>
+        <div class="ex-after rv">
+          <a class="ex-btn ex-btn-main" href="adhyay-1.html">पूरी यात्रा शुरू करें →</a>
+          <a class="ex-btn ex-btn-alt" href="prashn.html">मेरा एक विशेष प्रश्न है</a>
+          <button type="button" class="ex-more">एक और उदाहरण →</button>
+        </div>
+      </article>
+      </div>
+    </section>
 
   <!-- ============ यात्रा का मानचित्र ============ -->
   <section class="section journey" id="yatra">
@@ -199,6 +275,47 @@
     </div>
   </section>
 
+  <!-- ============ प्रस्तावना ============ -->
+  <section class="section" id="prastavana">
+    <div class="section-inner">
+      <p class="section-kicker reveal">प्रस्तावना</p>
+      <h2 class="section-title reveal">यात्रा शुरू होने से पहले</h2>
+      <div class="ornament reveal"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
+
+      <div class="prose">
+        <p class="lead reveal">क्या हो अगर आपके हाथों में ऐसे अकाट्य प्रमाण हों कि ब्रह्मांड का एक सृष्टिकर्ता होना ही चाहिए? न कोई अंदरूनी एहसास, न कोई अटकलें और न कोई संदेह। एक तार्किक रूप से अनिवार्य निष्कर्ष।</p>
+        <p class="reveal">यह वेबसाइट आपको कदम दर कदम तर्कों की एक तार्किक शृंखला से गुज़ारती है, जो दिखाती है:</p>
+        <ul class="reveal">
+          <li>ब्रह्मांड स्वयं को उत्पन्न नहीं कर सकता।</li>
+          <li>वह अनादि काल से अस्तित्व में नहीं रह सकता।</li>
+          <li>और वह शून्य से उत्पन्न नहीं हो सकता।</li>
+        </ul>
+        <p class="reveal">ब्रह्मांड और जीवन की उत्पत्ति के लिए एकमात्र तार्किक निष्कर्ष एक सर्वशक्तिमान सृष्टिकर्ता है। न संयोग और न ही कोई चेतनाहीन शक्ति इसके लिए ज़िम्मेदार हो सकती है।</p>
+        <p class="reveal">तर्कों की यह शृंखला तर्कशास्त्र की अनिवार्य सच्चाइयों पर आधारित है। ये मानव या मशीनी प्रगति से स्वतंत्र रूप से मान्य हैं। क्योंकि एक तार्किक असंभवता हमेशा के लिए असंभव रहती है, ठीक वैसे ही जैसे 2&nbsp;+&nbsp;2 कभी 5 नहीं होगा।</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ प्रमाणों की शृंखला ============ -->
+  <section class="section" id="pramaan-shrinkhala" aria-label="तर्कों की तार्किक शृंखला">
+    <div class="section-inner">
+      <p class="section-kicker reveal">प्रमाणों की शृंखला</p>
+      <h2 class="section-title reveal">शून्य से प्रथम कारण तक — कदम दर कदम</h2>
+      <ol class="logic-chain">
+        <li class="reveal"><span class="lc-tag">पूर्वधारणा 1</span><span class="lc-text">शून्य से कुछ भी उत्पन्न नहीं होता।</span></li>
+        <li class="reveal"><span class="lc-tag">पूर्वधारणा 2</span><span class="lc-text">ब्रह्मांड ने अस्तित्व में आना शुरू किया।</span></li>
+        <li class="reveal"><span class="lc-tag">पूर्वधारणा 3</span><span class="lc-text">वह स्वयं अपना कारण नहीं हो सकता, अनादि नहीं हो सकता और संयोग से उत्पन्न नहीं हो सकता।</span></li>
+        <li class="reveal lc-conclusion"><span class="lc-tag">निष्कर्ष</span><span class="lc-text">एक अनिवार्य, अपनी इच्छा से कार्य करने वाला प्रथम कारण मौजूद है।</span></li>
+        <li class="reveal"><span class="lc-tag">उसके गुण</span><span class="lc-text">अनादि-अनंत · सर्वशक्तिमान · सर्वज्ञ · एकमात्र।</span></li>
+        <li class="reveal lc-question"><span class="lc-tag">प्रश्न</span><span class="lc-text">कौन-सा संदेश ठीक इसी कारण का वर्णन करता है?</span></li>
+      </ol>
+    </div>
+  </section>
+
+  </main>
+
+  <div class="ex-hint" id="scrollHint" aria-hidden="true">↓ नीचे स्क्रॉल करें</div>
+
   <footer>
     <p class="footer-brand">✦ प्रथम कारण</p>
     <p>हर चीज़ की शुरुआत की ओर यात्रा</p>
@@ -219,5 +336,6 @@
   </footer>
 
   <script src="../js/main.js"></script>
+  <script src="../js/home.js"></script>
 </body>
 </html>
