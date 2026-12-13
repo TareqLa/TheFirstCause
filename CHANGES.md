@@ -1,0 +1,118 @@
+# What changed on whygodexists.org (branch `homepage-beispiele`)
+
+This list is for you, Tarek. It covers everything done in Phases 1–6 of the guide: what is new, what was changed, and what you still have to do yourself.
+
+All site files are in `website/`. File names below are relative to `website/` unless they start with the repo root.
+
+Your six chapters (in all 7 languages) were not touched, with one exception you approved in Phase 4: the small box "Häufige Fragen zu dieser Station" at the end of each chapter. A check in Phase 6 confirmed this: all 42 chapter files are byte-for-byte the same as before Phase 1 once that box is taken out.
+
+---
+
+## Phase 1: new German homepage (commit `9fc48fd`)
+
+- **`index.html`** (changed): the homepage now starts with the short examples ("Wähle ein Beispiel. Die Antwort ist immer dieselbe.") with tabs, the scene animations, the gold conclusion box and the two buttons "Die ganze Reise beginnen →" and "Ich habe eine bestimmte Frage". The station overview and your Vorwort are still there, further down. All examples are in the HTML, so Google can read them.
+- **`css/home.css`** (new): the look of the new homepage (example tabs, scenes, starfield, reduced-motion rules).
+- **`js/home.js`** (new): tabs, "Noch ein Beispiel →", text that appears while you scroll, the typing monkey. With JavaScript off, all text is still there.
+
+## Phase 2: homepage in all languages (commit `d7d88af`)
+
+- **`en/index.html`, `es/index.html`, `pt/index.html`, `fr/index.html`, `it/index.html`, `hi/index.html`** (changed): the same example homepage in each language, reusing the wording of your existing chapter translations. Each language has its own 9-character monkey phrase with recalculated numbers (Hindi phrase as you chose it).
+- **`index.html`**, **`css/home.css`**, **`js/home.js`** (changed): small fixes so all 7 homepages share them.
+
+## Phase 3: German question pages (commit `bd17442`)
+
+- **13 new pages**, each answering one question in your words (about 70 % of the sentences are taken word for word from your chapters):
+  `frage-gibt-es-einen-schoepfer.html`, `frage-urknall-schoepfer.html`, `frage-unendliche-kette-von-ursachen.html`, `frage-quantenphysik-teilchen-aus-dem-nichts.html`, `frage-multiversum.html`, `frage-affe-schreibmaschine.html`, `frage-dna-zufall.html`, `frage-feinabstimmung-universum.html`, `frage-herausforderung-des-korans.html`, `frage-wurde-der-koran-veraendert.html`, `frage-wie-wird-man-muslim.html`, `frage-fuenf-saeulen-des-islams.html`, `frage-islam-freiheit.html`.
+- **8 existing question pages** (changed): each got a "Kurze Antwort" box at the top. Nothing else on them changed:
+  `frage-kann-etwas-aus-dem-nichts-entstehen.html`, `frage-hat-das-universum-sich-selbst-erschaffen.html`, `frage-koennte-eine-kraft-das-universum-erschaffen.html`, `frage-ist-alles-durch-zufall-entstanden.html`, `frage-wer-hat-gott-erschaffen.html`, `frage-koennte-es-mehrere-goetter-geben.html`, `frage-ist-der-koran-von-gott.html`, `frage-braucht-gott-unsere-anbetung.html`.
+- **`css/style.css`** (changed): styles for the question pages.
+- **`STYLE-NOTES.md`** (new, repo root, not uploaded): notes on your phrases, analogies and how you answer counterarguments. They were used to write the pages.
+
+## Phase 4: FAQ page, links between pages, sitemap (commit `38dfd72`)
+
+- **`fragen.html`** (changed): your heading and your 8 teasers stay. All 21 questions are now listed, grouped by station, each with its Kurze Antwort and "Weiterlesen →". One hidden FAQ block for Google (JSON-LD) repeats exactly the visible questions and answers.
+- **`kapitel-1.html` … `kapitel-6.html`** (changed): only the box "Häufige Fragen zu dieser Station" at the end, linking to that station's question pages.
+- **All 21 `frage-*.html` pages** (changed): a "Verwandte Fragen" block with 2 related questions and a link to their station.
+- **`css/style.css`** (changed): styles for the FAQ page and the boxes.
+
+## Phase 3 follow-ups (commit `b213efc`)
+
+- **The 9 older German question pages** (changed): a more compact title area, like the new ones.
+- **`it/domanda-una-forza-potrebbe-aver-creato-luniverso.html`** (renamed): the old file name had a typo ("lumiverso"). All links point to the new name.
+
+## Phase 5: question pages and FAQ in all languages (commit `36df1cd`)
+
+In each of the 6 languages: 13 new question pages, the Short-answer box and related questions on the 8 older question pages, the full FAQ page, and the question box at the end of each chapter. Questions are phrased the way people search for them in that language. Repeated sentences come word for word from your chapter translations.
+
+- **English (`en/`)**
+  - New: `question-is-there-a-creator.html`, `question-does-the-big-bang-prove-a-creator.html`, `question-infinite-chain-of-causes.html`, `question-quantum-physics-particles-from-nothing.html`, `question-multiverse.html`, `question-monkey-typewriter.html`, `question-dna-by-chance.html`, `question-fine-tuning-argument.html`, `question-challenge-of-the-quran.html`, `question-has-the-quran-been-changed.html`, `question-how-to-become-muslim.html`, `question-five-pillars-of-islam.html`, `question-does-islam-take-away-freedom.html`
+  - Changed: `questions.html`, `chapter-1.html` … `chapter-6.html` (box only), and the 8 older question pages (`question-can-something-come-from-nothing.html`, `question-did-the-universe-create-itself.html`, `question-could-a-force-have-created-the-universe.html`, `question-did-everything-arise-by-chance.html`, `question-who-created-god.html`, `question-could-there-be-multiple-gods.html`, `question-is-the-quran-from-god.html`, `question-does-god-need-our-worship.html`)
+- **Spanish (`es/`)**
+  - New: `pregunta-existe-un-creador.html`, `pregunta-demuestra-el-big-bang-un-creador.html`, `pregunta-cadena-infinita-de-causas.html`, `pregunta-fisica-cuantica-particulas-de-la-nada.html`, `pregunta-multiverso.html`, `pregunta-mono-maquina-de-escribir.html`, `pregunta-adn-por-azar.html`, `pregunta-argumento-del-ajuste-fino.html`, `pregunta-desafio-del-coran.html`, `pregunta-ha-sido-modificado-el-coran.html`, `pregunta-como-hacerse-musulman.html`, `pregunta-cinco-pilares-del-islam.html`, `pregunta-el-islam-quita-la-libertad.html`
+  - Changed: `preguntas.html`, `capitulo-1.html` … `capitulo-6.html` (box only), and the 8 older question pages (`pregunta-puede-algo-surgir-de-la-nada.html`, `pregunta-se-creo-el-universo-a-si-mismo.html`, `pregunta-pudo-una-fuerza-crear-el-universo.html`, `pregunta-surgio-todo-por-azar.html`, `pregunta-quien-creo-a-dios.html`, `pregunta-podria-haber-varios-dioses.html`, `pregunta-es-el-coran-de-dios.html`, `pregunta-necesita-dios-nuestra-adoracion.html`)
+- **Portuguese (`pt/`)**
+  - New: `pergunta-existe-um-criador.html`, `pergunta-o-big-bang-prova-um-criador.html`, `pergunta-cadeia-infinita-de-causas.html`, `pergunta-fisica-quantica-particulas-do-nada.html`, `pergunta-multiverso.html`, `pergunta-macaco-maquina-de-escrever.html`, `pergunta-dna-por-acaso.html`, `pergunta-argumento-do-ajuste-fino.html`, `pergunta-desafio-do-alcorao.html`, `pergunta-o-alcorao-foi-alterado.html`, `pergunta-como-se-tornar-muculmano.html`, `pergunta-cinco-pilares-do-isla.html`, `pergunta-o-isla-tira-a-liberdade.html`
+  - Changed: `perguntas.html`, `capitulo-1.html` … `capitulo-6.html` (box only), and the 8 older question pages (`pergunta-pode-algo-surgir-do-nada.html`, `pergunta-o-universo-criou-a-si-mesmo.html`, `pergunta-uma-forca-poderia-ter-criado-o-universo.html`, `pergunta-tudo-surgiu-por-acaso.html`, `pergunta-quem-criou-deus.html`, `pergunta-poderia-haver-varios-deuses.html`, `pergunta-o-alcorao-e-de-deus.html`, `pergunta-deus-precisa-da-nossa-adoracao.html`)
+- **French (`fr/`)**
+  - New: `question-existe-t-il-un-createur.html`, `question-le-big-bang-prouve-t-il-un-createur.html`, `question-chaine-infinie-de-causes.html`, `question-physique-quantique-particules-du-neant.html`, `question-multivers.html`, `question-singe-machine-a-ecrire.html`, `question-adn-par-hasard.html`, `question-argument-du-reglage-fin.html`, `question-defi-du-coran.html`, `question-le-coran-a-t-il-ete-modifie.html`, `question-comment-devenir-musulman.html`, `question-cinq-piliers-de-lislam.html`, `question-lislam-prive-t-il-de-liberte.html`
+  - Changed: `questions.html`, `chapitre-1.html` … `chapitre-6.html` (box only), and the 8 older question pages (`question-quelque-chose-peut-il-venir-du-neant.html`, `question-lunivers-sest-il-cree-lui-meme.html`, `question-une-force-a-t-elle-pu-creer-lunivers.html`, `question-tout-est-il-apparu-par-hasard.html`, `question-qui-a-cree-dieu.html`, `question-pourrait-il-y-avoir-plusieurs-dieux.html`, `question-le-coran-vient-il-de-dieu.html`, `question-dieu-a-t-il-besoin-de-notre-adoration.html`)
+- **Italian (`it/`)**
+  - New: `domanda-esiste-un-creatore.html`, `domanda-il-big-bang-dimostra-un-creatore.html`, `domanda-catena-infinita-di-cause.html`, `domanda-fisica-quantistica-particelle-dal-nulla.html`, `domanda-multiverso.html`, `domanda-scimmia-macchina-da-scrivere.html`, `domanda-dna-per-caso.html`, `domanda-argomento-della-regolazione-fine.html`, `domanda-sfida-del-corano.html`, `domanda-il-corano-e-stato-modificato.html`, `domanda-come-diventare-musulmano.html`, `domanda-cinque-pilastri-dellislam.html`, `domanda-lislam-toglie-la-liberta.html`
+  - Changed: `domande.html`, `capitolo-1.html` … `capitolo-6.html` (box only), and the 8 older question pages (`domanda-puo-qualcosa-nascere-dal-nulla.html`, `domanda-luniverso-ha-creato-se-stesso.html`, `domanda-una-forza-potrebbe-aver-creato-luniverso.html`, `domanda-tutto-e-nato-per-caso.html`, `domanda-chi-ha-creato-dio.html`, `domanda-potrebbero-esserci-piu-dei.html`, `domanda-il-corano-viene-da-dio.html`, `domanda-dio-ha-bisogno-della-nostra-adorazione.html`)
+- **Hindi (`hi/`)**
+  - New: `prashn-kya-koi-srishtikarta-hai.html`, `prashn-kya-big-bang-srishtikarta-ko-siddh-karta-hai.html`, `prashn-karanon-ki-anant-shrinkhala.html`, `prashn-quantum-bhautiki-shunya-se-kan.html`, `prashn-multiverse.html`, `prashn-bandar-aur-typewriter.html`, `prashn-kya-dna-sanyog-se-bana.html`, `prashn-sukshm-santulan-ka-tark.html`, `prashn-quran-ki-chunauti.html`, `prashn-kya-quran-badla-gaya.html`, `prashn-muslim-kaise-bane.html`, `prashn-islam-ke-paanch-stambh.html`, `prashn-kya-islam-azadi-chheenta-hai.html`
+  - Changed: `prashn.html`, `adhyay-1.html` … `adhyay-6.html` (box only), and the 8 older question pages (`prashn-kya-kuch-shunya-se-aa-sakta-hai.html`, `prashn-kya-brahmand-ne-khud-ko-banaya.html`, `prashn-kya-koi-shakti-brahmand-bana-sakti-thi.html`, `prashn-kya-sab-kuch-sanyog-se-hua.html`, `prashn-bhagwan-ko-kisne-banaya.html`, `prashn-kya-kai-bhagwan-ho-sakte-hain.html`, `prashn-kya-quran-allah-ki-taraf-se-hai.html`, `prashn-kya-bhagwan-ko-hamari-ibadat-ki-zaroorat-hai.html`)
+- **German**: all 21 `frage-*.html` pages (changed): only the language links in the page head and the language switcher, so each question page now links to its translations.
+- **`sitemap.xml`** (changed): now lists all 211 pages in all languages, each with its language versions. `robots.txt` already points to it.
+
+## Small fixes after Phases 1–5 (commit `eda4a20`)
+
+- **`css/style.css`** (changed): on Hindi pages, small labels (for example "संक्षिप्त उत्तर", the labels above titles, menu, buttons, footer) no longer have wide letter spacing. It used to split Hindi words into pieces ("सं क्षि प्त").
+- **Hindi spelling, 11 pages** (changed): the older Hindi question pages and the Hindi FAQ page now use your chapter spelling ईश्वर and क़ुरआन instead of भगवान and कुरान (69 places). The same goes for 4 link titles in the question box under Adhyay 4 and 5. Your chapter text was not touched. Page addresses (for example `prashn-bhagwan-ko-kisne-banaya.html`) stay the same.
+  Files: `hi/prashn.html`, `hi/prashn-bhagwan-ko-kisne-banaya.html`, `hi/prashn-kya-kai-bhagwan-ho-sakte-hain.html`, `hi/prashn-kya-quran-allah-ki-taraf-se-hai.html`, `hi/prashn-kya-bhagwan-ko-hamari-ibadat-ki-zaroorat-hai.html`, `hi/prashn-quran-ki-chunauti.html`, `hi/prashn-kya-quran-badla-gaya.html`, `hi/prashn-kya-koi-srishtikarta-hai.html`, `hi/prashn-kya-islam-azadi-chheenta-hai.html`, `hi/prashn-islam-ke-paanch-stambh.html`, `hi/prashn-karanon-ki-anant-shrinkhala.html`, `hi/adhyay-4.html`, `hi/adhyay-5.html` (box only).
+- **FAQ intro in all 7 languages** (changed): the intro said every answer is given "Wort für Wort", but the short answers on that page are summaries. As you chose, it now reads: "Zu jeder Frage liest du hier eine kurze Antwort, und mit einem Klick die ganze Antwort aus der Reise — mit einem Wegweiser, …". The subtitle and the Google description now say "Jede Antwort aus der Reise". The 6 translations got the same change.
+  Files: `fragen.html`, `en/questions.html`, `es/preguntas.html`, `pt/perguntas.html`, `fr/questions.html`, `it/domande.html`, `hi/prashn.html`.
+- **FAQ language links** (changed): `fragen.html`, `en/questions.html` and `es/preguntas.html` told Google only about the DE/EN/ES versions of the FAQ page. Now they name all 7 languages, like the other four.
+- **Homepage language links** (changed): `index.html`, `en/index.html`, `es/index.html` named the PT/FR/IT/HI homepages as `/xx/index.html` in the page head. Now they use `/xx/`, like the sitemap and the other homepages. The visible language switcher did not change.
+- **`pt/pergunta-o-universo-criou-a-si-mesmo.html`** (changed): typo "Tempo di leitura" → "Tempo de leitura".
+- **Top menu on tablets** (changed, in `css/style.css`; found during the final check): between 721 and about 1100 px wide (for example an iPad), the top bar was wider than the screen. "Ressourcen" and the DE … HI language links were cut off at the right and could not be reached. This was already so before Phase 1. Now the menu button (☰) is used up to 1120 px. It contains all stations, Fragen, Ressourcen and all 7 languages. On wider screens nothing changed.
+
+## Phase 6: final check and this file
+
+- **`CHANGES.md`** (new, repo root, not uploaded): this file.
+
+Results of the final check:
+
+- **Links:** all 214 pages, 8,612 links inside the site: 0 broken. Every page's own address (canonical) and its language links (hreflang) point to pages that exist, and every language version names the same set of translations (210 pages). All 211 addresses in `sitemap.xml` load. Every page in a language can be reached within 2 clicks from that language's homepage. 46 of 48 outside links work; see "Worth a look" below for the other two.
+- **Google data (JSON-LD):** all 162 blocks are valid. The FAQ block on every FAQ page matches the visible questions and answers exactly.
+- **Banned AI phrases** (from the guide, plus the same kind of phrases in ES/PT/FR/IT/HI): none in any text added since Phase 1 (24,649 new lines in 208 files).
+- **Chapters:** all 42 chapter files (6 chapters × 7 languages) are unchanged apart from the question box.
+- **Screen sizes:** every page (214) at 375, 768 and 1280 px: no sideways scrolling. Up close at all three widths: the homepage, `frage-urknall-schoepfer.html`, `en/question-is-there-a-creator.html` and `hi/prashn-kya-quran-allah-ki-taraf-se-hai.html`. Layout fine, no errors in the browser console, the menu button opens and closes.
+
+---
+
+## What you still have to do yourself
+
+1. **Fill in the `TODO Simon` comments.** They mark the two places where a source should be added. They are invisible on the page, so the site works without them. There are 14, two per language:
+   - Quran verse for the challenge ("Koranvers zur Herausforderung"): `frage-herausforderung-des-korans.html`, `en/question-challenge-of-the-quran.html`, `es/pregunta-desafio-del-coran.html`, `pt/pergunta-desafio-do-alcorao.html`, `fr/question-defi-du-coran.html`, `it/domanda-sfida-del-corano.html`, `hi/prashn-quran-ki-chunauti.html` (each at line 112)
+   - Early Quran manuscripts ("frühe Koranmanuskripte"): `frage-wurde-der-koran-veraendert.html`, `en/question-has-the-quran-been-changed.html`, `es/pregunta-ha-sido-modificado-el-coran.html`, `pt/pergunta-o-alcorao-foi-alterado.html`, `fr/question-le-coran-a-t-il-ete-modifie.html`, `it/domanda-il-corano-e-stato-modificato.html`, `hi/prashn-kya-quran-badla-gaya.html` (each at line 120)
+
+   Search the files for `TODO Simon` to find them.
+2. **Put it live.**
+   - Merge the branch `homepage-beispiele` into `main`.
+   - Upload the contents of the `website/` folder with FileZilla to IONOS, into `/public`. Overwrite the old files. Upload `css/` and `js/` too, otherwise the new pages look wrong.
+   - Don't upload `CHANGES.md`, `STYLE-NOTES.md`, `INDEXNOW-ANLEITUNG.txt` or `mockups/`; they are outside `website/`.
+3. **Submit the sitemap** `https://whygodexists.org/sitemap.xml`:
+   - in Google Search Console (Sitemaps → add the address → Submit);
+   - in Bing Webmaster Tools (Sitemaps → Submit sitemap). Bing feeds ChatGPT search.
+4. **Test 3 pages in Google's Rich Results Test** (https://search.google.com/test/rich-results), after the upload:
+   - `https://whygodexists.org/fragen.html`: the FAQ page (FAQPage with 21 questions);
+   - `https://whygodexists.org/frage-urknall-schoepfer.html`: a new question page (QAPage);
+   - `https://whygodexists.org/en/question-is-there-a-creator.html`: an English question page (QAPage).
+
+   The test should find the structured data with no errors. Google only shows FAQ-style results for some sites, so "valid" is the goal here, not a guaranteed rich result.
+
+## Worth a look (found during the check, not changed)
+
+- On `datenschutz.html`, the IONOS link `https://www.ionos.de/terms-gtc/terms-gtc/` currently gives a server error. IONOS may have moved that page. Since this is your legal text, I left it alone.
+- The homepages in all 7 languages describe the site to Google as `"@type": "Book"` (in the hidden JSON-LD block). This was already there before Phase 1. If you want Google not to treat it as a book, that line can be changed later.
