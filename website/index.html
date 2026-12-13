@@ -2,9 +2,10 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8">
+  <script>document.documentElement.className += " js";</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Die Erste Ursache — Gibt es einen Schöpfer? Die Reise zum Anfang von allem</title>
-  <meta name="description" content="Gibt es Gott? Existiert ein Schöpfer? Eine logische Reise in sechs Stationen: Kann etwas aus dem Nichts entstehen? Was ist die Erste Ursache hinter dem Universum? Folge der Argumentationskette Schritt für Schritt.">
+  <meta name="description" content="Gibt es einen Schöpfer? Fünf Beispiele, eine Antwort – und eine logische Reise in sechs Stationen zur Ersten Ursache des Universums.">
   <link rel="canonical" href="https://whygodexists.org/">
   <link rel="alternate" hreflang="de" href="https://whygodexists.org/">
   <link rel="alternate" hreflang="en" href="https://whygodexists.org/en/">
@@ -44,12 +45,14 @@
   </script>
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
-<body>
-  <a class="skip-link" href="#vorwort">Zum Inhalt springen</a>
+<body class="home">
+  <a class="skip-link" href="#beispiele">Zum Inhalt springen</a>
 
   <div class="progress-track"><span></span></div>
+  <div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
 
   <nav class="topnav">
     <a class="brand" href="index.html"><span class="brand-mark">✦</span> <span class="brand-text">Die Erste Ursache</span></a>
@@ -75,55 +78,128 @@
     </div>
   </nav>
 
-  <!-- ============ HERO ============ -->
-  <header class="hero">
-    <canvas id="stars" aria-hidden="true" role="presentation"></canvas>
-    <p class="hero-kicker">Eine Reise in sechs Stationen</p>
-    <h1>Die Reise zum Anfang von allem</h1>
-    <p class="hero-sub">Was wäre, wenn du unwiderlegbare Beweise in den Händen hältst, dass das Universum einen Schöpfer haben muss?</p>
-    <div class="hero-cta">
-      <a class="btn" href="#vorwort">Beginne die Reise <span class="arrow">→</span></a>
-    </div>
+  <!-- ============ KOPF ============ -->
+  <header class="home-head">
+    <p class="home-kicker">Gibt es einen Schöpfer?</p>
+    <h1>Wähle ein Beispiel. Die Antwort ist immer dieselbe.</h1>
     <div class="resume-banner" id="resumeBanner" hidden></div>
-    <span class="scroll-cue">↓</span>
   </header>
 
-  <!-- ============ VORWORT ============ -->
-  <section class="section" id="vorwort">
-    <div class="section-inner">
-      <p class="section-kicker reveal">Vorwort</p>
-      <h2 class="section-title reveal">Bevor die Reise beginnt</h2>
-      <div class="ornament reveal"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
-
-      <div class="prose">
-        <p class="lead reveal">Was wäre, wenn du unwiderlegbare Beweise in den Händen hältst, dass das Universum einen Schöpfer haben muss? Kein Bauchgefühl, keine Vermutungen und keine Zweifel. Eine logisch zwingende Schlussfolgerung.</p>
-        <p class="reveal">Diese Webseite führt dich Schritt für Schritt durch eine logische Argumentationskette, die zeigt:</p>
-        <ul class="reveal">
-          <li>Das Universum kann sich nicht selbst erschaffen haben.</li>
-          <li>Es kann nicht ewig existieren.</li>
-          <li>Und es kann nicht aus dem Nichts entstanden sein.</li>
-        </ul>
-        <p class="reveal">Die einzig logische Schlussfolgerung für das Universum und den Ursprung des Lebens ist ein allmächtiger Schöpfer. Weder Zufall noch eine geistlose Kraft können dafür verantwortlich sein.</p>
-        <p class="reveal">Die Argumentationskette gründet auf notwendigen Wahrheiten der Logik. Diese gelten unabhängig von menschlichem oder maschinellem Fortschritt. Denn eine logische Unmöglichkeit bleibt für immer unmöglich, so wie 2&nbsp;+&nbsp;2 niemals 5 ergeben wird.</p>
+  <main>
+    <!-- ============ BEISPIELE ============ -->
+    <section class="examples" id="beispiele" aria-label="Beispiele">
+      <div class="ex-tabs" role="tablist" aria-label="Beispiele">
+        <button type="button" class="ex-tab" role="tab" id="tab-affe" aria-controls="ex-affe" aria-selected="true" tabindex="0"><span aria-hidden="true">🧬</span> Affe &amp; DNA</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-haus" aria-controls="ex-haus" aria-selected="false" tabindex="-1"><span aria-hidden="true">🏠</span> Das Haus</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-uhr" aria-controls="ex-uhr" aria-selected="false" tabindex="-1"><span aria-hidden="true">🔋</span> Die Uhr</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-kaffee" aria-controls="ex-kaffee" aria-selected="false" tabindex="-1"><span aria-hidden="true">☕</span> Der Kaffee</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-buch" aria-controls="ex-buch" aria-selected="false" tabindex="-1"><span aria-hidden="true">📖</span> Das geliehene Buch</button>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ BEWEISKETTE ============ -->
-  <section class="section" id="beweiskette" aria-label="Die logische Argumentationskette">
-    <div class="section-inner">
-      <p class="section-kicker reveal">Die Beweiskette</p>
-      <h2 class="section-title reveal">Vom Nichts zur Ersten Ursache — Schritt für Schritt</h2>
-      <ol class="logic-chain">
-        <li class="reveal"><span class="lc-tag">Prämisse 1</span><span class="lc-text">Aus dem Nichts entsteht nichts.</span></li>
-        <li class="reveal"><span class="lc-tag">Prämisse 2</span><span class="lc-text">Das Universum begann zu existieren.</span></li>
-        <li class="reveal"><span class="lc-tag">Prämisse 3</span><span class="lc-text">Es kann sich nicht selbst verursacht haben, nicht ewig sein und nicht durch Zufall entstanden sein.</span></li>
-        <li class="reveal lc-conclusion"><span class="lc-tag">Schlussfolgerung</span><span class="lc-text">Es gibt eine notwendige, willentlich handelnde Erste Ursache.</span></li>
-        <li class="reveal"><span class="lc-tag">Ihre Eigenschaften</span><span class="lc-text">Ewig · allmächtig · allwissend · einzig.</span></li>
-        <li class="reveal lc-question"><span class="lc-tag">Die Frage</span><span class="lc-text">Welche Botschaft beschreibt genau diese Ursache?</span></li>
-      </ol>
-    </div>
-  </section>
+      <div class="ex-story">
+      <article class="ex-panel" id="ex-affe" role="tabpanel" aria-labelledby="tab-affe" data-scene="typer">
+        <h2 class="ex-title">Affe &amp; DNA</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Eine Frage an dich</p><p class="ex-hook-q">Hältst du es für möglich, dass ein Affe ein ganzes Buch schreibt?</p></div>
+        <div class="ex-scene tall" aria-hidden="true"><div class="sc-typer"><div class="row"><span>Ziel</span><span>27 Tasten · zufällig</span></div><div class="target">IM ANFANG</div><div class="try">_</div><div class="cnt"><span>Versuche<br><strong class="n">0</strong></span><span class="r">Treffer<br><strong class="hit">0</strong></span></div></div></div>
+        <p class="ex-line t rv">Gedankenexperiment: Stell dir vor, ein Affe sitzt vor einer Schreibmaschine und drückt wahllos auf die Tasten.</p>
+        <p class="ex-line q rv">Würde er jemals auch nur die zwei Wörter „IM ANFANG“ richtig schreiben?</p>
+        <p class="ex-line fact rv">Für diese 9 Zeichen gibt es über 7,6 Billionen Möglichkeiten – und nur eine davon ist richtig. Selbst wenn er jede Sekunde eine Taste drückt, bräuchte er im Durchschnitt über 2 Millionen Jahre.</p>
+        <p class="ex-line q rv">Und ein ganzes Buch?</p>
+        <p class="ex-line no rv">Selbstverständlich nicht.</p>
+        <p class="ex-line t rv">Nun schau in deinen eigenen Körper: In jeder Zelle steckt deine DNA – ein Buch mit rund 3 Milliarden Buchstaben, alle in der richtigen Reihenfolge.</p>
+        <p class="ex-line t rv">Und die DNA ist nicht einfach nur ein Buch. Sie ist ein Bauplan: Sie enthält die Anleitung, wie dein Herz, deine Augen und dein Gehirn gebaut werden, wo jedes Teil hingehört und wann es entstehen soll.</p>
+        <p class="ex-line q rv">Würdest du ernsthaft behaupten, dass ein Affe so etwas schreiben könnte?</p>
+        <p class="ex-line no rv">Selbstverständlich nicht.</p>
+        <p class="ex-line t rv">Und genauso wenig der Zufall. Wenn der Affe nicht einmal zwei Wörter schafft, wie sollte dieses Buch von selbst entstanden sein?</p>
+        <p class="ex-line t rv">Und es spielt keine Rolle, wie viele Universen es gäbe oder wie viele Milliarden Jahre vergehen würden: <b>Der Zufall hätte niemals die DNA, das Leben und alles, was existiert, hervorbringen können.</b></p>
+        <div class="ex-bam rv"><p class="s">Dies beweist eindeutig:</p><p class="b">Jedes Buch braucht einen Autor. Auch das Buch des Lebens.</p></div>
+        <div class="ex-after rv">
+          <a class="ex-btn ex-btn-main" href="kapitel-1.html">Die ganze Reise beginnen →</a>
+          <a class="ex-btn ex-btn-alt" href="fragen.html">Ich habe eine bestimmte Frage</a>
+          <button type="button" class="ex-more">Noch ein Beispiel →</button>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-haus" role="tabpanel" aria-labelledby="tab-haus" data-scene="house">
+        <h2 class="ex-title">Das Haus</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Eine Frage an dich</p><p class="ex-hook-q">Hältst du es für möglich, dass sich ein Haus selbst baut, ohne dass jemand die Teile zusammensetzt?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-house">🏠</div><div class="sc-trees"><span>🌲</span><span>🌳</span><span>🌲</span><span>🌳</span><span>🌲</span></div></div>
+        <p class="ex-line t rv">Gedankenexperiment: Stell dir vor, du gehst durch einen Wald, in dem noch nie ein Mensch war.</p>
+        <p class="ex-line t rv">Plötzlich stehst du vor einem fertigen Haus – mit Wänden, Fenstern, einem Dach und einer Tür.</p>
+        <p class="ex-line q rv">Würdest du glauben, dass sich dieses Haus selbst gebaut hat?</p>
+        <p class="ex-line no rv">Selbstverständlich nicht.</p>
+        <p class="ex-line t rv">Du wüsstest sofort: Jemand hat es geplant und gebaut. Ein Haus braucht einen Baumeister.</p>
+        <p class="ex-line t rv">Das Universum ist unendlich größer und genauer gebaut als jedes Haus. Wie könnte es sich dann selbst erschaffen haben?</p>
+        <p class="ex-line q rv">Würdest du ernsthaft behaupten, dass sich ein Haus von selbst gebaut hat, wenn man nur lange genug wartet?</p>
+        <p class="ex-line no rv">Selbstverständlich nicht.</p>
+        <p class="ex-line t rv">Und doch behaupten manche genau das vom Universum. Dabei sind die Sterne, die Planeten und die Naturgesetze, nach denen alles funktioniert, so genau aufeinander abgestimmt, wie es kein Baumeister der Welt je könnte.</p>
+        <div class="ex-bam rv"><p class="s">Dies beweist eindeutig:</p><p class="b">Das Universum braucht einen Schöpfer.</p></div>
+        <div class="ex-after rv">
+          <a class="ex-btn ex-btn-main" href="kapitel-1.html">Die ganze Reise beginnen →</a>
+          <a class="ex-btn ex-btn-alt" href="fragen.html">Ich habe eine bestimmte Frage</a>
+          <button type="button" class="ex-more">Noch ein Beispiel →</button>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-uhr" role="tabpanel" aria-labelledby="tab-uhr" data-scene="battery">
+        <h2 class="ex-title">Die Uhr</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Eine Frage an dich</p><p class="ex-hook-q">Hältst du es für möglich, dass eine Uhr ewig läuft, ohne dass ihre Batterie jemals leer wird?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-battery"><i></i></div></div>
+        <p class="ex-line t rv">Gedankenexperiment: Stell dir eine Uhr vor, die mit Batterien läuft, die man nicht aufladen kann.</p>
+        <p class="ex-line t rv">Mit jeder Sekunde verbraucht sie ein wenig von ihrer Energie.</p>
+        <p class="ex-line q rv">Wenn diese Uhr schon seit einer Ewigkeit laufen würde – wäre die Batterie dann noch voll?</p>
+        <p class="ex-line no rv">Selbstverständlich nicht. Sie wäre längst leer.</p>
+        <p class="ex-line t rv">Genauso ist es mit dem Universum: Es verbraucht seine Energie. Doch die Sterne leuchten noch, und die Galaxien bewegen sich noch.</p>
+        <p class="ex-line t rv">Einfacher ausgedrückt: Das Universum kann nicht ewig sein. Es hatte einen Anfang – und etwas hat es in Gang gesetzt.</p>
+        <p class="ex-line q rv">Würdest du ernsthaft behaupten, dass eine Uhr ewig läuft, ohne dass ihre Batterie jemals leer wird?</p>
+        <p class="ex-line no rv">Selbstverständlich nicht.</p>
+        <p class="ex-line t rv">Und genauso wenig das Universum. Dass die Sterne heute noch leuchten, zeigt: Die Uhr des Universums wurde irgendwann gestartet. <b>Und wer sie gestartet hat, kann nicht selbst ein Teil von ihr sein.</b></p>
+        <div class="ex-bam rv"><p class="s">Dies beweist eindeutig:</p><p class="b">Das Universum braucht einen Schöpfer.</p></div>
+        <div class="ex-after rv">
+          <a class="ex-btn ex-btn-main" href="kapitel-1.html">Die ganze Reise beginnen →</a>
+          <a class="ex-btn ex-btn-alt" href="fragen.html">Ich habe eine bestimmte Frage</a>
+          <button type="button" class="ex-more">Noch ein Beispiel →</button>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-kaffee" role="tabpanel" aria-labelledby="tab-kaffee" data-scene="cup">
+        <h2 class="ex-title">Der Kaffee</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Eine Frage an dich</p><p class="ex-hook-q">Hältst du es für möglich, dass ein Kaffee nach einer Ewigkeit auf dem Tisch noch heiß ist?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-cup">☕<div class="sc-steam"><i></i><i></i><i></i></div></div><div class="sc-therm"><i></i></div></div>
+        <p class="ex-line t rv">Gedankenexperiment: Stell dir vor, du stellst eine heiße Tasse Kaffee auf den Tisch.</p>
+        <p class="ex-line t rv">Nach einer Weile hat sie die Temperatur des Raumes angenommen.</p>
+        <p class="ex-line q rv">Könnte eine Tasse Kaffee, die schon seit einer Ewigkeit auf dem Tisch steht, noch heiß sein?</p>
+        <p class="ex-line no rv">Selbstverständlich nicht.</p>
+        <p class="ex-line t rv">Wäre das Universum ewig, hätte es längst überall dieselbe Temperatur. Doch die Sterne brennen noch, während der Weltraum kalt ist.</p>
+        <p class="ex-line t rv">Dies bestätigt erneut: Das Universum hatte einen Anfang. Und was einen Anfang hat, braucht eine Ursache.</p>
+        <p class="ex-line q rv">Würdest du ernsthaft behaupten, dass ein Kaffee, der seit einer Ewigkeit auf dem Tisch steht, immer noch dampft?</p>
+        <p class="ex-line no rv">Selbstverständlich nicht.</p>
+        <p class="ex-line t rv">Die Wissenschaft bestätigt es: Das Universum begann heiß und kühlt seitdem ab. Die Reststrahlung dieses Anfangs misst man heute bei nur noch etwa 2,7 Grad über dem absoluten Nullpunkt. <b>Ein Anfang, den man messen kann.</b></p>
+        <div class="ex-bam rv"><p class="s">Dies beweist eindeutig:</p><p class="b">Das Universum braucht einen Schöpfer.</p></div>
+        <div class="ex-after rv">
+          <a class="ex-btn ex-btn-main" href="kapitel-1.html">Die ganze Reise beginnen →</a>
+          <a class="ex-btn ex-btn-alt" href="fragen.html">Ich habe eine bestimmte Frage</a>
+          <button type="button" class="ex-more">Noch ein Beispiel →</button>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-buch" role="tabpanel" aria-labelledby="tab-buch" data-scene="chain">
+        <h2 class="ex-title">Das geliehene Buch</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Eine Frage an dich</p><p class="ex-hook-q">Hältst du es für möglich, ein Buch zu bekommen, das in Wahrheit niemand besitzt?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-chain"><span>🙂</span><b>←</b><span style="animation-delay:.3s">🙂</span><b>←</b><span style="animation-delay:.6s">🙂</span><b>←</b><span style="animation-delay:.9s">🙂</span><b>←</b><span class="dots">…</span></div></div>
+        <p class="ex-line t rv">Gedankenexperiment: Stell dir vor, du möchtest ein Buch über afrikanische Elefanten ausleihen.</p>
+        <p class="ex-line t rv">Dein Freund hat es nicht. Er müsste es sich selbst erst von jemandem ausleihen. Und dieser auch – immer weiter, ohne Ende.</p>
+        <p class="ex-line q rv">Würdest du das Buch jemals in den Händen halten?</p>
+        <p class="ex-line no rv">Selbstverständlich nicht.</p>
+        <p class="ex-line t rv">Nur wenn es jemanden gibt, der das Buch wirklich besitzt, kann es jemals bei dir ankommen.</p>
+        <p class="ex-line t rv">Einfacher ausgedrückt: Ohne eine Erste Ursache gäbe es keine Kette von Ursachen – und damit weder das Universum noch dich.</p>
+        <p class="ex-line q rv">Würdest du ernsthaft behaupten, dass das Buch trotzdem bei dir ankommt, nur weil die Kette unendlich lang ist?</p>
+        <p class="ex-line no rv">Selbstverständlich nicht. Eine unendliche Kette macht es nicht leichter, sondern unmöglich.</p>
+        <p class="ex-line t rv">Doch du hältst das Buch in den Händen: Du existierst, die Welt existiert. <b>Also muss es am Anfang jemanden geben, der es nicht geliehen hat – eine Ursache, die selbst keine Ursache braucht.</b></p>
+        <div class="ex-bam rv"><p class="s">Dies beweist eindeutig:</p><p class="b">Es gibt eine Erste Ursache: den Schöpfer.</p></div>
+        <div class="ex-after rv">
+          <a class="ex-btn ex-btn-main" href="kapitel-1.html">Die ganze Reise beginnen →</a>
+          <a class="ex-btn ex-btn-alt" href="fragen.html">Ich habe eine bestimmte Frage</a>
+          <button type="button" class="ex-more">Noch ein Beispiel →</button>
+        </div>
+      </article>
+      </div>
+    </section>
 
   <!-- ============ JOURNEY MAP ============ -->
   <section class="section journey" id="reise">
@@ -199,6 +275,47 @@
     </div>
   </section>
 
+  <!-- ============ VORWORT ============ -->
+  <section class="section" id="vorwort">
+    <div class="section-inner">
+      <p class="section-kicker reveal">Vorwort</p>
+      <h2 class="section-title reveal">Bevor die Reise beginnt</h2>
+      <div class="ornament reveal"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
+
+      <div class="prose">
+        <p class="lead reveal">Was wäre, wenn du unwiderlegbare Beweise in den Händen hältst, dass das Universum einen Schöpfer haben muss? Kein Bauchgefühl, keine Vermutungen und keine Zweifel. Eine logisch zwingende Schlussfolgerung.</p>
+        <p class="reveal">Diese Webseite führt dich Schritt für Schritt durch eine logische Argumentationskette, die zeigt:</p>
+        <ul class="reveal">
+          <li>Das Universum kann sich nicht selbst erschaffen haben.</li>
+          <li>Es kann nicht ewig existieren.</li>
+          <li>Und es kann nicht aus dem Nichts entstanden sein.</li>
+        </ul>
+        <p class="reveal">Die einzig logische Schlussfolgerung für das Universum und den Ursprung des Lebens ist ein allmächtiger Schöpfer. Weder Zufall noch eine geistlose Kraft können dafür verantwortlich sein.</p>
+        <p class="reveal">Die Argumentationskette gründet auf notwendigen Wahrheiten der Logik. Diese gelten unabhängig von menschlichem oder maschinellem Fortschritt. Denn eine logische Unmöglichkeit bleibt für immer unmöglich, so wie 2&nbsp;+&nbsp;2 niemals 5 ergeben wird.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BEWEISKETTE ============ -->
+  <section class="section" id="beweiskette" aria-label="Die logische Argumentationskette">
+    <div class="section-inner">
+      <p class="section-kicker reveal">Die Beweiskette</p>
+      <h2 class="section-title reveal">Vom Nichts zur Ersten Ursache — Schritt für Schritt</h2>
+      <ol class="logic-chain">
+        <li class="reveal"><span class="lc-tag">Prämisse 1</span><span class="lc-text">Aus dem Nichts entsteht nichts.</span></li>
+        <li class="reveal"><span class="lc-tag">Prämisse 2</span><span class="lc-text">Das Universum begann zu existieren.</span></li>
+        <li class="reveal"><span class="lc-tag">Prämisse 3</span><span class="lc-text">Es kann sich nicht selbst verursacht haben, nicht ewig sein und nicht durch Zufall entstanden sein.</span></li>
+        <li class="reveal lc-conclusion"><span class="lc-tag">Schlussfolgerung</span><span class="lc-text">Es gibt eine notwendige, willentlich handelnde Erste Ursache.</span></li>
+        <li class="reveal"><span class="lc-tag">Ihre Eigenschaften</span><span class="lc-text">Ewig · allmächtig · allwissend · einzig.</span></li>
+        <li class="reveal lc-question"><span class="lc-tag">Die Frage</span><span class="lc-text">Welche Botschaft beschreibt genau diese Ursache?</span></li>
+      </ol>
+    </div>
+  </section>
+
+  </main>
+
+  <div class="ex-hint" id="scrollHint" aria-hidden="true">↓ Weiterscrollen</div>
+
   <footer>
     <p class="footer-brand">✦ Die Erste Ursache</p>
     <p>Die Reise zum Anfang von allem</p>
@@ -219,5 +336,6 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>

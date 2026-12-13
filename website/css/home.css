@@ -1,0 +1,442 @@
+/* ============================================================
+   DIE ERSTE URSACHE — Startseite (Beispiele)
+   Only loaded by index.html. Mobile first; desktop = 640px column.
+   Hidden/animated states apply only with html.js, so the page is
+   fully readable without JavaScript.
+   ============================================================ */
+
+body.home {
+  background:
+    radial-gradient(140% 1100px at 50% 0, #1d2a5c 0%, #0a0f24 50%, rgba(6, 10, 19, 0) 100%) no-repeat,
+    var(--bg);
+}
+
+/* ---------- Starfield (CSS only, 70 dots) ---------- */
+.sky {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+.sky i {
+  position: absolute;
+  top: 0; left: 0;
+  width: 2px; height: 2px;
+  border-radius: 50%;
+  background: transparent;
+  opacity: 0.15;
+  animation: sky-tw 3s infinite ease-in-out;
+}
+.sky i:nth-child(2) { animation-duration: 4.2s; animation-delay: 1s; }
+.sky i:nth-child(3) { animation-duration: 5.4s; animation-delay: 2s; }
+@keyframes sky-tw { 0%, 100% { opacity: 0.15; } 50% { opacity: 0.9; } }
+.sky i:nth-child(1){box-shadow:0.0vw 92.1vh #fff,28.9vw 21.1vh #fff,72.9vw 53.3vh #fff,32.9vw 75.2vh #fff,75.5vw 54.3vh #fff,68.5vw 63.6vh #fff,81.7vw 24.2vh #fff,37.4vw 70.8vh #fff,69.8vw 5.4vh #fff,68.4vw 46.8vh #fff,92.2vw 80.7vh #fff,12.3vw 51.3vh #fff,92.3vw 68.9vh #fff,64.4vw 57.7vh #fff,91.2vw 90.8vh #fff,37.2vw 33.5vh #fff,83.7vw 33.2vh #fff,15.3vw 29.8vh #fff,42.8vw 29.5vh #fff,93.7vw 55.7vh #fff,72.9vw 87.8vh #fff,5.9vw 27.3vh #fff,56.1vw 50.9vh #fff,42.1vw 19.3vh #fff}
+.sky i:nth-child(2){box-shadow:90.9vw 5.5vh #fff,36.5vw 34.4vh #fff,66.4vw 92.4vh #fff,51.5vw 16.6vh #fff,40.6vw 28.4vh #fff,36.4vw 42.4vh #fff,33.3vw 53.2vh #fff,61.4vw 23.3vh #fff,90.6vw 45.8vh #fff,86.3vw 63.5vh #fff,63.4vw 51.6vh #fff,50.5vw 68.9vh #fff,94.0vw 39.7vh #fff,70.8vw 25.1vh #fff,58.7vw 35.1vh #fff,33.1vw 39.1vh #fff,79.5vw 87.8vh #fff,11.1vw 81.9vh #fff,7.8vw 40.7vh #fff,15.4vw 7.8vh #fff,99.6vw 22.0vh #fff,63.2vw 14.4vh #fff,45.7vw 59.3vh #fff}
+.sky i:nth-child(3){box-shadow:13.8vw 92.2vh #fff,88.5vw 89.1vh #fff,88.5vw 90.8vh #fff,76.1vw 27.5vh #fff,1.0vw 24.8vh #fff,7.6vw 0.2vh #fff,61.7vw 23.1vh #fff,74.1vw 48.9vh #fff,68.8vw 23.8vh #fff,88.2vw 23.5vh #fff,37.4vw 89.4vh #fff,11.8vw 48.9vh #fff,0.3vw 91.3vh #fff,63.7vw 92.2vh #fff,2.1vw 90.0vh #fff,18.8vw 96.9vh #fff,56.5vw 67.9vh #fff,26.6vw 22.3vh #fff,20.9vw 56.4vh #fff,5.2vw 76.9vh #fff,70.1vw 71.4vh #fff,49.8vw 3.3vh #fff,11.0vw 91.9vh #fff}
+
+/* ---------- Heading ---------- */
+.home-head {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 6.2rem 1.375rem 0;
+}
+.home-kicker {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e2bd6f;
+  margin: 0;
+}
+.home-head h1 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(2.05rem, 8vw, 2.9rem);
+  line-height: 1.08;
+  color: #f4f1e7;
+  margin: 0.45rem 0 0;
+}
+.home-head .resume-banner { margin-top: 1.2rem; }
+
+/* ---------- Examples ---------- */
+.examples {
+  max-width: 640px;
+  margin: 0 auto;
+  scroll-margin-top: 4.5rem;
+}
+.ex-tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 1.1rem 1.375rem 0.35rem;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.ex-tabs::-webkit-scrollbar { display: none; }
+.ex-tab {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.04);
+  color: #f2efe6;
+  font-family: var(--sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s, border-color 0.25s;
+}
+.ex-tab:hover { border-color: rgba(226, 189, 111, 0.7); }
+.ex-tab[aria-selected="true"] {
+  background: #e2bd6f;
+  color: #0a0f24;
+  border-color: #e2bd6f;
+}
+.ex-tab:focus-visible,
+.ex-btn:focus-visible,
+.ex-more:focus-visible {
+  outline: 2px solid #e2bd6f;
+  outline-offset: 3px;
+}
+@media (min-width: 720px) {
+  /* All six examples fit on screen: wrap instead of scrolling sideways */
+  .ex-tabs { flex-wrap: wrap; overflow-x: visible; }
+}
+
+.ex-story { padding: 0.6rem 1.375rem 0; }
+.ex-panel { padding-bottom: 1rem; }
+html.js .ex-panel.is-hidden { display: none; }
+
+/* Panel title: only needed without JS (tabs are hidden then) */
+.ex-title {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.5rem;
+  color: #e2bd6f;
+  margin: 2.5rem 0 0.6rem;
+}
+html.js .ex-title {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  margin: 0;
+}
+
+/* Hook box */
+.ex-hook {
+  margin: 6px 0 4px;
+  padding: 18px 18px 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(226, 189, 111, 0.55);
+  background: rgba(226, 189, 111, 0.08);
+  animation: ex-hk 0.7s ease;
+}
+.ex-hook-label {
+  font-family: var(--sans);
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e2bd6f;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+.ex-hook-q {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.65rem;
+  line-height: 1.2;
+  color: #f4f1e7;
+  margin: 0;
+}
+@keyframes ex-hk { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* Lines of the story */
+.ex-line {
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #f2efe6;
+  margin: 0 0 10px;
+}
+.ex-line b { font-weight: 600; color: #fff; }
+.ex-line.q {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.7rem;
+  line-height: 1.2;
+  margin: 18px 0 8px;
+}
+.ex-line.no {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.95rem;
+  line-height: 1.15;
+  color: #ff8f7d;
+  margin: 0 0 8px;
+}
+.ex-line.fact {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  padding: 10px 12px;
+  opacity: 0.85;
+}
+
+/* Gold conclusion */
+.ex-bam {
+  margin: 20px 0 10px;
+  padding: 20px 18px;
+  border-radius: 20px;
+  background: linear-gradient(160deg, #e2bd6f, #b8893c);
+  color: #0a0f24;
+  text-align: center;
+}
+.ex-bam .s {
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin: 0 0 6px;
+  line-height: 1.4;
+}
+.ex-bam .b {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.85rem;
+  line-height: 1.12;
+  margin: 0;
+}
+@keyframes ex-glow {
+  0%, 100% { box-shadow: 0 0 0 rgba(226, 189, 111, 0); }
+  50% { box-shadow: 0 0 34px rgba(226, 189, 111, 0.45); }
+}
+
+/* Buttons after the conclusion */
+.ex-after { padding: 10px 0 2.5rem; }
+.ex-btn {
+  display: block;
+  text-align: center;
+  padding: 14px;
+  border-radius: 14px;
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  margin-bottom: 10px;
+  transition: background 0.25s, border-color 0.25s, transform 0.25s;
+}
+.ex-btn-main { background: #f2efe6; color: #0a0f24; }
+.ex-btn-main:hover { background: #fff; transform: translateY(-1px); }
+.ex-btn-alt { border: 1px solid rgba(255, 255, 255, 0.3); color: #f2efe6; }
+.ex-btn-alt:hover { border-color: #e2bd6f; }
+.ex-more {
+  display: block;
+  margin: 0 auto;
+  padding: 8px 12px;
+  background: none;
+  border: none;
+  border-radius: 8px;
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #e2bd6f;
+  cursor: pointer;
+}
+.ex-more:hover { text-decoration: underline; }
+
+/* ---------- Reveal on scroll (JS only) ---------- */
+html.js .rv {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.6s, transform 0.6s;
+}
+html.js .rv.in { opacity: 1; transform: none; }
+html.js .ex-line.fact.in { opacity: 0.85; }
+html.js .ex-bam {
+  transform: scale(0.9);
+  transition: opacity 0.7s, transform 0.7s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+html.js .ex-bam.in { transform: none; animation: ex-glow 2.4s 0.6s infinite; }
+
+/* Without JS: everything visible, no tabs / hint / "next" button */
+html:not(.js) .ex-tabs,
+html:not(.js) .ex-more,
+html:not(.js) .ex-hint { display: none; }
+html:not(.js) .reveal { opacity: 1; transform: none; }
+
+/* ---------- "↓ Weiterscrollen" hint ---------- */
+.ex-hint {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 60;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #0a0f24;
+  background: #e2bd6f;
+  padding: 6px 12px;
+  border-radius: 14px;
+  pointer-events: none;
+  white-space: nowrap;
+  transition: opacity 0.4s;
+  animation: ex-bob 1.6s infinite;
+}
+.ex-hint.is-off { opacity: 0; }
+@keyframes ex-bob { 50% { margin-bottom: 5px; } }
+
+/* ---------- Scenes ---------- */
+.ex-scene {
+  position: relative;
+  height: 120px;
+  margin: 10px 0 14px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: #f2efe6;
+  line-height: 1.2;
+}
+.ex-scene.tall { height: auto; padding: 14px; display: block; }
+
+/* Typing monkey */
+.sc-typer { font-family: "SF Mono", Menlo, Consolas, monospace; width: 100%; }
+.sc-typer .row {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--sans);
+  font-size: 0.69rem;
+  opacity: 0.6;
+  margin-bottom: 6px;
+}
+.sc-typer .target { font-size: 1.3rem; letter-spacing: 0.16em; color: #e2bd6f; margin-bottom: 4px; }
+.sc-typer .try { font-size: 1.3rem; letter-spacing: 0.16em; min-height: 28px; white-space: pre; }
+.sc-typer .try b { color: #7ee2a8; font-weight: 400; }
+.sc-typer .try::after { content: "▌"; color: #e2bd6f; animation: sc-blink 1s infinite; }
+@keyframes sc-blink { 50% { opacity: 0; } }
+.sc-typer .cnt {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+.sc-typer .cnt .r { text-align: right; }
+.sc-typer .cnt strong { font-size: 1.06rem; font-variant-numeric: tabular-nums; }
+.sc-typer .hit { color: #ff8f7d; }
+
+/* House in a forest */
+.sc-house { font-size: 56px; animation: sc-pop 0.8s ease; }
+@keyframes sc-pop { from { transform: scale(0.6); opacity: 0; } to { transform: none; opacity: 1; } }
+.sc-trees {
+  position: absolute;
+  bottom: 10px; left: 0; right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 14px;
+  font-size: 24px;
+  opacity: 0.7;
+}
+
+/* Draining battery */
+.sc-battery {
+  width: 150px; height: 56px;
+  border: 3px solid #f2efe6;
+  border-radius: 10px;
+  position: relative;
+  padding: 5px;
+}
+.sc-battery::after {
+  content: "";
+  position: absolute;
+  right: -11px; top: 17px;
+  width: 8px; height: 16px;
+  background: #f2efe6;
+  border-radius: 0 3px 3px 0;
+}
+.sc-battery i {
+  display: block;
+  height: 100%;
+  width: 100%;
+  border-radius: 4px;
+  background: #7ee2a8;
+  animation: sc-drain 4s forwards linear;
+}
+@keyframes sc-drain { 60% { background: #e2bd6f; } 100% { width: 4%; background: #ff8f7d; } }
+
+/* Cooling coffee */
+.sc-cup { position: relative; font-size: 52px; }
+.sc-steam {
+  position: absolute;
+  top: -30px; left: 50%;
+  width: 40px; margin-left: -20px;
+  display: flex;
+  justify-content: space-around;
+}
+.sc-steam i {
+  width: 4px; height: 26px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.6);
+  animation: sc-steam 1.6s infinite, sc-steam-off 5s forwards;
+}
+.sc-steam i:nth-child(2) { animation-delay: 0.3s, 0s; }
+.sc-steam i:nth-child(3) { animation-delay: 0.6s, 0s; }
+@keyframes sc-steam { 0% { transform: translateY(8px); opacity: 0; } 50% { opacity: 1; } 100% { transform: translateY(-10px); opacity: 0; } }
+@keyframes sc-steam-off { to { height: 0; } }
+.sc-therm {
+  position: absolute;
+  right: 22px; top: 20px; bottom: 20px;
+  width: 10px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.15);
+  overflow: hidden;
+}
+.sc-therm i {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 90%;
+  background: #ff8f7d;
+  animation: sc-cool 5s forwards;
+}
+@keyframes sc-cool { to { height: 18%; background: #7ea6ff; } }
+
+/* Chain of people passing a book */
+.sc-chain { display: flex; align-items: center; gap: 4px; font-size: 22px; }
+.sc-chain span { animation: sc-pass 2s infinite; }
+.sc-chain b { font-size: 14px; font-weight: 400; opacity: 0.5; }
+.sc-chain .dots { opacity: 0.4; animation: none; }
+@keyframes sc-pass { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+
+/* ---------- Below the examples: keep old sections, slightly tighter ---------- */
+.home #reise { padding-top: clamp(3rem, 8vw, 5rem); }
+
+/* ---------- Reduced motion: no animation, all text visible ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html.js .rv,
+  html.js .ex-bam { opacity: 1; transform: none; transition: none; }
+  html.js .ex-line.fact { opacity: 0.85; }
+  .ex-hint { display: none; }
+  .sky i { animation: none; opacity: 0.5; }
+  .ex-hook, .ex-bam, .ex-bam.in,
+  .sc-house, .sc-battery i, .sc-steam i, .sc-therm i,
+  .sc-chain span, .sc-typer .try::after { animation: none !important; }
+  .sc-steam { display: none; }
+  /* show the end state of each scene as a still picture */
+  .sc-battery i { width: 4%; background: #ff8f7d; }
+  .sc-therm i { height: 18%; background: #7ea6ff; }
+}
