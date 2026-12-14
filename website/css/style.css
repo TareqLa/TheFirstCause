@@ -1187,6 +1187,54 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
   transition: border-color 0.25s ease;
 }
 .mobile-menu-close:hover { border-color: var(--gold); }
+/* "Startseite" row at the top of the menu */
+.mobile-menu-home {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.75rem 0.95rem;
+  margin: 0 0 1.3rem;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: linear-gradient(160deg, rgba(226, 189, 111, 0.14), rgba(184, 137, 60, 0.05));
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+.mobile-menu-home:hover,
+.mobile-menu-home:focus-visible { border-color: var(--gold); }
+.mm-home-icon {
+  flex: none;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mm-home-icon svg { width: 17px; height: 17px; }
+.mm-home-text { display: flex; flex-direction: column; min-width: 0; }
+.mm-home-title {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+.mm-home-sub {
+  font-family: var(--sans);
+  font-size: 0.74rem;
+  color: var(--muted);
+  margin-top: 0.1rem;
+}
+.mm-home-arrow {
+  margin-left: auto;
+  color: var(--gold);
+  transition: transform 0.25s ease;
+}
+.mobile-menu-home:hover .mm-home-arrow { transform: translateX(4px); }
+
 .mobile-menu-kicker {
   font-family: var(--sans);
   font-size: 0.7rem;

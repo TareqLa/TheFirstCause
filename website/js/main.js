@@ -125,7 +125,7 @@
   var CH_PREFIXES = {
     de: "kapitel-", en: "chapter-", es: "capitulo-",
     pt: "capitulo-", fr: "chapitre-", it: "capitolo-", hi: "adhyay-",
-    da: "kapitel-", tr: "bolum-"
+    da: "kapitel-", tr: "bolum-", sv: "kapitel-"
   };
   var CH_PREFIX = CH_PREFIXES[lang] || CH_PREFIXES.de;
   var CH_RE = /(?:kapitel|chapter|capitulo|capitolo|chapitre|adhyay|bolum)-(\d)/;
@@ -184,6 +184,12 @@
       resumeDone: "Yolculuğu tamamladın — VI. Durağı yeniden ziyaret et",
       resumeContinue: "Yolculuğuna devam et · Durak ",
       pill: 'Kaldığın yerden devam et <span class="arrow">↓</span>'
+    },
+    sv: {
+      completed: "✓ Avklarad",
+      resumeDone: "Du har fullbordat resan — besök station VI igen",
+      resumeContinue: "Fortsätt din resa · Station ",
+      pill: 'Fortsätt där du slutade <span class="arrow">↓</span>'
     }
   };
   var T = STR[lang] || STR.de;
@@ -263,17 +269,18 @@
     it: "Tappa {n} di VI",
     hi: "पड़ाव {n} / VI",
     da: "Station {n} af VI",
-    tr: "Durak {n} / VI"
+    tr: "Durak {n} / VI",
+    sv: "Station {n} av VI"
   };
   var TOC_LABEL = {
     de: "In dieser Station", en: "In this station", es: "En esta estación",
     pt: "Nesta estação", fr: "Dans cette étape", it: "In questa tappa", hi: "इस पड़ाव में",
-    da: "I denne station", tr: "Bu durakta"
+    da: "I denne station", tr: "Bu durakta", sv: "I den här stationen"
   };
   var CHIP_LABEL = {
     de: "Deine Reise", en: "Your journey", es: "Tu viaje",
     pt: "Sua viagem", fr: "Ton voyage", it: "Il tuo viaggio", hi: "आपकी यात्रा",
-    da: "Din rejse", tr: "Yolculuğun"
+    da: "Din rejse", tr: "Yolculuğun", sv: "Din resa"
   };
   var CHIP_ARIA = {
     de: "{d} von 6 Stationen abgeschlossen — zur Übersicht",
@@ -284,14 +291,15 @@
     it: "{d} di 6 tappe completate — torna alla panoramica",
     hi: "6 में से {d} पड़ाव पूर्ण — अवलोकन पर जाएँ",
     da: "{d} af 6 stationer gennemført — tilbage til oversigten",
-    tr: "6 duraktan {d} tanesi tamamlandı — genel bakışa dön"
+    tr: "6 duraktan {d} tanesi tamamlandı — genel bakışa dön",
+    sv: "{d} av 6 stationer avklarade — tillbaka till översikten"
   };
 
   var READ_TIME = {
     de: "<b>{m} Min.</b> Lesezeit", en: "<b>{m} min</b> read", es: "<b>{m} min</b> de lectura",
     pt: "<b>{m} min</b> de leitura", fr: "<b>{m} min</b> de lecture", it: "<b>{m} min</b> di lettura",
     hi: "पढ़ने का समय: <b>{m} मिनट</b>", da: "<b>{m} min.</b> læsetid",
-    tr: "<b>{m} dk.</b> okuma süresi"
+    tr: "<b>{m} dk.</b> okuma süresi", sv: "<b>{m} min</b> lästid"
   };
 
   /* Chapter meta line: "9 Min. Lesezeit · Station III von VI".
@@ -461,31 +469,34 @@
   var MENU_LABELS = {
     de: { open: "Menü öffnen", close: "Menü schließen",
           progress: "{d} von 6 Stationen gelesen", cont: "Weiter mit Station {n}",
-          min: "{m} Min.", done: "gelesen", language: "Sprache · Language" },
+          min: "{m} Min.", done: "gelesen", home: "Startseite", language: "Sprache · Language" },
     en: { open: "Open menu", close: "Close menu",
           progress: "{d} of 6 stations read", cont: "Continue with Station {n}",
-          min: "{m} min", done: "read", language: "Language" },
+          min: "{m} min", done: "read", home: "Home", language: "Language" },
     es: { open: "Abrir menú", close: "Cerrar menú",
           progress: "{d} de 6 estaciones leídas", cont: "Continuar con la Estación {n}",
-          min: "{m} min", done: "leída", language: "Idioma · Language" },
+          min: "{m} min", done: "leída", home: "Inicio", language: "Idioma · Language" },
     pt: { open: "Abrir menu", close: "Fechar menu",
           progress: "{d} de 6 estações lidas", cont: "Continuar na Estação {n}",
-          min: "{m} min", done: "lida", language: "Idioma · Language" },
+          min: "{m} min", done: "lida", home: "Início", language: "Idioma · Language" },
     fr: { open: "Ouvrir le menu", close: "Fermer le menu",
           progress: "{d} étapes sur 6 lues", cont: "Continuer avec l’Étape {n}",
-          min: "{m} min", done: "lue", language: "Langue · Language" },
+          min: "{m} min", done: "lue", home: "Accueil", language: "Langue · Language" },
     it: { open: "Apri il menu", close: "Chiudi il menu",
           progress: "{d} di 6 tappe lette", cont: "Continua con la Tappa {n}",
-          min: "{m} min", done: "letta", language: "Lingua · Language" },
+          min: "{m} min", done: "letta", home: "Home", language: "Lingua · Language" },
     hi: { open: "मेनू खोलें", close: "मेनू बंद करें",
           progress: "6 में से {d} पड़ाव पढ़े गए", cont: "पड़ाव {n} से आगे पढ़ें",
-          min: "{m} मिनट", done: "पढ़ा गया", language: "भाषा · Language" },
+          min: "{m} मिनट", done: "पढ़ा गया", home: "मुखपृष्ठ", language: "भाषा · Language" },
     da: { open: "Åbn menu", close: "Luk menu",
           progress: "{d} af 6 stationer læst", cont: "Fortsæt med station {n}",
-          min: "{m} min.", done: "læst", language: "Sprog · Language" },
+          min: "{m} min.", done: "læst", home: "Forside", language: "Sprog · Language" },
     tr: { open: "Menüyü aç", close: "Menüyü kapat",
           progress: "6 duraktan {d} tanesi okundu", cont: "Durak {n} ile devam et",
-          min: "{m} dk.", done: "okundu", language: "Dil · Language" }
+          min: "{m} dk.", done: "okundu", home: "Ana sayfa", language: "Dil · Language" },
+    sv: { open: "Öppna menyn", close: "Stäng menyn",
+          progress: "{d} av 6 stationer lästa", cont: "Fortsätt med station {n}",
+          min: "{m} min", done: "läst", home: "Startsida", language: "Språk · Language" }
   };
   var ML = MENU_LABELS[lang] || MENU_LABELS.de;
 
@@ -517,7 +528,10 @@
          "Budskabet", "Den nye begyndelse"],
     tr: ["Yoktan bir şey var olabilir mi?", "Evren kendi kendisinin sebebi olabilir mi?",
          "Güç, tesadüf — yoksa Yaratıcı mı?", "İlk Sebep’in sıfatları",
-         "Mesaj", "Yeni başlangıç"]
+         "Mesaj", "Yeni başlangıç"],
+    sv: ["Kan något uppstå ur ingenting?", "Kan universum ha orsakat sig självt?",
+         "Kraft, slump — eller Skapare?", "Den Första Orsakens egenskaper",
+         "Budskapet", "Den nya början"]
   };
   var STATION_MINUTES = [2, 6, 9, 6, 12, 13];
 
@@ -525,7 +539,7 @@
   var LANG_NAMES = {
     de: "Deutsch", en: "English", es: "Español", pt: "Português",
     fr: "Français", it: "Italiano", hi: "हिन्दी", da: "Dansk",
-    tr: "Türkçe"
+    tr: "Türkçe", sv: "Svenska"
   };
   var GLOBE_SVG = '<svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
     'stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/>' +
@@ -588,6 +602,27 @@
     closeBtn.setAttribute("aria-label", ML.close);
     closeBtn.innerHTML = "&times;";
     menu.appendChild(closeBtn);
+
+    /* "Startseite" row at the top: on phones the header only shows the ✦,
+       which few people recognise as a link home (hidden on the homepage) */
+    var brandLink = topnav.querySelector(".brand");
+    if (brandLink) {
+      var homePath = function (u) { return u.replace(/[?#].*$/, "").replace(/index\.html$/, ""); };
+      if (homePath(brandLink.href) !== homePath(location.href)) {
+        var homeRow = document.createElement("a");
+        homeRow.className = "mobile-menu-home";
+        homeRow.href = brandLink.getAttribute("href");
+        homeRow.innerHTML = '<span class="mm-home-icon" aria-hidden="true">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" ' +
+          'stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></span>' +
+          '<span class="mm-home-text"><span class="mm-home-title"></span><span class="mm-home-sub"></span></span>' +
+          '<span class="mm-home-arrow" aria-hidden="true">→</span>';
+        homeRow.querySelector(".mm-home-title").textContent = ML.home;
+        var brandText = brandLink.querySelector(".brand-text");
+        homeRow.querySelector(".mm-home-sub").textContent = brandText ? brandText.textContent.trim() : "";
+        inner.appendChild(homeRow);
+      }
+    }
 
     if (navLabel) {
       var kicker = document.createElement("p");
@@ -865,7 +900,8 @@
     it: "Leggi il versetto {ref} su quran.com",
     hi: "quran.com पर आयत {ref} पढ़ें",
     da: "Læs vers {ref} på quran.com",
-    tr: "{ref}. ayeti quran.com’da oku"
+    tr: "{ref}. ayeti quran.com’da oku",
+    sv: "Läs vers {ref} på quran.com"
   };
   var refLabel = REF_LABEL[lang] || REF_LABEL.de;
 
@@ -968,12 +1004,15 @@
             group: "Styring af oplæsning" },
       tr: { listen: "Bu durağı dinle", playing: "Sesli okunuyor …", paused: "Duraklatıldı",
             play: "Oynat", pauseA: "Duraklat", resume: "Devam et", stop: "Sesli okumayı durdur",
-            group: "Sesli okuma kontrolleri" }
+            group: "Sesli okuma kontrolleri" },
+      sv: { listen: "Lyssna på den här stationen", playing: "Läser högt …", paused: "Pausad",
+            play: "Spela upp", pauseA: "Pausa", resume: "Fortsätt", stop: "Sluta läsa högt",
+            group: "Styrning av uppläsning" }
     };
     var S = TTS[lang] || TTS.de;
     var BCP = {
       de: "de-DE", en: "en-US", es: "es-ES",
-      pt: "pt-BR", fr: "fr-FR", it: "it-IT", hi: "hi-IN", da: "da-DK", tr: "tr-TR"
+      pt: "pt-BR", fr: "fr-FR", it: "it-IT", hi: "hi-IN", da: "da-DK", tr: "tr-TR", sv: "sv-SE"
     };
 
     var ICON_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';

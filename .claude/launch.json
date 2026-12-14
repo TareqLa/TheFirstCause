@@ -4,20 +4,50 @@
     {
       "name": "website",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8000", "--directory", "website"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8000",
+        "--directory",
+        "website"
+      ],
       "port": 8000
     },
     {
       "name": "website-verify",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8012", "--directory", "website"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8012",
+        "--directory",
+        "website"
+      ],
       "port": 8012
     },
     {
       "name": "ui-review",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8021", "--directory", "ui-ux-review"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8021",
+        "--directory",
+        "ui-ux-review"
+      ],
       "port": 8021
+    },
+    {
+      "name": "website-check",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8031",
+        "--directory",
+        "website"
+      ],
+      "port": 8031
     }
   ]
 }

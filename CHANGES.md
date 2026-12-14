@@ -119,6 +119,30 @@ A full Turkish version, translated directly from your German text, with the same
 - **All other pages** (243 files, incl. `impressum.html`, `datenschutz.html`, `404.html`): a "TR" link in the language switcher and a Turkish line in the language links in the page head. `en/signs.html` left alone.
 - **`js/main.js`:** Turkish labels for everything the script adds. **`sitemap.xml`:** 271 addresses, every page names its Turkish version. **`img/og/tr/`:** 30 share pictures.
 
+## Swedish edition (`sv/`)
+
+A full Swedish version, translated directly from your German text, with the same 30 pages as the other languages.
+
+- **New, `sv/`:** `index.html` (homepage with the 5 numbered examples), `kapitel-1.html` … `kapitel-6.html`, `fragor.html` (FAQ with all 21 questions), `resurser.html` and 21 question pages `fraga-….html` (for example `fraga-finns-det-en-skapare.html`, `fraga-vem-skapade-gud.html`, `fraga-ar-koranen-fran-gud.html`).
+- **Name and wording:** the site is called "Den Första Orsaken", the journey "resan" (never "boken"), a station "station". The reader is addressed with "du". "Gott" is "Gud" and "Allah" stays "Allah", as in your German text.
+- **Typing monkey:** the Swedish phrase is "EN BÖRJAN" ("a beginning", 9 characters, 30 keys: the 29 letters of the Swedish alphabet and the space bar). Same maths as Danish and Turkish: over 19.6 trillion ("19,6 biljoner") possibilities, over 5 million years.
+- **Quran verses:** Knut Bernström's translation *Koranens budskap*, word for word as published on quran.com, with a credit line under the verses. Only two small changes: the capital letters at the start of 2:163 and 39:62 ("ER GUD", "GUD") are written normally, and your `…` cuts on 23:91 and 57:3 are kept. Bernström translates from Muhammad Asad's English commentary edition; it is the Swedish translation quran.com offers.
+- **Hadith:** "Adams barn! …" (Tirmidhī 3540) word for word from the Swedish translation on HadeethEnc.com, with a link. Bukhārī 3470 has no Swedish translation from a reliable source, so it is translated from sunnah.com and labelled "Översatt från Sahih al-Bukhari 3470 — sunnah.com", like the German and Danish pages.
+- **The 7 "Ord för ord från kapitel …" pages** repeat the Swedish chapter text exactly (checked automatically).
+- **All other pages** (272 files, incl. `impressum.html`, `datenschutz.html`, `404.html`): an "SV" link in the language switcher and a Swedish line in the language links in the page head. `en/signs.html` left alone.
+- **`js/main.js`:** Swedish labels for everything the script adds (station counter, menu, progress, read-aloud, Quran links). Progress is saved separately for Swedish. `?v=` raised to `20261214e` on all pages.
+- **`sitemap.xml`:** 301 addresses, every page names its Swedish version. **`img/og/sv/`:** 30 share pictures.
+- **Upload:** the new `sv/` and `img/og/sv/` folders, `js/main.js`, `sitemap.xml` and all changed pages.
+
+## Mobile menu: way back to the homepage
+
+On phones the header only shows the ✦, which few people recognise as a link to the homepage, and the menu had no homepage link at all.
+
+- **`js/main.js`:** the mobile menu now starts with a gold-framed row "Startseite" (house icon, the site name below it, →), in all 10 languages ("Home", "Inicio", "Início", "Accueil", "मुखपृष्ठ", "Forside", "Ana sayfa", "Startsida"). It leads to the homepage of the current language and is left out on the homepage itself.
+- **`css/style.css`:** the look of that row.
+- **`?v=`** raised to `20261214f` on all pages, so visitors get the new menu straight away.
+- **Upload:** `js/main.js`, `css/style.css` and all pages (because of `?v=`).
+
 ---
 
 ## UI/UX review: your picks 4–9 (not committed yet)
