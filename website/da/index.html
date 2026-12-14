@@ -15,6 +15,7 @@
   <link rel="alternate" hreflang="it" href="https://whygodexists.org/it/">
   <link rel="alternate" hreflang="hi" href="https://whygodexists.org/hi/">
   <link rel="alternate" hreflang="da" href="https://whygodexists.org/da/">
+  <link rel="alternate" hreflang="tr" href="https://whygodexists.org/tr/">
   <link rel="alternate" hreflang="x-default" href="https://whygodexists.org/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Den Første Årsag">
@@ -48,9 +49,9 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="../css/fonts.css?v=20261214c">
-  <link rel="stylesheet" href="../css/style.css?v=20261214c">
-  <link rel="stylesheet" href="../css/home.css?v=20261214c">
+  <link rel="stylesheet" href="../css/fonts.css?v=20261214d">
+  <link rel="stylesheet" href="../css/style.css?v=20261214d">
+  <link rel="stylesheet" href="../css/home.css?v=20261214d">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 </head>
 <body class="home">
@@ -62,7 +63,7 @@
   <nav class="topnav">
     <a class="brand" href="index.html"><span class="brand-mark">✦</span> <span class="brand-text">Den Første Årsag</span></a>
     <div class="nav-stations">
-      <span class="nav-label">Rejsen</span>
+      <a class="nav-label" href="#rejse">Rejsen <span class="nav-label-arrow" aria-hidden="true">↓</span></a>
       <a href="kapitel-1.html" title="Station 1">I</a>
       <a href="kapitel-2.html" title="Station 2">II</a>
       <a href="kapitel-3.html" title="Station 3">III</a>
@@ -80,6 +81,7 @@
         <a href="../it/index.html" hreflang="it">IT</a>
         <a href="../hi/index.html" hreflang="hi">HI</a>
         <a href="index.html" class="is-active" hreflang="da">DA</a>
+        <a href="../tr/index.html" hreflang="tr">TR</a>
       </span>
     </div>
   </nav>
@@ -87,7 +89,7 @@
   <!-- ============ HOVED ============ -->
   <header class="home-head">
     <p class="home-kicker">Findes der en Skaber?</p>
-    <h1>Vælg et eksempel. Svaret er altid det samme.</h1>
+    <h1>Fem eksempler, trin for trin. Til sidst tegner der sig et klart billede.</h1>
     <div class="resume-banner" id="resumeBanner" hidden></div>
   </header>
 
@@ -95,53 +97,30 @@
     <!-- ============ EKSEMPLER ============ -->
     <section class="examples" id="eksempler" aria-label="Eksempler">
       <div class="ex-tabs" role="tablist" aria-label="Eksempler">
-        <button type="button" class="ex-tab" role="tab" id="tab-abe" aria-controls="ex-abe" aria-selected="true" tabindex="0"><span aria-hidden="true">🧬</span> Abe &amp; DNA</button>
-        <button type="button" class="ex-tab" role="tab" id="tab-hus" aria-controls="ex-hus" aria-selected="false" tabindex="-1"><span aria-hidden="true">🏠</span> Huset</button>
-        <button type="button" class="ex-tab" role="tab" id="tab-ur" aria-controls="ex-ur" aria-selected="false" tabindex="-1"><span aria-hidden="true">🔋</span> Uret</button>
-        <button type="button" class="ex-tab" role="tab" id="tab-kaffe" aria-controls="ex-kaffe" aria-selected="false" tabindex="-1"><span aria-hidden="true">☕</span> Kaffen</button>
-        <button type="button" class="ex-tab" role="tab" id="tab-bog" aria-controls="ex-bog" aria-selected="false" tabindex="-1"><span aria-hidden="true">📖</span> Den lånte bog</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-kaffe" aria-controls="ex-kaffe" aria-selected="true" tabindex="0"><span class="ex-n" aria-hidden="true">1</span><span aria-hidden="true">☕</span> Kaffen</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-ur" aria-controls="ex-ur" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">2</span><span aria-hidden="true">🔋</span> Uret</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-bog" aria-controls="ex-bog" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">3</span><span aria-hidden="true">📖</span> Den lånte bog</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-hus" aria-controls="ex-hus" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">4</span><span aria-hidden="true">🏠</span> Huset</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-abe" aria-controls="ex-abe" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">5</span><span aria-hidden="true">🧬</span> Abe &amp; DNA</button>
       </div>
       <div class="ex-story">
-      <article class="ex-panel" id="ex-abe" role="tabpanel" aria-labelledby="tab-abe" data-scene="typer">
-        <h2 class="ex-title">Abe &amp; DNA</h2>
-        <div class="ex-hook"><p class="ex-hook-label">Et spørgsmål til dig</p><p class="ex-hook-q">Tror du, det er muligt, at en abe skriver en hel bog?</p></div>
-        <div class="ex-scene tall" aria-hidden="true"><div class="sc-typer" data-target="EN SKABER" data-keys="ABCDEFGHIJKLMNOPQRSTUVWXYZÆØÅ "><div class="row"><span>Mål</span><span>30 taster · tilfældigt</span></div><div class="target">EN SKABER</div><div class="try">_</div><div class="cnt"><span>Forsøg<br><strong class="n">0</strong></span><span class="r">Træffere<br><strong class="hit">0</strong></span></div></div></div>
-        <p class="ex-line t rv">Tankeeksperiment: Forestil dig, at en abe sidder foran en skrivemaskine og trykker tilfældigt på tasterne.</p>
-        <p class="ex-line q rv">Ville den nogensinde skrive blot de to ord „EN SKABER“ rigtigt?</p>
-        <p class="ex-line fact rv">For disse 9 tegn findes der over 19,6 billioner muligheder – og kun én af dem er den rigtige. Selv hvis den trykkede på en tast hvert sekund, ville den i gennemsnit bruge over 5 millioner år.</p>
-        <p class="ex-line q rv">Og en hel bog?</p>
+      <article class="ex-panel" id="ex-kaffe" role="tabpanel" aria-labelledby="tab-kaffe" data-scene="cup">
+        <h2 class="ex-title">Kaffen</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Et spørgsmål til dig</p><p class="ex-hook-q">Tror du, det er muligt, at en kop kaffe stadig er varm efter en evighed på bordet?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-cup">☕<div class="sc-steam"><i></i><i></i><i></i></div></div><div class="sc-therm"><i></i></div></div>
+        <p class="ex-line t rv">Tankeeksperiment: Forestil dig, at du stiller en varm kop kaffe på bordet.</p>
+        <p class="ex-line t rv">Efter et stykke tid har den fået samme temperatur som rummet.</p>
+        <p class="ex-line q rv">Kunne en kop kaffe, der allerede har stået på bordet i en evighed, stadig være varm?</p>
         <p class="ex-line no rv">Selvfølgelig ikke.</p>
-        <p class="ex-line t rv">Se nu ind i din egen krop: I hver eneste celle findes dit DNA – en bog med omkring 3 milliarder bogstaver, alle i den rigtige rækkefølge.</p>
-        <p class="ex-line t rv">Og DNA er ikke bare en bog. Det er en byggeplan: Det indeholder vejledningen til, hvordan dit hjerte, dine øjne og din hjerne bygges, hvor hver del hører hjemme, og hvornår den skal dannes.</p>
-        <p class="ex-line q rv">Ville du for alvor påstå, at en abe kunne skrive sådan noget?</p>
+        <p class="ex-line t rv">Hvis universet var evigt, ville det for længst have samme temperatur overalt. Men stjernerne brænder stadig, mens rummet er koldt.</p>
+        <p class="ex-line t rv">Det betyder: Universet havde en begyndelse. Og det, der har en begyndelse, har brug for en årsag.</p>
+        <p class="ex-line q rv">Ville du for alvor påstå, at en kop kaffe, der har stået på bordet i en evighed, stadig damper?</p>
         <p class="ex-line no rv">Selvfølgelig ikke.</p>
-        <p class="ex-line t rv">Og lige så lidt kan tilfældigheden. Hvis aben ikke engang kan klare to ord, hvordan skulle denne bog så være opstået af sig selv?</p>
-        <p class="ex-line t rv">Og det er ligegyldigt, hvor mange universer der fandtes, eller hvor mange milliarder år der gik: <b>Tilfældigheden kunne aldrig have frembragt DNA, livet og alt, hvad der eksisterer.</b></p>
-        <div class="ex-bam rv"><p class="s">Dette beviser entydigt:</p><p class="b">Enhver bog har brug for en forfatter. Også livets bog.</p></div>
+        <p class="ex-line t rv">Videnskaben bekræfter det: Universet begyndte varmt og er blevet koldere lige siden. Reststrålingen fra denne begyndelse måles i dag til kun omkring 2,7 grader over det absolutte nulpunkt. <b>En begyndelse, man kan måle.</b></p>
+        <div class="ex-bam rv"><p class="s">Et første tegn:</p><p class="b">Universet kan ikke have eksisteret i al evighed.</p></div>
         <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="kapitel-1.html">Begynd hele rejsen →</a>
-          <a class="ex-btn ex-btn-alt" href="spoergsmaal.html">Jeg har et bestemt spørgsmål</a>
-          <button type="button" class="ex-more">Et eksempel mere →</button>
-        </div>
-      </article>
-      <article class="ex-panel is-hidden" id="ex-hus" role="tabpanel" aria-labelledby="tab-hus" data-scene="house">
-        <h2 class="ex-title">Huset</h2>
-        <div class="ex-hook"><p class="ex-hook-label">Et spørgsmål til dig</p><p class="ex-hook-q">Tror du, det er muligt, at et hus bygger sig selv, uden at nogen sætter delene sammen?</p></div>
-        <div class="ex-scene" aria-hidden="true"><div class="sc-house">🏠</div><div class="sc-trees"><span>🌲</span><span>🌳</span><span>🌲</span><span>🌳</span><span>🌲</span></div></div>
-        <p class="ex-line t rv">Tankeeksperiment: Forestil dig, at du går gennem en skov, hvor intet menneske nogensinde har været.</p>
-        <p class="ex-line t rv">Pludselig står du foran et færdigt hus – med vægge, vinduer, et tag og en dør.</p>
-        <p class="ex-line q rv">Ville du tro, at dette hus har bygget sig selv?</p>
-        <p class="ex-line no rv">Selvfølgelig ikke.</p>
-        <p class="ex-line t rv">Du ville straks vide: Nogen har planlagt og bygget det. Et hus har brug for en bygmester.</p>
-        <p class="ex-line t rv">Universet er uendeligt meget større og mere præcist bygget end noget hus. Hvordan skulle det så have skabt sig selv?</p>
-        <p class="ex-line q rv">Ville du for alvor påstå, at et hus har bygget sig selv, hvis man bare venter længe nok?</p>
-        <p class="ex-line no rv">Selvfølgelig ikke.</p>
-        <p class="ex-line t rv">Og alligevel påstår nogle netop det om universet. Men stjernerne, planeterne og de naturlove, som alting fungerer efter, er så nøjagtigt afstemt med hinanden, som ingen bygmester i verden nogensinde kunne gøre det.</p>
-        <div class="ex-bam rv"><p class="s">Dette beviser entydigt:</p><p class="b">Universet har brug for en Skaber.</p></div>
-        <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="kapitel-1.html">Begynd hele rejsen →</a>
-          <a class="ex-btn ex-btn-alt" href="spoergsmaal.html">Jeg har et bestemt spørgsmål</a>
-          <button type="button" class="ex-more">Et eksempel mere →</button>
+          <button type="button" class="ex-btn ex-btn-main ex-next">Videre til eksempel 2: Uret →</button>
+          <a class="ex-btn ex-btn-alt" href="kapitel-1.html">Begynd hele rejsen med det samme</a>
         </div>
       </article>
       <article class="ex-panel is-hidden" id="ex-ur" role="tabpanel" aria-labelledby="tab-ur" data-scene="battery">
@@ -157,31 +136,10 @@
         <p class="ex-line q rv">Ville du for alvor påstå, at et ur går for evigt, uden at batteriet nogensinde løber tør?</p>
         <p class="ex-line no rv">Selvfølgelig ikke.</p>
         <p class="ex-line t rv">Og lige så lidt universet. At stjernerne stadig lyser i dag, viser: Universets ur blev startet på et tidspunkt. <b>Og den, der startede det, kan ikke selv være en del af det.</b></p>
-        <div class="ex-bam rv"><p class="s">Dette beviser entydigt:</p><p class="b">Universet har brug for en Skaber.</p></div>
+        <div class="ex-bam rv"><p class="s">Et andet tegn:</p><p class="b">Universet havde en begyndelse – og noget satte det i gang.</p></div>
         <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="kapitel-1.html">Begynd hele rejsen →</a>
-          <a class="ex-btn ex-btn-alt" href="spoergsmaal.html">Jeg har et bestemt spørgsmål</a>
-          <button type="button" class="ex-more">Et eksempel mere →</button>
-        </div>
-      </article>
-      <article class="ex-panel is-hidden" id="ex-kaffe" role="tabpanel" aria-labelledby="tab-kaffe" data-scene="cup">
-        <h2 class="ex-title">Kaffen</h2>
-        <div class="ex-hook"><p class="ex-hook-label">Et spørgsmål til dig</p><p class="ex-hook-q">Tror du, det er muligt, at en kop kaffe stadig er varm efter en evighed på bordet?</p></div>
-        <div class="ex-scene" aria-hidden="true"><div class="sc-cup">☕<div class="sc-steam"><i></i><i></i><i></i></div></div><div class="sc-therm"><i></i></div></div>
-        <p class="ex-line t rv">Tankeeksperiment: Forestil dig, at du stiller en varm kop kaffe på bordet.</p>
-        <p class="ex-line t rv">Efter et stykke tid har den fået samme temperatur som rummet.</p>
-        <p class="ex-line q rv">Kunne en kop kaffe, der allerede har stået på bordet i en evighed, stadig være varm?</p>
-        <p class="ex-line no rv">Selvfølgelig ikke.</p>
-        <p class="ex-line t rv">Hvis universet var evigt, ville det for længst have samme temperatur overalt. Men stjernerne brænder stadig, mens rummet er koldt.</p>
-        <p class="ex-line t rv">Dette bekræfter igen: Universet havde en begyndelse. Og det, der har en begyndelse, har brug for en årsag.</p>
-        <p class="ex-line q rv">Ville du for alvor påstå, at en kop kaffe, der har stået på bordet i en evighed, stadig damper?</p>
-        <p class="ex-line no rv">Selvfølgelig ikke.</p>
-        <p class="ex-line t rv">Videnskaben bekræfter det: Universet begyndte varmt og er blevet koldere lige siden. Reststrålingen fra denne begyndelse måles i dag til kun omkring 2,7 grader over det absolutte nulpunkt. <b>En begyndelse, man kan måle.</b></p>
-        <div class="ex-bam rv"><p class="s">Dette beviser entydigt:</p><p class="b">Universet har brug for en Skaber.</p></div>
-        <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="kapitel-1.html">Begynd hele rejsen →</a>
-          <a class="ex-btn ex-btn-alt" href="spoergsmaal.html">Jeg har et bestemt spørgsmål</a>
-          <button type="button" class="ex-more">Et eksempel mere →</button>
+          <button type="button" class="ex-btn ex-btn-main ex-next">Videre til eksempel 3: Den lånte bog →</button>
+          <a class="ex-btn ex-btn-alt" href="kapitel-1.html">Begynd hele rejsen med det samme</a>
         </div>
       </article>
       <article class="ex-panel is-hidden" id="ex-bog" role="tabpanel" aria-labelledby="tab-bog" data-scene="chain">
@@ -197,11 +155,50 @@
         <p class="ex-line q rv">Ville du for alvor påstå, at bogen alligevel når frem til dig, bare fordi kæden er uendelig lang?</p>
         <p class="ex-line no rv">Selvfølgelig ikke. En uendelig kæde gør det ikke lettere, men umuligt.</p>
         <p class="ex-line t rv">Men du holder bogen i hænderne: Du eksisterer, verden eksisterer. <b>Altså må der i begyndelsen være nogen, der ikke har lånt den – en årsag, som ikke selv har brug for en årsag.</b></p>
-        <div class="ex-bam rv"><p class="s">Dette beviser entydigt:</p><p class="b">Der findes en Første Årsag: Skaberen.</p></div>
+        <div class="ex-bam rv"><p class="s">Et tredje tegn:</p><p class="b">I begyndelsen står en årsag, der ikke selv har brug for en årsag.</p></div>
+        <div class="ex-after rv">
+          <button type="button" class="ex-btn ex-btn-main ex-next">Videre til eksempel 4: Huset →</button>
+          <a class="ex-btn ex-btn-alt" href="kapitel-1.html">Begynd hele rejsen med det samme</a>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-hus" role="tabpanel" aria-labelledby="tab-hus" data-scene="house">
+        <h2 class="ex-title">Huset</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Et spørgsmål til dig</p><p class="ex-hook-q">Tror du, det er muligt, at et hus bygger sig selv, uden at nogen sætter delene sammen?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-house">🏠</div><div class="sc-trees"><span>🌲</span><span>🌳</span><span>🌲</span><span>🌳</span><span>🌲</span></div></div>
+        <p class="ex-line t rv">Tankeeksperiment: Forestil dig, at du går gennem en skov, hvor intet menneske nogensinde har været.</p>
+        <p class="ex-line t rv">Pludselig står du foran et færdigt hus – med vægge, vinduer, et tag og en dør.</p>
+        <p class="ex-line q rv">Ville du tro, at dette hus har bygget sig selv?</p>
+        <p class="ex-line no rv">Selvfølgelig ikke.</p>
+        <p class="ex-line t rv">Du ville straks vide: Nogen har planlagt og bygget det. Et hus har brug for en bygmester.</p>
+        <p class="ex-line t rv">Universet er uendeligt meget større og mere præcist bygget end noget hus. Hvordan skulle det så have skabt sig selv?</p>
+        <p class="ex-line q rv">Ville du for alvor påstå, at et hus har bygget sig selv, hvis man bare venter længe nok?</p>
+        <p class="ex-line no rv">Selvfølgelig ikke.</p>
+        <p class="ex-line t rv">Og alligevel påstår nogle netop det om universet. Men stjernerne, planeterne og de naturlove, som alting fungerer efter, er så nøjagtigt afstemt med hinanden, som ingen bygmester i verden nogensinde kunne gøre det.</p>
+        <div class="ex-bam rv"><p class="s">Alt peger i samme retning:</p><p class="b">Universet har brug for en Skaber.</p></div>
+        <div class="ex-after rv">
+          <button type="button" class="ex-btn ex-btn-main ex-next">Videre til eksempel 5: Abe &amp; DNA →</button>
+          <a class="ex-btn ex-btn-alt" href="kapitel-1.html">Begynd hele rejsen med det samme</a>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-abe" role="tabpanel" aria-labelledby="tab-abe" data-scene="typer">
+        <h2 class="ex-title">Abe &amp; DNA</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Et spørgsmål til dig</p><p class="ex-hook-q">Tror du, det er muligt, at en abe skriver en hel bog?</p></div>
+        <div class="ex-scene tall" aria-hidden="true"><div class="sc-typer" data-target="EN SKABER" data-keys="ABCDEFGHIJKLMNOPQRSTUVWXYZÆØÅ "><div class="row"><span>Mål</span><span>30 taster · tilfældigt</span></div><div class="target">EN SKABER</div><div class="try">_</div><div class="cnt"><span>Forsøg<br><strong class="n">0</strong></span><span class="r">Træffere<br><strong class="hit">0</strong></span></div></div></div>
+        <p class="ex-line t rv">Tankeeksperiment: Forestil dig, at en abe sidder foran en skrivemaskine og trykker tilfældigt på tasterne.</p>
+        <p class="ex-line q rv">Ville den nogensinde skrive blot de to ord „EN SKABER“ rigtigt?</p>
+        <p class="ex-line fact rv">For disse 9 tegn findes der over 19,6 billioner muligheder – og kun én af dem er den rigtige. Selv hvis den trykkede på en tast hvert sekund, ville den i gennemsnit bruge over 5 millioner år.</p>
+        <p class="ex-line q rv">Og en hel bog?</p>
+        <p class="ex-line no rv">Selvfølgelig ikke.</p>
+        <p class="ex-line t rv">Se nu ind i din egen krop: I hver eneste celle findes dit DNA – en bog med omkring 3 milliarder bogstaver, alle i den rigtige rækkefølge.</p>
+        <p class="ex-line t rv">Og DNA er ikke bare en bog. Det er en byggeplan: Det indeholder vejledningen til, hvordan dit hjerte, dine øjne og din hjerne bygges, hvor hver del hører hjemme, og hvornår den skal dannes.</p>
+        <p class="ex-line q rv">Ville du for alvor påstå, at en abe kunne skrive sådan noget?</p>
+        <p class="ex-line no rv">Selvfølgelig ikke.</p>
+        <p class="ex-line t rv">Og lige så lidt kan tilfældigheden. Hvis aben ikke engang kan klare to ord, hvordan skulle denne bog så være opstået af sig selv?</p>
+        <p class="ex-line t rv">Og det er ligegyldigt, hvor mange universer der fandtes, eller hvor mange milliarder år der gik: <b>Tilfældigheden kunne aldrig have frembragt DNA, livet og alt, hvad der eksisterer.</b></p>
+        <div class="ex-bam ex-bam-long rv"><p class="s">Alle tegn tilsammen viser:</p><p class="b">Hverken tilfældighed eller en åndløs kraft kan have skabt universet, livet og mennesket. Det kan kun en almægtig og alvidende Skaber.</p></div>
         <div class="ex-after rv">
           <a class="ex-btn ex-btn-main" href="kapitel-1.html">Begynd hele rejsen →</a>
           <a class="ex-btn ex-btn-alt" href="spoergsmaal.html">Jeg har et bestemt spørgsmål</a>
-          <button type="button" class="ex-more">Et eksempel mere →</button>
         </div>
       </article>
       </div>
@@ -348,7 +345,7 @@
     <p class="footer-ai">Rejsen er oprindeligt skrevet på tysk. Alle oversættelser er lavet med AI, ligesom dele af den tyske hjemmeside.</p>
   </footer>
 
-  <script src="../js/main.js?v=20261214c"></script>
-  <script src="../js/home.js?v=20261214c"></script>
+  <script src="../js/main.js?v=20261214d"></script>
+  <script src="../js/home.js?v=20261214d"></script>
 </body>
 </html>

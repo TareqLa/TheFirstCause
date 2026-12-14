@@ -15,6 +15,7 @@
   <link rel="alternate" hreflang="it" href="https://whygodexists.org/it/">
   <link rel="alternate" hreflang="hi" href="https://whygodexists.org/hi/">
   <link rel="alternate" hreflang="da" href="https://whygodexists.org/da/">
+  <link rel="alternate" hreflang="tr" href="https://whygodexists.org/tr/">
   <link rel="alternate" hreflang="x-default" href="https://whygodexists.org/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="La Cause Première">
@@ -48,9 +49,9 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="../css/fonts.css?v=20261214c">
-  <link rel="stylesheet" href="../css/style.css?v=20261214c">
-  <link rel="stylesheet" href="../css/home.css?v=20261214c">
+  <link rel="stylesheet" href="../css/fonts.css?v=20261214d">
+  <link rel="stylesheet" href="../css/style.css?v=20261214d">
+  <link rel="stylesheet" href="../css/home.css?v=20261214d">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 </head>
 <body class="home">
@@ -62,7 +63,7 @@
   <nav class="topnav">
     <a class="brand" href="index.html"><span class="brand-mark">✦</span> <span class="brand-text">La Cause Première</span></a>
     <div class="nav-stations">
-      <span class="nav-label">Le voyage</span>
+      <a class="nav-label" href="#voyage">Le voyage <span class="nav-label-arrow" aria-hidden="true">↓</span></a>
       <a href="chapitre-1.html" title="Étape 1">I</a>
       <a href="chapitre-2.html" title="Étape 2">II</a>
       <a href="chapitre-3.html" title="Étape 3">III</a>
@@ -80,6 +81,7 @@
         <a href="../it/index.html" hreflang="it">IT</a>
         <a href="../hi/index.html" hreflang="hi">HI</a>
         <a href="../da/index.html" hreflang="da">DA</a>
+        <a href="../tr/index.html" hreflang="tr">TR</a>
       </span>
     </div>
   </nav>
@@ -87,7 +89,7 @@
   <!-- ============ HEADING ============ -->
   <header class="home-head">
     <p class="home-kicker">Existe-t-il un Créateur ?</p>
-    <h1>Choisis un exemple. La réponse est toujours la même.</h1>
+    <h1>Cinq exemples, pas à pas. À la fin, une image claire se dessine.</h1>
     <div class="resume-banner" id="resumeBanner" hidden></div>
   </header>
 
@@ -95,53 +97,30 @@
     <!-- ============ EXAMPLES ============ -->
     <section class="examples" id="exemples" aria-label="Exemples">
       <div class="ex-tabs" role="tablist" aria-label="Exemples">
-        <button type="button" class="ex-tab" role="tab" id="tab-affe" aria-controls="ex-affe" aria-selected="true" tabindex="0"><span aria-hidden="true">🧬</span> Singe et ADN</button>
-        <button type="button" class="ex-tab" role="tab" id="tab-haus" aria-controls="ex-haus" aria-selected="false" tabindex="-1"><span aria-hidden="true">🏠</span> La maison</button>
-        <button type="button" class="ex-tab" role="tab" id="tab-uhr" aria-controls="ex-uhr" aria-selected="false" tabindex="-1"><span aria-hidden="true">🔋</span> L'horloge</button>
-        <button type="button" class="ex-tab" role="tab" id="tab-kaffee" aria-controls="ex-kaffee" aria-selected="false" tabindex="-1"><span aria-hidden="true">☕</span> Le café</button>
-        <button type="button" class="ex-tab" role="tab" id="tab-buch" aria-controls="ex-buch" aria-selected="false" tabindex="-1"><span aria-hidden="true">📖</span> Le livre emprunté</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-kaffee" aria-controls="ex-kaffee" aria-selected="true" tabindex="0"><span class="ex-n" aria-hidden="true">1</span><span aria-hidden="true">☕</span> Le café</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-uhr" aria-controls="ex-uhr" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">2</span><span aria-hidden="true">🔋</span> L'horloge</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-buch" aria-controls="ex-buch" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">3</span><span aria-hidden="true">📖</span> Le livre emprunté</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-haus" aria-controls="ex-haus" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">4</span><span aria-hidden="true">🏠</span> La maison</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-affe" aria-controls="ex-affe" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">5</span><span aria-hidden="true">🧬</span> Singe et ADN</button>
       </div>
       <div class="ex-story">
-      <article class="ex-panel" id="ex-affe" role="tabpanel" aria-labelledby="tab-affe" data-scene="typer">
-        <h2 class="ex-title">Singe et ADN</h2>
-        <div class="ex-hook"><p class="ex-hook-label">Une question pour toi</p><p class="ex-hook-q">Crois-tu possible qu'un singe écrive un livre entier ?</p></div>
-        <div class="ex-scene tall" aria-hidden="true"><div class="sc-typer" data-target="LA SOURCE" data-keys="ABCDEFGHIJKLMNOPQRSTUVWXYZ "><div class="row"><span>Cible</span><span>27 touches · au hasard</span></div><div class="target">LA SOURCE</div><div class="try">_</div><div class="cnt"><span>Essais<br><strong class="n">0</strong></span><span class="r">Réussites<br><strong class="hit">0</strong></span></div></div></div>
-        <p class="ex-line t rv">Expérience de pensée : imagine un singe assis devant une machine à écrire, qui appuie sur les touches au hasard.</p>
-        <p class="ex-line q rv">Écrirait-il un jour correctement ne serait-ce que les deux mots « LA SOURCE » ?</p>
-        <p class="ex-line fact rv">Pour ces 9 caractères, il existe plus de 7 600 milliards de possibilités – et une seule est la bonne. Même s'il appuyait sur une touche chaque seconde, il lui faudrait en moyenne plus de 2 millions d'années.</p>
-        <p class="ex-line q rv">Et un livre entier ?</p>
+      <article class="ex-panel" id="ex-kaffee" role="tabpanel" aria-labelledby="tab-kaffee" data-scene="cup">
+        <h2 class="ex-title">Le café</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Une question pour toi</p><p class="ex-hook-q">Crois-tu possible qu'un café soit encore chaud après une éternité sur la table ?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-cup">☕<div class="sc-steam"><i></i><i></i><i></i></div></div><div class="sc-therm"><i></i></div></div>
+        <p class="ex-line t rv">Expérience de pensée : imagine que tu poses une tasse de café chaud sur la table.</p>
+        <p class="ex-line t rv">Au bout d'un moment, elle a pris la température de la pièce.</p>
+        <p class="ex-line q rv">Une tasse de café posée sur la table depuis une éternité pourrait-elle encore être chaude ?</p>
         <p class="ex-line no rv">Évidemment non.</p>
-        <p class="ex-line t rv">Regarde maintenant dans ton propre corps : dans chaque cellule se trouve ton ADN – un livre d'environ 3 milliards de lettres, toutes dans le bon ordre.</p>
-        <p class="ex-line t rv">Et l'ADN n'est pas simplement un livre. C'est un plan de construction : il contient les instructions pour construire ton cœur, tes yeux et ton cerveau, la place de chaque élément et le moment où il doit se former.</p>
-        <p class="ex-line q rv">Affirmerais-tu sérieusement qu'un singe pourrait écrire une chose pareille ?</p>
+        <p class="ex-line t rv">Si l'univers était éternel, il aurait depuis longtemps la même température partout. Pourtant, les étoiles brûlent encore, alors que l'espace est froid.</p>
+        <p class="ex-line t rv">Cela signifie : l'univers a eu un commencement. Et ce qui a un commencement a besoin d'une cause.</p>
+        <p class="ex-line q rv">Affirmerais-tu sérieusement qu'un café posé sur la table depuis une éternité fume encore ?</p>
         <p class="ex-line no rv">Évidemment non.</p>
-        <p class="ex-line t rv">Et le hasard non plus. Si le singe n'arrive même pas à écrire deux mots, comment ce livre aurait-il pu apparaître tout seul ?</p>
-        <p class="ex-line t rv">Et peu importe combien d'univers il y aurait ou combien de milliards d'années s'écouleraient : <b>le hasard n'aurait jamais pu produire l'ADN, la vie et tout ce qui existe.</b></p>
-        <div class="ex-bam rv"><p class="s">Cela prouve sans équivoque :</p><p class="b">Tout livre a besoin d'un auteur. Le livre de la vie aussi.</p></div>
+        <p class="ex-line t rv">La science le confirme : l'univers a commencé chaud et se refroidit depuis. Le rayonnement résiduel de ce commencement est mesuré aujourd'hui à seulement environ 2,7 degrés au-dessus du zéro absolu. <b>Un commencement que l'on peut mesurer.</b></p>
+        <div class="ex-bam rv"><p class="s">Un premier indice :</p><p class="b">L'univers ne peut pas exister depuis l'éternité.</p></div>
         <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="chapitre-1.html">Commencer tout le voyage →</a>
-          <a class="ex-btn ex-btn-alt" href="questions.html">J'ai une question précise</a>
-          <button type="button" class="ex-more">Encore un exemple →</button>
-        </div>
-      </article>
-      <article class="ex-panel is-hidden" id="ex-haus" role="tabpanel" aria-labelledby="tab-haus" data-scene="house">
-        <h2 class="ex-title">La maison</h2>
-        <div class="ex-hook"><p class="ex-hook-label">Une question pour toi</p><p class="ex-hook-q">Crois-tu possible qu'une maison se construise toute seule, sans que personne n'assemble les pièces ?</p></div>
-        <div class="ex-scene" aria-hidden="true"><div class="sc-house">🏠</div><div class="sc-trees"><span>🌲</span><span>🌳</span><span>🌲</span><span>🌳</span><span>🌲</span></div></div>
-        <p class="ex-line t rv">Expérience de pensée : imagine que tu marches dans une forêt où aucun être humain n'a jamais mis les pieds.</p>
-        <p class="ex-line t rv">Soudain, tu te trouves devant une maison terminée – avec des murs, des fenêtres, un toit et une porte.</p>
-        <p class="ex-line q rv">Croirais-tu que cette maison s'est construite toute seule ?</p>
-        <p class="ex-line no rv">Évidemment non.</p>
-        <p class="ex-line t rv">Tu saurais tout de suite : quelqu'un l'a conçue et construite. Une maison a besoin d'un bâtisseur.</p>
-        <p class="ex-line t rv">L'univers est infiniment plus grand et plus précisément construit que n'importe quelle maison. Comment pourrait-il alors s'être créé lui-même ?</p>
-        <p class="ex-line q rv">Affirmerais-tu sérieusement qu'une maison se construit toute seule, pourvu qu'on attende assez longtemps ?</p>
-        <p class="ex-line no rv">Évidemment non.</p>
-        <p class="ex-line t rv">Et pourtant, certains affirment exactement cela à propos de l'univers. Or les étoiles, les planètes et les lois de la nature selon lesquelles tout fonctionne sont accordées entre elles avec une précision qu'aucun bâtisseur au monde ne pourrait jamais atteindre.</p>
-        <div class="ex-bam rv"><p class="s">Cela prouve sans équivoque :</p><p class="b">L'univers a besoin d'un Créateur.</p></div>
-        <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="chapitre-1.html">Commencer tout le voyage →</a>
-          <a class="ex-btn ex-btn-alt" href="questions.html">J'ai une question précise</a>
-          <button type="button" class="ex-more">Encore un exemple →</button>
+          <button type="button" class="ex-btn ex-btn-main ex-next">Passer à l'exemple 2 : L'horloge →</button>
+          <a class="ex-btn ex-btn-alt" href="chapitre-1.html">Commencer directement tout le voyage</a>
         </div>
       </article>
       <article class="ex-panel is-hidden" id="ex-uhr" role="tabpanel" aria-labelledby="tab-uhr" data-scene="battery">
@@ -157,31 +136,10 @@
         <p class="ex-line q rv">Affirmerais-tu sérieusement qu'une horloge fonctionne éternellement sans que sa pile ne s'épuise jamais ?</p>
         <p class="ex-line no rv">Évidemment non.</p>
         <p class="ex-line t rv">Et l'univers non plus. Que les étoiles brillent encore aujourd'hui le montre : l'horloge de l'univers a été mise en marche à un moment donné. <b>Et celui qui l'a mise en marche ne peut pas lui-même en faire partie.</b></p>
-        <div class="ex-bam rv"><p class="s">Cela prouve sans équivoque :</p><p class="b">L'univers a besoin d'un Créateur.</p></div>
+        <div class="ex-bam rv"><p class="s">Un deuxième indice :</p><p class="b">L'univers a eu un commencement – et quelque chose l'a mis en marche.</p></div>
         <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="chapitre-1.html">Commencer tout le voyage →</a>
-          <a class="ex-btn ex-btn-alt" href="questions.html">J'ai une question précise</a>
-          <button type="button" class="ex-more">Encore un exemple →</button>
-        </div>
-      </article>
-      <article class="ex-panel is-hidden" id="ex-kaffee" role="tabpanel" aria-labelledby="tab-kaffee" data-scene="cup">
-        <h2 class="ex-title">Le café</h2>
-        <div class="ex-hook"><p class="ex-hook-label">Une question pour toi</p><p class="ex-hook-q">Crois-tu possible qu'un café soit encore chaud après une éternité sur la table ?</p></div>
-        <div class="ex-scene" aria-hidden="true"><div class="sc-cup">☕<div class="sc-steam"><i></i><i></i><i></i></div></div><div class="sc-therm"><i></i></div></div>
-        <p class="ex-line t rv">Expérience de pensée : imagine que tu poses une tasse de café chaud sur la table.</p>
-        <p class="ex-line t rv">Au bout d'un moment, elle a pris la température de la pièce.</p>
-        <p class="ex-line q rv">Une tasse de café posée sur la table depuis une éternité pourrait-elle encore être chaude ?</p>
-        <p class="ex-line no rv">Évidemment non.</p>
-        <p class="ex-line t rv">Si l'univers était éternel, il aurait depuis longtemps la même température partout. Pourtant, les étoiles brûlent encore, alors que l'espace est froid.</p>
-        <p class="ex-line t rv">Cela confirme une nouvelle fois : l'univers a eu un commencement. Et ce qui a un commencement a besoin d'une cause.</p>
-        <p class="ex-line q rv">Affirmerais-tu sérieusement qu'un café posé sur la table depuis une éternité fume encore ?</p>
-        <p class="ex-line no rv">Évidemment non.</p>
-        <p class="ex-line t rv">La science le confirme : l'univers a commencé chaud et se refroidit depuis. Le rayonnement résiduel de ce commencement est mesuré aujourd'hui à seulement environ 2,7 degrés au-dessus du zéro absolu. <b>Un commencement que l'on peut mesurer.</b></p>
-        <div class="ex-bam rv"><p class="s">Cela prouve sans équivoque :</p><p class="b">L'univers a besoin d'un Créateur.</p></div>
-        <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="chapitre-1.html">Commencer tout le voyage →</a>
-          <a class="ex-btn ex-btn-alt" href="questions.html">J'ai une question précise</a>
-          <button type="button" class="ex-more">Encore un exemple →</button>
+          <button type="button" class="ex-btn ex-btn-main ex-next">Passer à l'exemple 3 : Le livre emprunté →</button>
+          <a class="ex-btn ex-btn-alt" href="chapitre-1.html">Commencer directement tout le voyage</a>
         </div>
       </article>
       <article class="ex-panel is-hidden" id="ex-buch" role="tabpanel" aria-labelledby="tab-buch" data-scene="chain">
@@ -197,11 +155,50 @@
         <p class="ex-line q rv">Affirmerais-tu sérieusement que le livre t'arrive quand même, simplement parce que la chaîne est infiniment longue ?</p>
         <p class="ex-line no rv">Évidemment non. Une chaîne infinie ne rend pas la chose plus facile, mais impossible.</p>
         <p class="ex-line t rv">Pourtant, tu as le livre entre les mains : tu existes, le monde existe. <b>Il doit donc y avoir au début quelqu'un qui ne l'a pas emprunté – une cause qui n'a elle-même besoin d'aucune cause.</b></p>
-        <div class="ex-bam rv"><p class="s">Cela prouve sans équivoque :</p><p class="b">Il existe une Cause Première : le Créateur.</p></div>
+        <div class="ex-bam rv"><p class="s">Un troisième indice :</p><p class="b">Au commencement se trouve une cause qui n'a elle-même besoin d'aucune cause.</p></div>
+        <div class="ex-after rv">
+          <button type="button" class="ex-btn ex-btn-main ex-next">Passer à l'exemple 4 : La maison →</button>
+          <a class="ex-btn ex-btn-alt" href="chapitre-1.html">Commencer directement tout le voyage</a>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-haus" role="tabpanel" aria-labelledby="tab-haus" data-scene="house">
+        <h2 class="ex-title">La maison</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Une question pour toi</p><p class="ex-hook-q">Crois-tu possible qu'une maison se construise toute seule, sans que personne n'assemble les pièces ?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-house">🏠</div><div class="sc-trees"><span>🌲</span><span>🌳</span><span>🌲</span><span>🌳</span><span>🌲</span></div></div>
+        <p class="ex-line t rv">Expérience de pensée : imagine que tu marches dans une forêt où aucun être humain n'a jamais mis les pieds.</p>
+        <p class="ex-line t rv">Soudain, tu te trouves devant une maison terminée – avec des murs, des fenêtres, un toit et une porte.</p>
+        <p class="ex-line q rv">Croirais-tu que cette maison s'est construite toute seule ?</p>
+        <p class="ex-line no rv">Évidemment non.</p>
+        <p class="ex-line t rv">Tu saurais tout de suite : quelqu'un l'a conçue et construite. Une maison a besoin d'un bâtisseur.</p>
+        <p class="ex-line t rv">L'univers est infiniment plus grand et plus précisément construit que n'importe quelle maison. Comment pourrait-il alors s'être créé lui-même ?</p>
+        <p class="ex-line q rv">Affirmerais-tu sérieusement qu'une maison se construit toute seule, pourvu qu'on attende assez longtemps ?</p>
+        <p class="ex-line no rv">Évidemment non.</p>
+        <p class="ex-line t rv">Et pourtant, certains affirment exactement cela à propos de l'univers. Or les étoiles, les planètes et les lois de la nature selon lesquelles tout fonctionne sont accordées entre elles avec une précision qu'aucun bâtisseur au monde ne pourrait jamais atteindre.</p>
+        <div class="ex-bam rv"><p class="s">Tout va dans la même direction :</p><p class="b">L'univers a besoin d'un Créateur.</p></div>
+        <div class="ex-after rv">
+          <button type="button" class="ex-btn ex-btn-main ex-next">Passer à l'exemple 5 : Singe et ADN →</button>
+          <a class="ex-btn ex-btn-alt" href="chapitre-1.html">Commencer directement tout le voyage</a>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-affe" role="tabpanel" aria-labelledby="tab-affe" data-scene="typer">
+        <h2 class="ex-title">Singe et ADN</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Une question pour toi</p><p class="ex-hook-q">Crois-tu possible qu'un singe écrive un livre entier ?</p></div>
+        <div class="ex-scene tall" aria-hidden="true"><div class="sc-typer" data-target="LA SOURCE" data-keys="ABCDEFGHIJKLMNOPQRSTUVWXYZ "><div class="row"><span>Cible</span><span>27 touches · au hasard</span></div><div class="target">LA SOURCE</div><div class="try">_</div><div class="cnt"><span>Essais<br><strong class="n">0</strong></span><span class="r">Réussites<br><strong class="hit">0</strong></span></div></div></div>
+        <p class="ex-line t rv">Expérience de pensée : imagine un singe assis devant une machine à écrire, qui appuie sur les touches au hasard.</p>
+        <p class="ex-line q rv">Écrirait-il un jour correctement ne serait-ce que les deux mots « LA SOURCE » ?</p>
+        <p class="ex-line fact rv">Pour ces 9 caractères, il existe plus de 7 600 milliards de possibilités – et une seule est la bonne. Même s'il appuyait sur une touche chaque seconde, il lui faudrait en moyenne plus de 2 millions d'années.</p>
+        <p class="ex-line q rv">Et un livre entier ?</p>
+        <p class="ex-line no rv">Évidemment non.</p>
+        <p class="ex-line t rv">Regarde maintenant dans ton propre corps : dans chaque cellule se trouve ton ADN – un livre d'environ 3 milliards de lettres, toutes dans le bon ordre.</p>
+        <p class="ex-line t rv">Et l'ADN n'est pas simplement un livre. C'est un plan de construction : il contient les instructions pour construire ton cœur, tes yeux et ton cerveau, la place de chaque élément et le moment où il doit se former.</p>
+        <p class="ex-line q rv">Affirmerais-tu sérieusement qu'un singe pourrait écrire une chose pareille ?</p>
+        <p class="ex-line no rv">Évidemment non.</p>
+        <p class="ex-line t rv">Et le hasard non plus. Si le singe n'arrive même pas à écrire deux mots, comment ce livre aurait-il pu apparaître tout seul ?</p>
+        <p class="ex-line t rv">Et peu importe combien d'univers il y aurait ou combien de milliards d'années s'écouleraient : <b>le hasard n'aurait jamais pu produire l'ADN, la vie et tout ce qui existe.</b></p>
+        <div class="ex-bam ex-bam-long rv"><p class="s">Tous les indices réunis montrent :</p><p class="b">Ni le hasard ni une force sans esprit n'ont pu créer l'univers, la vie et l'être humain. Seul un Créateur tout-puissant et omniscient le peut.</p></div>
         <div class="ex-after rv">
           <a class="ex-btn ex-btn-main" href="chapitre-1.html">Commencer tout le voyage →</a>
           <a class="ex-btn ex-btn-alt" href="questions.html">J'ai une question précise</a>
-          <button type="button" class="ex-more">Encore un exemple →</button>
         </div>
       </article>
       </div>
@@ -348,7 +345,7 @@
     <p class="footer-ai">Le voyage a été écrit à l'origine en allemand. Toutes les traductions ont été réalisées avec l'IA, de même que certaines parties du site en allemand.</p>
   </footer>
 
-  <script src="../js/main.js?v=20261214c"></script>
-  <script src="../js/home.js?v=20261214c"></script>
+  <script src="../js/main.js?v=20261214d"></script>
+  <script src="../js/home.js?v=20261214d"></script>
 </body>
 </html>

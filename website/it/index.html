@@ -15,6 +15,7 @@
   <link rel="alternate" hreflang="it" href="https://whygodexists.org/it/">
   <link rel="alternate" hreflang="hi" href="https://whygodexists.org/hi/">
   <link rel="alternate" hreflang="da" href="https://whygodexists.org/da/">
+  <link rel="alternate" hreflang="tr" href="https://whygodexists.org/tr/">
   <link rel="alternate" hreflang="x-default" href="https://whygodexists.org/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="La Causa Prima">
@@ -48,9 +49,9 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="../css/fonts.css?v=20261214c">
-  <link rel="stylesheet" href="../css/style.css?v=20261214c">
-  <link rel="stylesheet" href="../css/home.css?v=20261214c">
+  <link rel="stylesheet" href="../css/fonts.css?v=20261214d">
+  <link rel="stylesheet" href="../css/style.css?v=20261214d">
+  <link rel="stylesheet" href="../css/home.css?v=20261214d">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 </head>
 <body class="home">
@@ -62,7 +63,7 @@
   <nav class="topnav">
     <a class="brand" href="index.html"><span class="brand-mark">✦</span> <span class="brand-text">La Causa Prima</span></a>
     <div class="nav-stations">
-      <span class="nav-label">Il viaggio</span>
+      <a class="nav-label" href="#viaggio">Il viaggio <span class="nav-label-arrow" aria-hidden="true">↓</span></a>
       <a href="capitolo-1.html" title="Tappa 1">I</a>
       <a href="capitolo-2.html" title="Tappa 2">II</a>
       <a href="capitolo-3.html" title="Tappa 3">III</a>
@@ -80,6 +81,7 @@
         <a href="index.html" class="is-active" hreflang="it">IT</a>
         <a href="../hi/index.html" hreflang="hi">HI</a>
         <a href="../da/index.html" hreflang="da">DA</a>
+        <a href="../tr/index.html" hreflang="tr">TR</a>
       </span>
     </div>
   </nav>
@@ -87,7 +89,7 @@
   <!-- ============ HEADING ============ -->
   <header class="home-head">
     <p class="home-kicker">Esiste un Creatore?</p>
-    <h1>Scegli un esempio. La risposta è sempre la stessa.</h1>
+    <h1>Cinque esempi, passo dopo passo. Alla fine emerge un quadro chiaro.</h1>
     <div class="resume-banner" id="resumeBanner" hidden></div>
   </header>
 
@@ -95,53 +97,30 @@
     <!-- ============ EXAMPLES ============ -->
     <section class="examples" id="esempi" aria-label="Esempi">
       <div class="ex-tabs" role="tablist" aria-label="Esempi">
-        <button type="button" class="ex-tab" role="tab" id="tab-affe" aria-controls="ex-affe" aria-selected="true" tabindex="0"><span aria-hidden="true">🧬</span> Scimmia e DNA</button>
-        <button type="button" class="ex-tab" role="tab" id="tab-haus" aria-controls="ex-haus" aria-selected="false" tabindex="-1"><span aria-hidden="true">🏠</span> La casa</button>
-        <button type="button" class="ex-tab" role="tab" id="tab-uhr" aria-controls="ex-uhr" aria-selected="false" tabindex="-1"><span aria-hidden="true">🔋</span> L'orologio</button>
-        <button type="button" class="ex-tab" role="tab" id="tab-kaffee" aria-controls="ex-kaffee" aria-selected="false" tabindex="-1"><span aria-hidden="true">☕</span> Il caffè</button>
-        <button type="button" class="ex-tab" role="tab" id="tab-buch" aria-controls="ex-buch" aria-selected="false" tabindex="-1"><span aria-hidden="true">📖</span> Il libro in prestito</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-kaffee" aria-controls="ex-kaffee" aria-selected="true" tabindex="0"><span class="ex-n" aria-hidden="true">1</span><span aria-hidden="true">☕</span> Il caffè</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-uhr" aria-controls="ex-uhr" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">2</span><span aria-hidden="true">🔋</span> L'orologio</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-buch" aria-controls="ex-buch" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">3</span><span aria-hidden="true">📖</span> Il libro in prestito</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-haus" aria-controls="ex-haus" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">4</span><span aria-hidden="true">🏠</span> La casa</button>
+        <button type="button" class="ex-tab" role="tab" id="tab-affe" aria-controls="ex-affe" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">5</span><span aria-hidden="true">🧬</span> Scimmia e DNA</button>
       </div>
       <div class="ex-story">
-      <article class="ex-panel" id="ex-affe" role="tabpanel" aria-labelledby="tab-affe" data-scene="typer">
-        <h2 class="ex-title">Scimmia e DNA</h2>
-        <div class="ex-hook"><p class="ex-hook-label">Una domanda per te</p><p class="ex-hook-q">Ritieni possibile che una scimmia scriva un libro intero?</p></div>
-        <div class="ex-scene tall" aria-hidden="true"><div class="sc-typer" data-target="UNA CAUSA" data-keys="ABCDEFGHILMNOPQRSTUVZ "><div class="row"><span>Obiettivo</span><span>22 tasti · a caso</span></div><div class="target">UNA CAUSA</div><div class="try">_</div><div class="cnt"><span>Tentativi<br><strong class="n">0</strong></span><span class="r">Centri<br><strong class="hit">0</strong></span></div></div></div>
-        <p class="ex-line t rv">Esperimento mentale: immagina una scimmia seduta davanti a una macchina da scrivere, che preme i tasti a caso.</p>
-        <p class="ex-line q rv">Riuscirebbe mai a scrivere correttamente anche solo le due parole «UNA CAUSA»?</p>
-        <p class="ex-line fact rv">Per questi 9 caratteri ci sono oltre 1.200 miliardi di possibilità – e solo una è giusta. Anche premendo un tasto al secondo, le servirebbero in media oltre 340.000 anni.</p>
-        <p class="ex-line q rv">E un libro intero?</p>
+      <article class="ex-panel" id="ex-kaffee" role="tabpanel" aria-labelledby="tab-kaffee" data-scene="cup">
+        <h2 class="ex-title">Il caffè</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Una domanda per te</p><p class="ex-hook-q">Ritieni possibile che un caffè sia ancora caldo dopo un'eternità sul tavolo?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-cup">☕<div class="sc-steam"><i></i><i></i><i></i></div></div><div class="sc-therm"><i></i></div></div>
+        <p class="ex-line t rv">Esperimento mentale: immagina di posare una tazza di caffè caldo sul tavolo.</p>
+        <p class="ex-line t rv">Dopo un po' ha preso la temperatura della stanza.</p>
+        <p class="ex-line q rv">Una tazza di caffè che sta sul tavolo da un'eternità potrebbe essere ancora calda?</p>
         <p class="ex-line no rv">Ovviamente no.</p>
-        <p class="ex-line t rv">Ora guarda dentro il tuo corpo: in ogni cellula c'è il tuo DNA – un libro di circa 3 miliardi di lettere, tutte nell'ordine giusto.</p>
-        <p class="ex-line t rv">E il DNA non è semplicemente un libro. È un progetto: contiene le istruzioni su come vengono costruiti il tuo cuore, i tuoi occhi e il tuo cervello, dove va ogni parte e quando deve formarsi.</p>
-        <p class="ex-line q rv">Affermeresti seriamente che una scimmia potrebbe scrivere una cosa del genere?</p>
+        <p class="ex-line t rv">Se l'universo fosse eterno, avrebbe da tempo la stessa temperatura ovunque. Eppure le stelle bruciano ancora, mentre lo spazio è freddo.</p>
+        <p class="ex-line t rv">Questo significa: l'universo ha avuto un inizio. E ciò che ha un inizio ha bisogno di una causa.</p>
+        <p class="ex-line q rv">Affermeresti seriamente che un caffè che sta sul tavolo da un'eternità fuma ancora?</p>
         <p class="ex-line no rv">Ovviamente no.</p>
-        <p class="ex-line t rv">E nemmeno il caso. Se la scimmia non riesce a scrivere nemmeno due parole, come potrebbe questo libro essere nato da solo?</p>
-        <p class="ex-line t rv">E non importa quanti universi ci siano o quanti miliardi di anni passino: <b>il caso non avrebbe mai potuto produrre il DNA, la vita e tutto ciò che esiste.</b></p>
-        <div class="ex-bam rv"><p class="s">Questo prova inequivocabilmente:</p><p class="b">Ogni libro ha bisogno di un autore. Anche il libro della vita.</p></div>
+        <p class="ex-line t rv">La scienza lo conferma: l'universo è iniziato caldo e da allora si raffredda. La radiazione residua di questo inizio si misura oggi a soli circa 2,7 gradi sopra lo zero assoluto. <b>Un inizio che si può misurare.</b></p>
+        <div class="ex-bam rv"><p class="s">Un primo indizio:</p><p class="b">L'universo non può esistere dall'eternità.</p></div>
         <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="capitolo-1.html">Inizia tutto il viaggio →</a>
-          <a class="ex-btn ex-btn-alt" href="domande.html">Ho una domanda precisa</a>
-          <button type="button" class="ex-more">Un altro esempio →</button>
-        </div>
-      </article>
-      <article class="ex-panel is-hidden" id="ex-haus" role="tabpanel" aria-labelledby="tab-haus" data-scene="house">
-        <h2 class="ex-title">La casa</h2>
-        <div class="ex-hook"><p class="ex-hook-label">Una domanda per te</p><p class="ex-hook-q">Ritieni possibile che una casa si costruisca da sola, senza che nessuno ne metta insieme i pezzi?</p></div>
-        <div class="ex-scene" aria-hidden="true"><div class="sc-house">🏠</div><div class="sc-trees"><span>🌲</span><span>🌳</span><span>🌲</span><span>🌳</span><span>🌲</span></div></div>
-        <p class="ex-line t rv">Esperimento mentale: immagina di camminare in una foresta dove nessun essere umano è mai stato.</p>
-        <p class="ex-line t rv">All'improvviso ti trovi davanti a una casa finita – con pareti, finestre, un tetto e una porta.</p>
-        <p class="ex-line q rv">Crederesti che questa casa si sia costruita da sola?</p>
-        <p class="ex-line no rv">Ovviamente no.</p>
-        <p class="ex-line t rv">Lo sapresti subito: qualcuno l'ha progettata e costruita. Una casa ha bisogno di un costruttore.</p>
-        <p class="ex-line t rv">L'universo è infinitamente più grande e costruito con molta più precisione di qualsiasi casa. Come potrebbe allora essersi creato da solo?</p>
-        <p class="ex-line q rv">Affermeresti seriamente che una casa si costruisce da sola, se solo si aspetta abbastanza a lungo?</p>
-        <p class="ex-line no rv">Ovviamente no.</p>
-        <p class="ex-line t rv">Eppure c'è chi afferma esattamente questo dell'universo. Ma le stelle, i pianeti e le leggi della natura secondo cui tutto funziona sono accordati tra loro con una precisione che nessun costruttore al mondo potrebbe mai raggiungere.</p>
-        <div class="ex-bam rv"><p class="s">Questo prova inequivocabilmente:</p><p class="b">L'universo ha bisogno di un Creatore.</p></div>
-        <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="capitolo-1.html">Inizia tutto il viaggio →</a>
-          <a class="ex-btn ex-btn-alt" href="domande.html">Ho una domanda precisa</a>
-          <button type="button" class="ex-more">Un altro esempio →</button>
+          <button type="button" class="ex-btn ex-btn-main ex-next">Vai all'esempio 2: L'orologio →</button>
+          <a class="ex-btn ex-btn-alt" href="capitolo-1.html">Inizia subito tutto il viaggio</a>
         </div>
       </article>
       <article class="ex-panel is-hidden" id="ex-uhr" role="tabpanel" aria-labelledby="tab-uhr" data-scene="battery">
@@ -157,31 +136,10 @@
         <p class="ex-line q rv">Affermeresti seriamente che un orologio funziona per sempre senza che la sua batteria si scarichi mai?</p>
         <p class="ex-line no rv">Ovviamente no.</p>
         <p class="ex-line t rv">E nemmeno l'universo. Il fatto che le stelle brillino ancora oggi mostra: l'orologio dell'universo è stato avviato a un certo punto. <b>E chi lo ha avviato non può esserne egli stesso una parte.</b></p>
-        <div class="ex-bam rv"><p class="s">Questo prova inequivocabilmente:</p><p class="b">L'universo ha bisogno di un Creatore.</p></div>
+        <div class="ex-bam rv"><p class="s">Un secondo indizio:</p><p class="b">L'universo ha avuto un inizio – e qualcosa lo ha messo in moto.</p></div>
         <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="capitolo-1.html">Inizia tutto il viaggio →</a>
-          <a class="ex-btn ex-btn-alt" href="domande.html">Ho una domanda precisa</a>
-          <button type="button" class="ex-more">Un altro esempio →</button>
-        </div>
-      </article>
-      <article class="ex-panel is-hidden" id="ex-kaffee" role="tabpanel" aria-labelledby="tab-kaffee" data-scene="cup">
-        <h2 class="ex-title">Il caffè</h2>
-        <div class="ex-hook"><p class="ex-hook-label">Una domanda per te</p><p class="ex-hook-q">Ritieni possibile che un caffè sia ancora caldo dopo un'eternità sul tavolo?</p></div>
-        <div class="ex-scene" aria-hidden="true"><div class="sc-cup">☕<div class="sc-steam"><i></i><i></i><i></i></div></div><div class="sc-therm"><i></i></div></div>
-        <p class="ex-line t rv">Esperimento mentale: immagina di posare una tazza di caffè caldo sul tavolo.</p>
-        <p class="ex-line t rv">Dopo un po' ha preso la temperatura della stanza.</p>
-        <p class="ex-line q rv">Una tazza di caffè che sta sul tavolo da un'eternità potrebbe essere ancora calda?</p>
-        <p class="ex-line no rv">Ovviamente no.</p>
-        <p class="ex-line t rv">Se l'universo fosse eterno, avrebbe da tempo la stessa temperatura ovunque. Eppure le stelle bruciano ancora, mentre lo spazio è freddo.</p>
-        <p class="ex-line t rv">Questo conferma ancora una volta: l'universo ha avuto un inizio. E ciò che ha un inizio ha bisogno di una causa.</p>
-        <p class="ex-line q rv">Affermeresti seriamente che un caffè che sta sul tavolo da un'eternità fuma ancora?</p>
-        <p class="ex-line no rv">Ovviamente no.</p>
-        <p class="ex-line t rv">La scienza lo conferma: l'universo è iniziato caldo e da allora si raffredda. La radiazione residua di questo inizio si misura oggi a soli circa 2,7 gradi sopra lo zero assoluto. <b>Un inizio che si può misurare.</b></p>
-        <div class="ex-bam rv"><p class="s">Questo prova inequivocabilmente:</p><p class="b">L'universo ha bisogno di un Creatore.</p></div>
-        <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="capitolo-1.html">Inizia tutto il viaggio →</a>
-          <a class="ex-btn ex-btn-alt" href="domande.html">Ho una domanda precisa</a>
-          <button type="button" class="ex-more">Un altro esempio →</button>
+          <button type="button" class="ex-btn ex-btn-main ex-next">Vai all'esempio 3: Il libro in prestito →</button>
+          <a class="ex-btn ex-btn-alt" href="capitolo-1.html">Inizia subito tutto il viaggio</a>
         </div>
       </article>
       <article class="ex-panel is-hidden" id="ex-buch" role="tabpanel" aria-labelledby="tab-buch" data-scene="chain">
@@ -197,11 +155,50 @@
         <p class="ex-line q rv">Affermeresti seriamente che il libro ti arriva comunque, solo perché la catena è infinitamente lunga?</p>
         <p class="ex-line no rv">Ovviamente no. Una catena infinita non lo rende più facile, ma impossibile.</p>
         <p class="ex-line t rv">Eppure tu hai il libro tra le mani: tu esisti, il mondo esiste. <b>Quindi all'inizio deve esserci qualcuno che non lo ha preso in prestito – una causa che non ha bisogno di nessuna causa.</b></p>
-        <div class="ex-bam rv"><p class="s">Questo prova inequivocabilmente:</p><p class="b">Esiste una Causa Prima: il Creatore.</p></div>
+        <div class="ex-bam rv"><p class="s">Un terzo indizio:</p><p class="b">All'inizio c'è una causa che non ha bisogno di nessuna causa.</p></div>
+        <div class="ex-after rv">
+          <button type="button" class="ex-btn ex-btn-main ex-next">Vai all'esempio 4: La casa →</button>
+          <a class="ex-btn ex-btn-alt" href="capitolo-1.html">Inizia subito tutto il viaggio</a>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-haus" role="tabpanel" aria-labelledby="tab-haus" data-scene="house">
+        <h2 class="ex-title">La casa</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Una domanda per te</p><p class="ex-hook-q">Ritieni possibile che una casa si costruisca da sola, senza che nessuno ne metta insieme i pezzi?</p></div>
+        <div class="ex-scene" aria-hidden="true"><div class="sc-house">🏠</div><div class="sc-trees"><span>🌲</span><span>🌳</span><span>🌲</span><span>🌳</span><span>🌲</span></div></div>
+        <p class="ex-line t rv">Esperimento mentale: immagina di camminare in una foresta dove nessun essere umano è mai stato.</p>
+        <p class="ex-line t rv">All'improvviso ti trovi davanti a una casa finita – con pareti, finestre, un tetto e una porta.</p>
+        <p class="ex-line q rv">Crederesti che questa casa si sia costruita da sola?</p>
+        <p class="ex-line no rv">Ovviamente no.</p>
+        <p class="ex-line t rv">Lo sapresti subito: qualcuno l'ha progettata e costruita. Una casa ha bisogno di un costruttore.</p>
+        <p class="ex-line t rv">L'universo è infinitamente più grande e costruito con molta più precisione di qualsiasi casa. Come potrebbe allora essersi creato da solo?</p>
+        <p class="ex-line q rv">Affermeresti seriamente che una casa si costruisce da sola, se solo si aspetta abbastanza a lungo?</p>
+        <p class="ex-line no rv">Ovviamente no.</p>
+        <p class="ex-line t rv">Eppure c'è chi afferma esattamente questo dell'universo. Ma le stelle, i pianeti e le leggi della natura secondo cui tutto funziona sono accordati tra loro con una precisione che nessun costruttore al mondo potrebbe mai raggiungere.</p>
+        <div class="ex-bam rv"><p class="s">Tutto punta nella stessa direzione:</p><p class="b">L'universo ha bisogno di un Creatore.</p></div>
+        <div class="ex-after rv">
+          <button type="button" class="ex-btn ex-btn-main ex-next">Vai all'esempio 5: Scimmia e DNA →</button>
+          <a class="ex-btn ex-btn-alt" href="capitolo-1.html">Inizia subito tutto il viaggio</a>
+        </div>
+      </article>
+      <article class="ex-panel is-hidden" id="ex-affe" role="tabpanel" aria-labelledby="tab-affe" data-scene="typer">
+        <h2 class="ex-title">Scimmia e DNA</h2>
+        <div class="ex-hook"><p class="ex-hook-label">Una domanda per te</p><p class="ex-hook-q">Ritieni possibile che una scimmia scriva un libro intero?</p></div>
+        <div class="ex-scene tall" aria-hidden="true"><div class="sc-typer" data-target="UNA CAUSA" data-keys="ABCDEFGHILMNOPQRSTUVZ "><div class="row"><span>Obiettivo</span><span>22 tasti · a caso</span></div><div class="target">UNA CAUSA</div><div class="try">_</div><div class="cnt"><span>Tentativi<br><strong class="n">0</strong></span><span class="r">Centri<br><strong class="hit">0</strong></span></div></div></div>
+        <p class="ex-line t rv">Esperimento mentale: immagina una scimmia seduta davanti a una macchina da scrivere, che preme i tasti a caso.</p>
+        <p class="ex-line q rv">Riuscirebbe mai a scrivere correttamente anche solo le due parole «UNA CAUSA»?</p>
+        <p class="ex-line fact rv">Per questi 9 caratteri ci sono oltre 1.200 miliardi di possibilità – e solo una è giusta. Anche premendo un tasto al secondo, le servirebbero in media oltre 340.000 anni.</p>
+        <p class="ex-line q rv">E un libro intero?</p>
+        <p class="ex-line no rv">Ovviamente no.</p>
+        <p class="ex-line t rv">Ora guarda dentro il tuo corpo: in ogni cellula c'è il tuo DNA – un libro di circa 3 miliardi di lettere, tutte nell'ordine giusto.</p>
+        <p class="ex-line t rv">E il DNA non è semplicemente un libro. È un progetto: contiene le istruzioni su come vengono costruiti il tuo cuore, i tuoi occhi e il tuo cervello, dove va ogni parte e quando deve formarsi.</p>
+        <p class="ex-line q rv">Affermeresti seriamente che una scimmia potrebbe scrivere una cosa del genere?</p>
+        <p class="ex-line no rv">Ovviamente no.</p>
+        <p class="ex-line t rv">E nemmeno il caso. Se la scimmia non riesce a scrivere nemmeno due parole, come potrebbe questo libro essere nato da solo?</p>
+        <p class="ex-line t rv">E non importa quanti universi ci siano o quanti miliardi di anni passino: <b>il caso non avrebbe mai potuto produrre il DNA, la vita e tutto ciò che esiste.</b></p>
+        <div class="ex-bam ex-bam-long rv"><p class="s">Tutti gli indizi insieme mostrano:</p><p class="b">Né il caso né una forza priva di mente possono aver creato l'universo, la vita e l'essere umano. Questo può farlo solo un Creatore onnipotente e onnisciente.</p></div>
         <div class="ex-after rv">
           <a class="ex-btn ex-btn-main" href="capitolo-1.html">Inizia tutto il viaggio →</a>
           <a class="ex-btn ex-btn-alt" href="domande.html">Ho una domanda precisa</a>
-          <button type="button" class="ex-more">Un altro esempio →</button>
         </div>
       </article>
       </div>
@@ -348,7 +345,7 @@
     <p class="footer-ai">Il viaggio è stato scritto originariamente in tedesco. Tutte le traduzioni sono state realizzate con l'IA, così come alcune parti del sito in tedesco.</p>
   </footer>
 
-  <script src="../js/main.js?v=20261214c"></script>
-  <script src="../js/home.js?v=20261214c"></script>
+  <script src="../js/main.js?v=20261214d"></script>
+  <script src="../js/home.js?v=20261214d"></script>
 </body>
 </html>

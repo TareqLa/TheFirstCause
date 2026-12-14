@@ -93,6 +93,18 @@ body.home {
   transition: background 0.25s, color 0.25s, border-color 0.25s;
 }
 .ex-tab:hover { border-color: rgba(226, 189, 111, 0.7); }
+/* Step number: the examples are meant to be read in order */
+.ex-n {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  font-size: 0.72rem;
+  line-height: 1;
+  opacity: 0.85;
+}
 .ex-tab[aria-selected="true"] {
   background: #e2bd6f;
   color: #0a0f24;
@@ -100,7 +112,8 @@ body.home {
 }
 .ex-tab:focus-visible,
 .ex-btn:focus-visible,
-.ex-more:focus-visible {
+.ex-more:focus-visible,
+.ex-next:focus-visible {
   outline: 2px solid #e2bd6f;
   outline-offset: 3px;
 }
@@ -216,6 +229,8 @@ html.js .ex-title {
   line-height: 1.12;
   margin: 0;
 }
+/* The last box is a full sentence: smaller type keeps it compact */
+.ex-bam-long .b { font-size: 1.4rem; line-height: 1.25; }
 @keyframes ex-glow {
   0%, 100% { box-shadow: 0 0 0 rgba(226, 189, 111, 0); }
   50% { box-shadow: 0 0 34px rgba(226, 189, 111, 0.45); }
@@ -237,6 +252,7 @@ html.js .ex-title {
 }
 .ex-btn-main { background: #f2efe6; color: #0a0f24; }
 .ex-btn-main:hover { background: #fff; transform: translateY(-1px); }
+button.ex-btn { width: 100%; border: none; cursor: pointer; }
 .ex-btn-alt { border: 1px solid rgba(255, 255, 255, 0.3); color: #f2efe6; }
 .ex-btn-alt:hover { border-color: #e2bd6f; }
 .ex-more {
@@ -271,6 +287,7 @@ html.js .ex-bam.in { transform: none; animation: ex-glow 2.4s 0.6s infinite; }
 /* Without JS: everything visible, no tabs / hint / "next" button */
 html:not(.js) .ex-tabs,
 html:not(.js) .ex-more,
+html:not(.js) .ex-next,
 html:not(.js) .ex-hint { display: none; }
 html:not(.js) .reveal { opacity: 1; transform: none; }
 

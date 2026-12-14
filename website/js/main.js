@@ -125,10 +125,10 @@
   var CH_PREFIXES = {
     de: "kapitel-", en: "chapter-", es: "capitulo-",
     pt: "capitulo-", fr: "chapitre-", it: "capitolo-", hi: "adhyay-",
-    da: "kapitel-"
+    da: "kapitel-", tr: "bolum-"
   };
   var CH_PREFIX = CH_PREFIXES[lang] || CH_PREFIXES.de;
-  var CH_RE = /(?:kapitel|chapter|capitulo|capitolo|chapitre|adhyay)-(\d)/;
+  var CH_RE = /(?:kapitel|chapter|capitulo|capitolo|chapitre|adhyay|bolum)-(\d)/;
 
   var STR = {
     de: {
@@ -178,6 +178,12 @@
       resumeDone: "Du har gennemført rejsen — besøg station VI igen",
       resumeContinue: "Fortsæt din rejse · Station ",
       pill: 'Læs videre, hvor du slap <span class="arrow">↓</span>'
+    },
+    tr: {
+      completed: "✓ Tamamlandı",
+      resumeDone: "Yolculuğu tamamladın — VI. Durağı yeniden ziyaret et",
+      resumeContinue: "Yolculuğuna devam et · Durak ",
+      pill: 'Kaldığın yerden devam et <span class="arrow">↓</span>'
     }
   };
   var T = STR[lang] || STR.de;
@@ -256,17 +262,18 @@
     fr: "Étape {n} sur VI",
     it: "Tappa {n} di VI",
     hi: "पड़ाव {n} / VI",
-    da: "Station {n} af VI"
+    da: "Station {n} af VI",
+    tr: "Durak {n} / VI"
   };
   var TOC_LABEL = {
     de: "In dieser Station", en: "In this station", es: "En esta estación",
     pt: "Nesta estação", fr: "Dans cette étape", it: "In questa tappa", hi: "इस पड़ाव में",
-    da: "I denne station"
+    da: "I denne station", tr: "Bu durakta"
   };
   var CHIP_LABEL = {
     de: "Deine Reise", en: "Your journey", es: "Tu viaje",
     pt: "Sua viagem", fr: "Ton voyage", it: "Il tuo viaggio", hi: "आपकी यात्रा",
-    da: "Din rejse"
+    da: "Din rejse", tr: "Yolculuğun"
   };
   var CHIP_ARIA = {
     de: "{d} von 6 Stationen abgeschlossen — zur Übersicht",
@@ -276,13 +283,15 @@
     fr: "{d} étapes sur 6 terminées — retour à la vue d’ensemble",
     it: "{d} di 6 tappe completate — torna alla panoramica",
     hi: "6 में से {d} पड़ाव पूर्ण — अवलोकन पर जाएँ",
-    da: "{d} af 6 stationer gennemført — tilbage til oversigten"
+    da: "{d} af 6 stationer gennemført — tilbage til oversigten",
+    tr: "6 duraktan {d} tanesi tamamlandı — genel bakışa dön"
   };
 
   var READ_TIME = {
     de: "<b>{m} Min.</b> Lesezeit", en: "<b>{m} min</b> read", es: "<b>{m} min</b> de lectura",
     pt: "<b>{m} min</b> de leitura", fr: "<b>{m} min</b> de lecture", it: "<b>{m} min</b> di lettura",
-    hi: "पढ़ने का समय: <b>{m} मिनट</b>", da: "<b>{m} min.</b> læsetid"
+    hi: "पढ़ने का समय: <b>{m} मिनट</b>", da: "<b>{m} min.</b> læsetid",
+    tr: "<b>{m} dk.</b> okuma süresi"
   };
 
   /* Chapter meta line: "9 Min. Lesezeit · Station III von VI".
@@ -473,7 +482,10 @@
           min: "{m} मिनट", done: "पढ़ा गया", language: "भाषा · Language" },
     da: { open: "Åbn menu", close: "Luk menu",
           progress: "{d} af 6 stationer læst", cont: "Fortsæt med station {n}",
-          min: "{m} min.", done: "læst", language: "Sprog · Language" }
+          min: "{m} min.", done: "læst", language: "Sprog · Language" },
+    tr: { open: "Menüyü aç", close: "Menüyü kapat",
+          progress: "6 duraktan {d} tanesi okundu", cont: "Durak {n} ile devam et",
+          min: "{m} dk.", done: "okundu", language: "Dil · Language" }
   };
   var ML = MENU_LABELS[lang] || MENU_LABELS.de;
 
@@ -502,14 +514,18 @@
          "संदेश", "नई शुरुआत"],
     da: ["Kan noget opstå af ingenting?", "Kunne universet have forårsaget sig selv?",
          "Kraft, tilfældighed — eller Skaber?", "Den Første Årsags egenskaber",
-         "Budskabet", "Den nye begyndelse"]
+         "Budskabet", "Den nye begyndelse"],
+    tr: ["Yoktan bir şey var olabilir mi?", "Evren kendi kendisinin sebebi olabilir mi?",
+         "Güç, tesadüf — yoksa Yaratıcı mı?", "İlk Sebep’in sıfatları",
+         "Mesaj", "Yeni başlangıç"]
   };
   var STATION_MINUTES = [2, 6, 9, 6, 12, 13];
 
   /* Each language in its own name (no flags) */
   var LANG_NAMES = {
     de: "Deutsch", en: "English", es: "Español", pt: "Português",
-    fr: "Français", it: "Italiano", hi: "हिन्दी", da: "Dansk"
+    fr: "Français", it: "Italiano", hi: "हिन्दी", da: "Dansk",
+    tr: "Türkçe"
   };
   var GLOBE_SVG = '<svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
     'stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/>' +
@@ -550,7 +566,7 @@
     topnav.appendChild(toggle);
 
     var stationLinks = Array.prototype.filter.call(navStations.children, function (el) {
-      return el.tagName === "A" && !el.classList.contains("nav-link");
+      return el.tagName === "A" && !el.classList.contains("nav-link") && !el.classList.contains("nav-label");
     });
     var navLabel = navStations.querySelector(".nav-label");
     var textLinks = navStations.querySelectorAll(".nav-link");
@@ -576,9 +592,10 @@
     if (navLabel) {
       var kicker = document.createElement("p");
       kicker.className = "mobile-menu-kicker";
-      kicker.textContent = navLabel.textContent;
+      var labelText = navLabel.firstChild ? navLabel.firstChild.textContent.trim() : navLabel.textContent.trim();
+      kicker.textContent = labelText;
       inner.appendChild(kicker);
-      menu.setAttribute("aria-label", navLabel.textContent);
+      menu.setAttribute("aria-label", labelText);
     }
 
     /* "2 von 6 Stationen gelesen" + bar + "Weiter mit Station III →" */
@@ -847,7 +864,8 @@
     fr: "Lire le verset {ref} sur quran.com",
     it: "Leggi il versetto {ref} su quran.com",
     hi: "quran.com पर आयत {ref} पढ़ें",
-    da: "Læs vers {ref} på quran.com"
+    da: "Læs vers {ref} på quran.com",
+    tr: "{ref}. ayeti quran.com’da oku"
   };
   var refLabel = REF_LABEL[lang] || REF_LABEL.de;
 
@@ -947,12 +965,15 @@
             group: "वाचन नियंत्रण" },
       da: { listen: "Lyt til denne station", playing: "Læser højt …", paused: "På pause",
             play: "Afspil", pauseA: "Sæt på pause", resume: "Fortsæt", stop: "Stop oplæsningen",
-            group: "Styring af oplæsning" }
+            group: "Styring af oplæsning" },
+      tr: { listen: "Bu durağı dinle", playing: "Sesli okunuyor …", paused: "Duraklatıldı",
+            play: "Oynat", pauseA: "Duraklat", resume: "Devam et", stop: "Sesli okumayı durdur",
+            group: "Sesli okuma kontrolleri" }
     };
     var S = TTS[lang] || TTS.de;
     var BCP = {
       de: "de-DE", en: "en-US", es: "es-ES",
-      pt: "pt-BR", fr: "fr-FR", it: "it-IT", hi: "hi-IN", da: "da-DK"
+      pt: "pt-BR", fr: "fr-FR", it: "it-IT", hi: "hi-IN", da: "da-DK", tr: "tr-TR"
     };
 
     var ICON_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';

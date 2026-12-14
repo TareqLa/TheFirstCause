@@ -174,7 +174,7 @@
     });
   });
 
-  root.querySelectorAll(".ex-more").forEach(function (btn) {
+  root.querySelectorAll(".ex-more, .ex-next").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var next = (cur + 1) % tabs.length;
       activate(next, true);
