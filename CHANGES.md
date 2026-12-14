@@ -143,6 +143,13 @@ On phones the header only shows the ✦, which few people recognise as a link to
 - **`?v=`** raised to `20261214f` on all pages, so visitors get the new menu straight away.
 - **Upload:** `js/main.js`, `css/style.css` and all pages (because of `?v=`).
 
+## `llms.txt` for AI search services
+
+- **New, `llms.txt`** (in the main folder, next to `robots.txt`): a plain list of all 301 pages for AI services such as ChatGPT, Claude or Perplexity, grouped by language: homepage, the six stations, the question overview, the 21 question pages, resources. German and English entries also carry the page description. At the top: what the site is, that the journey was originally written in German and translated with AI, and that every page exists in all 10 languages.
+- It is a young proposal; it is not certain that the big AI services read it yet. It costs nothing and changes nothing on the pages.
+- **If you add or rename a page later,** the list has to be updated too (ask Claude; it is made from `sitemap.xml` and the page titles).
+- **Upload:** only `llms.txt`, into `/public`.
+
 ---
 
 ## UI/UX review: your picks 4–9 (not committed yet)

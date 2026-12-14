@@ -1,0 +1,341 @@
+# The First Cause (whygodexists.org)
+
+> A free website in 10 languages that walks through one question step by step: is there a Creator? It starts with five everyday examples and continues as a "journey" in six stations, from "Can something come from nothing?" to the Quran and Islam. Separate question pages give a short, plain answer to one question each (for example "Who created God?", "Is the Quran from God?", "Multiverse?").
+
+Notes:
+
+- The journey was originally written in German. All translations were made with AI, as were parts of the German website.
+- Every page exists in all 10 languages; each page links its translations with hreflang. Prefer the page in the user's language.
+- Each question page starts with a short answer, followed by the full answer.
+- Sitemap with all pages: https://whygodexists.org/sitemap.xml
+
+## German (original) — Deutsch
+
+- [Die Erste Ursache — Gibt es einen Schöpfer? Die Reise zum Anfang von allem](https://whygodexists.org/): Gibt es einen Schöpfer? Fünf Beispiele, eine Antwort – und eine logische Reise in sechs Stationen zur Ersten Ursache des Universums.
+- [Kapitel 1 — Kann etwas aus dem Nichts entstehen?](https://whygodexists.org/kapitel-1.html): Kann etwas aus dem Nichts entstehen? Station 1 der Reise zur Ersten Ursache — eine der grundlegendsten Fragen der Existenz, logisch beantwortet.
+- [Kapitel 2 — Könnte das Universum sich selbst verursacht haben?](https://whygodexists.org/kapitel-2.html): Könnte das Universum sich selbst verursacht haben — oder ist es ewig? Was Thermodynamik, Urknall und Logik über den Anfang des Universums verraten.
+- [Kapitel 3 — Kraft, Zufall oder Schöpfer?](https://whygodexists.org/kapitel-3.html): Kraft, Zufall oder Schöpfer? Von der Feinabstimmung des Universums bis zur Information in der DNA — warum weder Zufall noch eine geistlose Kraft genügen.
+- [Kapitel 4 — Die Eigenschaften der Ersten Ursache](https://whygodexists.org/kapitel-4.html): Welche Eigenschaften muss der Schöpfer des Universums besitzen? Ewig, allmächtig, allwissend — und warum es logisch nur einen Schöpfer geben kann.
+- [Kapitel 5 — Die Botschaft](https://whygodexists.org/kapitel-5.html): Gibt es einen religiösen Text, der genau diesen Schöpfer beschreibt? Der Koran, die Geschichte des Propheten Muhammad und Wissen, das niemand kennen konnte.
+- [Der neue Anfang — Kapitel 6](https://whygodexists.org/kapitel-6.html): Was lehrt der Islam? Das Glaubensbekenntnis, die fünf Säulen des Islams und wie deine Reise nach der Ersten Ursache weitergehen kann.
+- [Große Fragen, direkte Antworten — Gibt es Gott? Ist der Koran von Gott?](https://whygodexists.org/fragen.html): Du suchst die Antwort auf eine einzige Frage? Wer hat Gott erschaffen? Ist alles Zufall? Ist der Koran von Gott? Hier findest du die großen Fragen der Reise — jede Antwort aus der Reise.
+- [Könnte ein Affe zufällig ein Buch schreiben?](https://whygodexists.org/frage-affe-schreibmaschine.html): Selbstverständlich nicht. Schon für „IM ANFANG“ gibt es über 7,6 Billionen Möglichkeiten. Ein ganzes Buch braucht einen intelligenten Urheber.
+- [Braucht Gott unsere Anbetung? — Direkte Antwort](https://whygodexists.org/frage-braucht-gott-unsere-anbetung.html): Braucht Gott unsere Anbetung? Nein — Ihn anzubeten nützt nicht Ihm, sondern dem Menschen. Warum wir unseren Schöpfer anbeten müssen, mit den Überlieferungen des Propheten ﷺ von sunnah.com.
+- [Kann DNA durch Zufall entstanden sein?](https://whygodexists.org/frage-dna-zufall.html): Nein. Deine DNA enthält über 3,2 Milliarden Buchstaben kodierter Information, so viel wie 1000 Bücher. Information stammt immer von einem Urheber.
+- [Was ist das Feinabstimmungs-Argument?](https://whygodexists.org/frage-feinabstimmung-universum.html): Hunderte Bedingungen, von der Schwerkraft bis zum Abstand der Erde zur Sonne, mussten genau stimmen. Zufall kann das nicht erklären.
+- [Was sind die fünf Säulen des Islams?](https://whygodexists.org/frage-fuenf-saeulen-des-islams.html): Das Glaubensbekenntnis, die fünf täglichen Gebete, die Zakat, das Fasten im Ramadan und die Pilgerfahrt nach Mekka.
+- [Gibt es einen Schöpfer?](https://whygodexists.org/frage-gibt-es-einen-schoepfer.html): Ja. Aus dem Nichts kommt nichts, das Universum hat einen Anfang, und weder Kraft noch Zufall erklären es. Es bleibt nur ein allmächtiger Schöpfer.
+- [Hat das Universum sich selbst erschaffen — oder ist es ewig?](https://whygodexists.org/frage-hat-das-universum-sich-selbst-erschaffen.html): Hat sich das Universum selbst erschaffen? Existiert es ewig? Die direkte Antwort, wortgetreu aus Station II der Reise — mit Thermodynamik, Urknall und Logik.
+- [Was ist die Herausforderung des Korans?](https://whygodexists.org/frage-herausforderung-des-korans.html): Gott forderte die Meister der Dichtung heraus, ein einziges Kapitel von gleicher Art zu schaffen. Bis heute ist das niemandem gelungen.
+- [Nimmt der Islam einem die Freiheit?](https://whygodexists.org/frage-islam-freiheit.html): Nein. Wie gute Gesetze die Freiheit aller schützen, dienen Gottes Gebote dem Wohl und Schutz des Menschen.
+- [Ist alles nur durch Zufall entstanden? — Direkte Antwort](https://whygodexists.org/frage-ist-alles-durch-zufall-entstanden.html): Kann das Universum und das Leben durch reinen Zufall entstanden sein? Die direkte Antwort, wortgetreu aus Station III der Reise — von der Feinabstimmung bis zur Bibliothek in deiner DNA.
+- [Ist der Koran wirklich von Gott? — Direkte Antwort](https://whygodexists.org/frage-ist-der-koran-von-gott.html): Ist der Koran von Gott? Die direkte Antwort, wortgetreu aus Station V der Reise: das sprachliche Wunder, die Geschichte des Propheten ﷺ und Wissen, das im 7. Jahrhundert niemand kennen konnte.
+- [Kann etwas aus dem Nichts entstehen? — Direkte Antwort](https://whygodexists.org/frage-kann-etwas-aus-dem-nichts-entstehen.html): Kann etwas aus dem Nichts entstehen? Die direkte Antwort, wortgetreu aus Station I der Reise: Aus dem Nichts kommt nichts — und was das für unser Universum bedeutet.
+- [Könnte eine natürliche Kraft das Universum erschaffen haben?](https://whygodexists.org/frage-koennte-eine-kraft-das-universum-erschaffen.html): Könnte eine natürliche Kraft oder Energie das Universum erschaffen haben? Die direkte Antwort, wortgetreu aus Station III der Reise: Warum eine geistlose Kraft nicht die Erste Ursache sein kann.
+- [Könnte es mehrere Götter geben? — Direkte Antwort](https://whygodexists.org/frage-koennte-es-mehrere-goetter-geben.html): Könnte es zwei oder mehrere Schöpfer geben? Die direkte Antwort, wortgetreu aus Station IV der Reise: Warum es logisch nur einen einzigen, allmächtigen Schöpfer geben kann.
+- [Erklärt ein Multiversum, warum es uns gibt?](https://whygodexists.org/frage-multiversum.html): Nein. Auch viele Universen brauchen eine Quelle. Die Frage nach dem Anfang wird nur um eine Ebene nach hinten verschoben.
+- [Entstehen in der Quantenphysik Teilchen aus dem Nichts?](https://whygodexists.org/frage-quantenphysik-teilchen-aus-dem-nichts.html): Nein. Quantenfluktuationen finden innerhalb von Raum, Zeit, Energie und Naturgesetzen statt, also im Universum und nicht im absoluten Nichts.
+- [Warum kann es keine unendliche Kette von Ursachen geben?](https://whygodexists.org/frage-unendliche-kette-von-ursachen.html): Weil eine Kette ohne Anfang nie bis zum heutigen Moment reichen würde. Da das Universum existiert, muss es einen Anfang haben.
+- [Beweist der Urknall einen Schöpfer?](https://whygodexists.org/frage-urknall-schoepfer.html): Der Urknall zeigt, dass das Universum einen Anfang hat. Was einen Anfang hat, braucht eine Ursache außerhalb von Raum und Zeit.
+- [Wer hat Gott erschaffen? — Direkte Antwort](https://whygodexists.org/frage-wer-hat-gott-erschaffen.html): Wer hat Gott erschaffen? Niemand — und das ist keine Ausrede, sondern eine logische Notwendigkeit. Die direkte Antwort, wortgetreu aus Station IV der Reise.
+- [Wie wird man Muslim?](https://whygodexists.org/frage-wie-wird-man-muslim.html): Du sprichst das Glaubensbekenntnis auf Arabisch oder in einer dir bekannten Sprache aus und glaubst es von Herzen. Dann bist du ein Muslim.
+- [Wurde der Koran verändert?](https://whygodexists.org/frage-wurde-der-koran-veraendert.html): Nein. Seit über 1400 Jahren lernen Millionen denselben Text Wort für Wort auswendig, und frühe Manuskripte stimmen mit dem heutigen Wortlaut überein.
+- [Hilfreiche Ressourcen — Koran, Sunna & mehr](https://whygodexists.org/ressourcen.html): Ausgewählte Websites für deine weitere Reise: den Koran online lesen, authentische Überlieferungen entdecken, die 99 Namen Allahs kennenlernen, Fragen zum Islam beantworten lassen und persönliche Begleitung finden.
+
+## English
+
+- [The First Cause — Is There a Creator? The Journey to the Beginning of Everything](https://whygodexists.org/en/): Is there a Creator? Five examples, one answer – and a logical journey in six stations to the First Cause of the universe.
+- [Chapter 1 — Can something come from nothing?](https://whygodexists.org/en/chapter-1.html): Can something come from nothing? Station 1 of the journey to the First Cause — one of the most fundamental questions of existence, answered logically.
+- [Chapter 2 — Could the universe have caused itself?](https://whygodexists.org/en/chapter-2.html): Could the universe have caused itself — or is it eternal? What thermodynamics, the Big Bang and logic reveal about the beginning of the universe.
+- [Chapter 3 — Force, chance or Creator?](https://whygodexists.org/en/chapter-3.html): Force, chance or Creator? From the fine-tuning of the universe to the information in DNA — why neither chance nor a mindless force is enough.
+- [Chapter 4 — The Properties of the First Cause](https://whygodexists.org/en/chapter-4.html): What properties must the Creator of the universe possess? Eternal, almighty, all-knowing — and why there can logically be only one Creator.
+- [Chapter 5 — The Message](https://whygodexists.org/en/chapter-5.html): Is there a religious text that describes exactly this Creator? The Quran, the story of the Prophet Muhammad, and knowledge that no one could have known.
+- [The New Beginning — Chapter 6](https://whygodexists.org/en/chapter-6.html): What does Islam teach? The declaration of faith, the five pillars of Islam, and how your journey after the First Cause can continue.
+- [Big Questions, Direct Answers — Is there a God? Is the Quran from God?](https://whygodexists.org/en/questions.html): Looking for the answer to a single question? Who created God? Is everything chance? Is the Quran from God? Does God need our worship? Here you find the big questions of the journey — each answer from the journey.
+- [Could a monkey write a book by chance?](https://whygodexists.org/en/question-monkey-typewriter.html): Of course not. For just “THE FIRST” there are over 7.6 trillion possibilities. A whole book needs an intelligent author.
+- [Does God need our worship? — Direct Answer](https://whygodexists.org/en/question-does-god-need-our-worship.html): Does God need our worship? No — worshiping Him does not benefit Him, but the human. Why we need to worship our Creator, with the narrations of the Prophet ﷺ word for word from sunnah.com.
+- [Could DNA have formed by chance?](https://whygodexists.org/en/question-dna-by-chance.html): No. Your DNA holds over 3.2 billion letters of coded information, as much as 1,000 books. Information always comes from an author.
+- [What is the fine-tuning argument?](https://whygodexists.org/en/question-fine-tuning-argument.html): Hundreds of conditions, from gravity to the distance of the Earth from the sun, had to be exactly right. Chance cannot explain that.
+- [What are the five pillars of Islam?](https://whygodexists.org/en/question-five-pillars-of-islam.html): The declaration of faith, the five daily prayers, Zakat, fasting in Ramadan and the pilgrimage to Mecca.
+- [Is there a Creator?](https://whygodexists.org/en/question-is-there-a-creator.html): Yes. From nothing, nothing comes; the universe has a beginning, and neither a force nor chance explains it. Only an almighty Creator remains.
+- [Did the universe create itself — or is it eternal?](https://whygodexists.org/en/question-did-the-universe-create-itself.html): Did the universe create itself? Is it eternal? The direct answer, word for word from Station II of the journey — with thermodynamics, the Big Bang and logic.
+- [What is the challenge of the Quran?](https://whygodexists.org/en/question-challenge-of-the-quran.html): God challenged the masters of poetry to produce a single chapter of the same kind. To this day, no one has succeeded.
+- [Does Islam take away your freedom?](https://whygodexists.org/en/question-does-islam-take-away-freedom.html): No. Just as good laws protect everyone's freedom, God's commandments serve the welfare and protection of the human being.
+- [Did everything arise merely by chance? — Direct Answer](https://whygodexists.org/en/question-did-everything-arise-by-chance.html): Could the universe and life have arisen by pure chance? The direct answer, word for word from Station III of the journey — from fine-tuning to the library in your DNA.
+- [Is the Quran really from God? — Direct Answer](https://whygodexists.org/en/question-is-the-quran-from-god.html): Is the Quran from God? The direct answer, word for word from Station V of the journey: the linguistic miracle, the story of the Prophet ﷺ and knowledge no one in the 7th century could have known.
+- [Can something come from nothing? — Direct Answer](https://whygodexists.org/en/question-can-something-come-from-nothing.html): Can something come from nothing? The direct answer, word for word from Station I of the journey: from nothing, nothing comes — and what that means for our universe.
+- [Could a natural force have created the universe?](https://whygodexists.org/en/question-could-a-force-have-created-the-universe.html): Could a natural force or energy have created the universe? The direct answer, word for word from Station III of the journey: why a mindless force cannot be the First Cause.
+- [Could there be multiple gods? — Direct Answer](https://whygodexists.org/en/question-could-there-be-multiple-gods.html): Could there be two or more Creators? The direct answer, word for word from Station IV of the journey: why there can logically be only a single, almighty Creator.
+- [Does a multiverse explain why we exist?](https://whygodexists.org/en/question-multiverse.html): No. Many universes also need a source. The question of the beginning is only pushed back one level.
+- [Do particles in quantum physics come from nothing?](https://whygodexists.org/en/question-quantum-physics-particles-from-nothing.html): No. Quantum fluctuations take place within space, time, energy and the laws of nature, so within the universe and not in absolute nothingness.
+- [Why can't there be an infinite chain of causes?](https://whygodexists.org/en/question-infinite-chain-of-causes.html): Because a chain without a beginning would never reach the present moment. Since the universe exists, it must have a beginning.
+- [Does the Big Bang prove a Creator?](https://whygodexists.org/en/question-does-the-big-bang-prove-a-creator.html): The Big Bang shows that the universe has a beginning. What has a beginning needs a cause outside of space and time.
+- [Who created God? — Direct Answer](https://whygodexists.org/en/question-who-created-god.html): Who created God? No one — and that is not an excuse but a logical necessity. The direct answer, word for word from Station IV of the journey.
+- [How do you become a Muslim?](https://whygodexists.org/en/question-how-to-become-muslim.html): You pronounce the declaration of faith in Arabic or in a language known to you and believe it from the heart. Then you are a Muslim.
+- [Has the Quran been changed?](https://whygodexists.org/en/question-has-the-quran-been-changed.html): No. For over 1,400 years, millions have learned the same text by heart word for word, and early manuscripts match today's wording.
+- [Helpful Resources — Quran, Sunna & more](https://whygodexists.org/en/resources.html): Selected websites for your continued journey: read the Quran online, discover authentic narrations, learn the 99 names of Allah, get answers to your questions and find personal guidance.
+- [Signs the Quran Is From God — The Linguistic Miracle and Knowledge No One Could Have Known](https://whygodexists.org/en/signs.html): An illiterate man, a book no poet could imitate, and knowledge of the expanding universe, the Big Bang, embryology and lost history — revealed in the 7th century, confirmed centuries later. Swipe through the signs.
+
+## Spanish — Español
+
+- [La Primera Causa — ¿Existe un Creador? El viaje al origen de todo](https://whygodexists.org/es/)
+- [Capítulo 1 — ¿Puede algo surgir de la nada?](https://whygodexists.org/es/capitulo-1.html)
+- [Capítulo 2 — ¿Podría el universo haberse causado a sí mismo?](https://whygodexists.org/es/capitulo-2.html)
+- [Capítulo 3 — ¿Fuerza, azar o Creador?](https://whygodexists.org/es/capitulo-3.html)
+- [Capítulo 4 — Las propiedades de la Primera Causa](https://whygodexists.org/es/capitulo-4.html)
+- [Capítulo 5 — El Mensaje](https://whygodexists.org/es/capitulo-5.html)
+- [El nuevo comienzo — Capítulo 6](https://whygodexists.org/es/capitulo-6.html)
+- [Grandes preguntas, respuestas directas — ¿Existe Dios? ¿Es el Corán de Dios?](https://whygodexists.org/es/preguntas.html)
+- [¿Podría un mono escribir un libro por azar?](https://whygodexists.org/es/pregunta-mono-maquina-de-escribir.html)
+- [¿Necesita Dios nuestra adoración? — Respuesta directa](https://whygodexists.org/es/pregunta-necesita-dios-nuestra-adoracion.html)
+- [¿Pudo el ADN surgir por azar?](https://whygodexists.org/es/pregunta-adn-por-azar.html)
+- [¿Qué es el argumento del ajuste fino?](https://whygodexists.org/es/pregunta-argumento-del-ajuste-fino.html)
+- [¿Cuáles son los cinco pilares del islam?](https://whygodexists.org/es/pregunta-cinco-pilares-del-islam.html)
+- [¿Existe un Creador?](https://whygodexists.org/es/pregunta-existe-un-creador.html)
+- [¿Se creó el universo a sí mismo — o es eterno?](https://whygodexists.org/es/pregunta-se-creo-el-universo-a-si-mismo.html)
+- [¿Cuál es el desafío del Corán?](https://whygodexists.org/es/pregunta-desafio-del-coran.html)
+- [¿Te quita el islam la libertad?](https://whygodexists.org/es/pregunta-el-islam-quita-la-libertad.html)
+- [¿Surgió todo simplemente por azar? — Respuesta directa](https://whygodexists.org/es/pregunta-surgio-todo-por-azar.html)
+- [¿Es el Corán realmente de Dios? — Respuesta directa](https://whygodexists.org/es/pregunta-es-el-coran-de-dios.html)
+- [¿Puede algo surgir de la nada? — Respuesta directa](https://whygodexists.org/es/pregunta-puede-algo-surgir-de-la-nada.html)
+- [¿Pudo una fuerza natural crear el universo?](https://whygodexists.org/es/pregunta-pudo-una-fuerza-crear-el-universo.html)
+- [¿Podría haber varios dioses? — Respuesta directa](https://whygodexists.org/es/pregunta-podria-haber-varios-dioses.html)
+- [¿Explica un multiverso por qué existimos?](https://whygodexists.org/es/pregunta-multiverso.html)
+- [¿Surgen partículas de la nada en la física cuántica?](https://whygodexists.org/es/pregunta-fisica-cuantica-particulas-de-la-nada.html)
+- [¿Por qué no puede haber una cadena infinita de causas?](https://whygodexists.org/es/pregunta-cadena-infinita-de-causas.html)
+- [¿Demuestra el Big Bang que existe un Creador?](https://whygodexists.org/es/pregunta-demuestra-el-big-bang-un-creador.html)
+- [¿Quién creó a Dios? — Respuesta directa](https://whygodexists.org/es/pregunta-quien-creo-a-dios.html)
+- [¿Cómo se hace uno musulmán?](https://whygodexists.org/es/pregunta-como-hacerse-musulman.html)
+- [¿Ha sido modificado el Corán?](https://whygodexists.org/es/pregunta-ha-sido-modificado-el-coran.html)
+- [Recursos útiles — Corán, Sunna y más](https://whygodexists.org/es/recursos.html)
+
+## Portuguese — Português
+
+- [A Primeira Causa — Existe um Criador? A viagem ao início de tudo](https://whygodexists.org/pt/)
+- [Capítulo 1 — Pode algo surgir do nada?](https://whygodexists.org/pt/capitulo-1.html)
+- [Capítulo 2 — Poderia o universo ter causado a si mesmo?](https://whygodexists.org/pt/capitulo-2.html)
+- [Capítulo 3 — Força, acaso ou Criador?](https://whygodexists.org/pt/capitulo-3.html)
+- [Capítulo 4 — Os atributos da Primeira Causa](https://whygodexists.org/pt/capitulo-4.html)
+- [Capítulo 5 — A Mensagem](https://whygodexists.org/pt/capitulo-5.html)
+- [O novo começo — Capítulo 6](https://whygodexists.org/pt/capitulo-6.html)
+- [Grandes perguntas, respostas diretas — Deus existe? O Alcorão é de Deus?](https://whygodexists.org/pt/perguntas.html)
+- [Um macaco poderia escrever um livro por acaso?](https://whygodexists.org/pt/pergunta-macaco-maquina-de-escrever.html)
+- [Deus precisa da nossa adoração? — Resposta direta](https://whygodexists.org/pt/pergunta-deus-precisa-da-nossa-adoracao.html)
+- [O DNA poderia ter surgido por acaso?](https://whygodexists.org/pt/pergunta-dna-por-acaso.html)
+- [O que é o argumento do ajuste fino?](https://whygodexists.org/pt/pergunta-argumento-do-ajuste-fino.html)
+- [Quais são os cinco pilares do Islã?](https://whygodexists.org/pt/pergunta-cinco-pilares-do-isla.html)
+- [Existe um Criador?](https://whygodexists.org/pt/pergunta-existe-um-criador.html)
+- [O universo criou-se a si mesmo — ou é eterno?](https://whygodexists.org/pt/pergunta-o-universo-criou-a-si-mesmo.html)
+- [Qual é o desafio do Alcorão?](https://whygodexists.org/pt/pergunta-desafio-do-alcorao.html)
+- [O Islã tira a liberdade?](https://whygodexists.org/pt/pergunta-o-isla-tira-a-liberdade.html)
+- [Tudo surgiu por mero acaso? — Resposta direta](https://whygodexists.org/pt/pergunta-tudo-surgiu-por-acaso.html)
+- [O Alcorão é realmente de Deus? — Resposta direta](https://whygodexists.org/pt/pergunta-o-alcorao-e-de-deus.html)
+- [Pode algo surgir do nada? — Resposta direta](https://whygodexists.org/pt/pergunta-pode-algo-surgir-do-nada.html)
+- [Uma força natural poderia ter criado o universo?](https://whygodexists.org/pt/pergunta-uma-forca-poderia-ter-criado-o-universo.html)
+- [Poderia haver vários deuses? — Resposta direta](https://whygodexists.org/pt/pergunta-poderia-haver-varios-deuses.html)
+- [Um multiverso explica por que existimos?](https://whygodexists.org/pt/pergunta-multiverso.html)
+- [Na física quântica, partículas surgem do nada?](https://whygodexists.org/pt/pergunta-fisica-quantica-particulas-do-nada.html)
+- [Por que não pode haver uma cadeia infinita de causas?](https://whygodexists.org/pt/pergunta-cadeia-infinita-de-causas.html)
+- [O Big Bang prova que existe um Criador?](https://whygodexists.org/pt/pergunta-o-big-bang-prova-um-criador.html)
+- [Quem criou Deus? — Resposta direta](https://whygodexists.org/pt/pergunta-quem-criou-deus.html)
+- [Como se tornar muçulmano?](https://whygodexists.org/pt/pergunta-como-se-tornar-muculmano.html)
+- [O Alcorão foi alterado?](https://whygodexists.org/pt/pergunta-o-alcorao-foi-alterado.html)
+- [Recursos úteis — Alcorão, Sunna & mais](https://whygodexists.org/pt/recursos.html)
+
+## French — Français
+
+- [La Cause Première — Existe-t-il un Créateur ? Le voyage vers le commencement de tout](https://whygodexists.org/fr/)
+- [Chapitre 1 — Quelque chose peut-il naître du néant ?](https://whygodexists.org/fr/chapitre-1.html)
+- [Chapitre 2 — L'univers aurait-il pu se causer lui-même ?](https://whygodexists.org/fr/chapitre-2.html)
+- [Chapitre 3 — Force, hasard ou Créateur ?](https://whygodexists.org/fr/chapitre-3.html)
+- [Chapitre 4 — Les attributs de la Cause Première](https://whygodexists.org/fr/chapitre-4.html)
+- [Chapitre 5 — Le Message](https://whygodexists.org/fr/chapitre-5.html)
+- [Le nouveau commencement — Chapitre 6](https://whygodexists.org/fr/chapitre-6.html)
+- [Grandes questions, réponses directes — Dieu existe-t-il ? Le Coran vient-il de Dieu ?](https://whygodexists.org/fr/questions.html)
+- [Un singe pourrait-il écrire un livre par hasard ?](https://whygodexists.org/fr/question-singe-machine-a-ecrire.html)
+- [Dieu a-t-il besoin de notre adoration ? — Réponse directe](https://whygodexists.org/fr/question-dieu-a-t-il-besoin-de-notre-adoration.html)
+- [L'ADN a-t-il pu apparaître par hasard ?](https://whygodexists.org/fr/question-adn-par-hasard.html)
+- [Qu'est-ce que l'argument du réglage fin ?](https://whygodexists.org/fr/question-argument-du-reglage-fin.html)
+- [Quels sont les cinq piliers de l'islam ?](https://whygodexists.org/fr/question-cinq-piliers-de-lislam.html)
+- [Existe-t-il un Créateur ?](https://whygodexists.org/fr/question-existe-t-il-un-createur.html)
+- [L'univers s'est-il créé lui-même — ou est-il éternel ?](https://whygodexists.org/fr/question-lunivers-sest-il-cree-lui-meme.html)
+- [Quel est le défi du Coran ?](https://whygodexists.org/fr/question-defi-du-coran.html)
+- [L'islam prive-t-il de liberté ?](https://whygodexists.org/fr/question-lislam-prive-t-il-de-liberte.html)
+- [Tout est-il apparu par simple hasard ? — Réponse directe](https://whygodexists.org/fr/question-tout-est-il-apparu-par-hasard.html)
+- [Le Coran vient-il vraiment de Dieu ? — Réponse directe](https://whygodexists.org/fr/question-le-coran-vient-il-de-dieu.html)
+- [Quelque chose peut-il naître du néant ? — Réponse directe](https://whygodexists.org/fr/question-quelque-chose-peut-il-venir-du-neant.html)
+- [Une force naturelle aurait-elle pu créer l'univers ?](https://whygodexists.org/fr/question-une-force-a-t-elle-pu-creer-lunivers.html)
+- [Pourrait-il y avoir plusieurs dieux ? — Réponse directe](https://whygodexists.org/fr/question-pourrait-il-y-avoir-plusieurs-dieux.html)
+- [Un multivers explique-t-il pourquoi nous existons ?](https://whygodexists.org/fr/question-multivers.html)
+- [En physique quantique, des particules naissent-elles du néant ?](https://whygodexists.org/fr/question-physique-quantique-particules-du-neant.html)
+- [Pourquoi ne peut-il pas y avoir une chaîne infinie de causes ?](https://whygodexists.org/fr/question-chaine-infinie-de-causes.html)
+- [Le Big Bang prouve-t-il l'existence d'un Créateur ?](https://whygodexists.org/fr/question-le-big-bang-prouve-t-il-un-createur.html)
+- [Qui a créé Dieu ? — Réponse directe](https://whygodexists.org/fr/question-qui-a-cree-dieu.html)
+- [Comment devenir musulman ?](https://whygodexists.org/fr/question-comment-devenir-musulman.html)
+- [Le Coran a-t-il été modifié ?](https://whygodexists.org/fr/question-le-coran-a-t-il-ete-modifie.html)
+- [Ressources utiles — Coran, Sunna & plus](https://whygodexists.org/fr/ressources.html)
+
+## Italian — Italiano
+
+- [La Causa Prima — Esiste un Creatore? Il viaggio verso l'inizio di tutto](https://whygodexists.org/it/)
+- [Capitolo 1 — Può qualcosa nascere dal nulla?](https://whygodexists.org/it/capitolo-1.html)
+- [Capitolo 2 — L'universo potrebbe aver causato se stesso?](https://whygodexists.org/it/capitolo-2.html)
+- [Capitolo 3 — Forza, caso o Creatore?](https://whygodexists.org/it/capitolo-3.html)
+- [Capitolo 4 — Gli attributi della Causa Prima](https://whygodexists.org/it/capitolo-4.html)
+- [Capitolo 5 — Il Messaggio](https://whygodexists.org/it/capitolo-5.html)
+- [Il nuovo inizio — Capitolo 6](https://whygodexists.org/it/capitolo-6.html)
+- [Grandi domande, risposte dirette — Dio esiste? Il Corano viene da Dio?](https://whygodexists.org/it/domande.html)
+- [Una scimmia potrebbe scrivere un libro per caso?](https://whygodexists.org/it/domanda-scimmia-macchina-da-scrivere.html)
+- [Dio ha bisogno della nostra adorazione? — Risposta diretta](https://whygodexists.org/it/domanda-dio-ha-bisogno-della-nostra-adorazione.html)
+- [Il DNA potrebbe essere nato per caso?](https://whygodexists.org/it/domanda-dna-per-caso.html)
+- [Che cos'è l'argomento della regolazione fine?](https://whygodexists.org/it/domanda-argomento-della-regolazione-fine.html)
+- [Quali sono i cinque pilastri dell'Islam?](https://whygodexists.org/it/domanda-cinque-pilastri-dellislam.html)
+- [Esiste un Creatore?](https://whygodexists.org/it/domanda-esiste-un-creatore.html)
+- [L'universo ha creato se stesso — o è eterno?](https://whygodexists.org/it/domanda-luniverso-ha-creato-se-stesso.html)
+- [Qual è la sfida del Corano?](https://whygodexists.org/it/domanda-sfida-del-corano.html)
+- [L'Islam toglie la libertà?](https://whygodexists.org/it/domanda-lislam-toglie-la-liberta.html)
+- [Tutto è nato per puro caso? — Risposta diretta](https://whygodexists.org/it/domanda-tutto-e-nato-per-caso.html)
+- [Il Corano viene davvero da Dio? — Risposta diretta](https://whygodexists.org/it/domanda-il-corano-viene-da-dio.html)
+- [Può qualcosa nascere dal nulla? — Risposta diretta](https://whygodexists.org/it/domanda-puo-qualcosa-nascere-dal-nulla.html)
+- [Una forza naturale avrebbe potuto creare l'universo?](https://whygodexists.org/it/domanda-una-forza-potrebbe-aver-creato-luniverso.html)
+- [Potrebbero esserci più dei? — Risposta diretta](https://whygodexists.org/it/domanda-potrebbero-esserci-piu-dei.html)
+- [Un multiverso spiega perché esistiamo?](https://whygodexists.org/it/domanda-multiverso.html)
+- [Nella fisica quantistica le particelle nascono dal nulla?](https://whygodexists.org/it/domanda-fisica-quantistica-particelle-dal-nulla.html)
+- [Perché non può esistere una catena infinita di cause?](https://whygodexists.org/it/domanda-catena-infinita-di-cause.html)
+- [Il Big Bang dimostra l'esistenza di un Creatore?](https://whygodexists.org/it/domanda-il-big-bang-dimostra-un-creatore.html)
+- [Chi ha creato Dio? — Risposta diretta](https://whygodexists.org/it/domanda-chi-ha-creato-dio.html)
+- [Come si diventa musulmani?](https://whygodexists.org/it/domanda-come-diventare-musulmano.html)
+- [Il Corano è stato modificato?](https://whygodexists.org/it/domanda-il-corano-e-stato-modificato.html)
+- [Risorse utili — Corano, Sunna & altro](https://whygodexists.org/it/risorse.html)
+
+## Hindi — हिन्दी
+
+- [प्रथम कारण — क्या कोई सृष्टिकर्ता है? हर चीज़ की शुरुआत की ओर यात्रा](https://whygodexists.org/hi/)
+- [अध्याय 1 — क्या कुछ भी शून्य से उत्पन्न हो सकता है?](https://whygodexists.org/hi/adhyay-1.html)
+- [अध्याय 2 — क्या ब्रह्मांड स्वयं अपना कारण हो सकता है?](https://whygodexists.org/hi/adhyay-2.html)
+- [अध्याय 3 — शक्ति, संयोग या सृष्टिकर्ता?](https://whygodexists.org/hi/adhyay-3.html)
+- [अध्याय 4 — प्रथम कारण के गुण](https://whygodexists.org/hi/adhyay-4.html)
+- [अध्याय 5 — संदेश](https://whygodexists.org/hi/adhyay-5.html)
+- [नई शुरुआत — अध्याय 6](https://whygodexists.org/hi/adhyay-6.html)
+- [बड़े प्रश्न, सीधे उत्तर — क्या ईश्वर मौजूद हैं? क्या क़ुरआन ईश्वर की ओर से है?](https://whygodexists.org/hi/prashn.html)
+- [क्या कोई बंदर संयोग से एक किताब लिख सकता है?](https://whygodexists.org/hi/prashn-bandar-aur-typewriter.html)
+- [क्या ईश्वर को हमारी इबादत की ज़रूरत है? — सीधा उत्तर](https://whygodexists.org/hi/prashn-kya-bhagwan-ko-hamari-ibadat-ki-zaroorat-hai.html)
+- [क्या डीएनए संयोग से बन सकता था?](https://whygodexists.org/hi/prashn-kya-dna-sanyog-se-bana.html)
+- [सूक्ष्म संतुलन का तर्क क्या है?](https://whygodexists.org/hi/prashn-sukshm-santulan-ka-tark.html)
+- [इस्लाम के पाँच स्तंभ क्या हैं?](https://whygodexists.org/hi/prashn-islam-ke-paanch-stambh.html)
+- [क्या कोई सृष्टिकर्ता है?](https://whygodexists.org/hi/prashn-kya-koi-srishtikarta-hai.html)
+- [क्या ब्रह्मांड ने खुद को बनाया — या यह शाश्वत है?](https://whygodexists.org/hi/prashn-kya-brahmand-ne-khud-ko-banaya.html)
+- [क़ुरआन की चुनौती क्या है?](https://whygodexists.org/hi/prashn-quran-ki-chunauti.html)
+- [क्या इस्लाम आज़ादी छीन लेता है?](https://whygodexists.org/hi/prashn-kya-islam-azadi-chheenta-hai.html)
+- [क्या सब कुछ केवल संयोग से हुआ? — सीधा उत्तर](https://whygodexists.org/hi/prashn-kya-sab-kuch-sanyog-se-hua.html)
+- [क्या क़ुरआन वास्तव में ईश्वर की ओर से है? — सीधा उत्तर](https://whygodexists.org/hi/prashn-kya-quran-allah-ki-taraf-se-hai.html)
+- [क्या कुछ शून्य से आ सकता है? — सीधा उत्तर](https://whygodexists.org/hi/prashn-kya-kuch-shunya-se-aa-sakta-hai.html)
+- [क्या कोई प्राकृतिक शक्ति ब्रह्मांड का निर्माण कर सकती थी?](https://whygodexists.org/hi/prashn-kya-koi-shakti-brahmand-bana-sakti-thi.html)
+- [क्या एक से अधिक ईश्वर हो सकते हैं? — सीधा उत्तर](https://whygodexists.org/hi/prashn-kya-kai-bhagwan-ho-sakte-hain.html)
+- [क्या मल्टीवर्स (बहु-ब्रह्मांड) समझाता है कि हम क्यों मौजूद हैं?](https://whygodexists.org/hi/prashn-multiverse.html)
+- [क्या क्वांटम भौतिकी में कण शून्य से उत्पन्न होते हैं?](https://whygodexists.org/hi/prashn-quantum-bhautiki-shunya-se-kan.html)
+- [कारणों की अनंत शृंखला क्यों नहीं हो सकती?](https://whygodexists.org/hi/prashn-karanon-ki-anant-shrinkhala.html)
+- [क्या बिग बैंग एक सृष्टिकर्ता को सिद्ध करता है?](https://whygodexists.org/hi/prashn-kya-big-bang-srishtikarta-ko-siddh-karta-hai.html)
+- [ईश्वर को किसने बनाया? — सीधा उत्तर](https://whygodexists.org/hi/prashn-bhagwan-ko-kisne-banaya.html)
+- [मुसलमान कैसे बनें?](https://whygodexists.org/hi/prashn-muslim-kaise-bane.html)
+- [क्या क़ुरआन बदला गया है?](https://whygodexists.org/hi/prashn-kya-quran-badla-gaya.html)
+- [उपयोगी संसाधन — क़ुरआन, सुन्नत और अधिक](https://whygodexists.org/hi/sansadhan.html)
+
+## Danish — Dansk
+
+- [Den Første Årsag — Findes der en Skaber? Rejsen til begyndelsen af alt](https://whygodexists.org/da/)
+- [Kapitel 1 — Kan noget opstå af ingenting?](https://whygodexists.org/da/kapitel-1.html)
+- [Kapitel 2 — Kunne universet have forårsaget sig selv?](https://whygodexists.org/da/kapitel-2.html)
+- [Kapitel 3 — Kraft, tilfældighed eller Skaber?](https://whygodexists.org/da/kapitel-3.html)
+- [Kapitel 4 — Den Første Årsags egenskaber](https://whygodexists.org/da/kapitel-4.html)
+- [Kapitel 5 — Budskabet](https://whygodexists.org/da/kapitel-5.html)
+- [Den nye begyndelse — Kapitel 6](https://whygodexists.org/da/kapitel-6.html)
+- [Store spørgsmål, direkte svar — Findes Gud? Er Koranen fra Gud?](https://whygodexists.org/da/spoergsmaal.html)
+- [Kunne en abe tilfældigt skrive en bog?](https://whygodexists.org/da/spoergsmaal-abe-skrivemaskine.html)
+- [Har Gud brug for vores tilbedelse? — Direkte svar](https://whygodexists.org/da/spoergsmaal-har-gud-brug-for-vores-tilbedelse.html)
+- [Kan DNA være opstået ved en tilfældighed?](https://whygodexists.org/da/spoergsmaal-dna-ved-tilfaeldighed.html)
+- [Hvad er finjusteringsargumentet?](https://whygodexists.org/da/spoergsmaal-finjustering-af-universet.html)
+- [Hvad er islams fem søjler?](https://whygodexists.org/da/spoergsmaal-islams-fem-soejler.html)
+- [Findes der en Skaber?](https://whygodexists.org/da/spoergsmaal-findes-der-en-skaber.html)
+- [Har universet skabt sig selv — eller er det evigt?](https://whygodexists.org/da/spoergsmaal-har-universet-skabt-sig-selv.html)
+- [Hvad er Koranens udfordring?](https://whygodexists.org/da/spoergsmaal-koranens-udfordring.html)
+- [Tager islam friheden fra én?](https://whygodexists.org/da/spoergsmaal-tager-islam-friheden-fra-en.html)
+- [Er alt bare opstået ved en tilfældighed? — Direkte svar](https://whygodexists.org/da/spoergsmaal-er-alt-opstaaet-ved-tilfaeldighed.html)
+- [Er Koranen virkelig fra Gud? — Direkte svar](https://whygodexists.org/da/spoergsmaal-er-koranen-fra-gud.html)
+- [Kan noget opstå af ingenting? — Direkte svar](https://whygodexists.org/da/spoergsmaal-kan-noget-opstaa-af-ingenting.html)
+- [Kunne en naturlig kraft have skabt universet?](https://whygodexists.org/da/spoergsmaal-kunne-en-kraft-have-skabt-universet.html)
+- [Kunne der være flere guder? — Direkte svar](https://whygodexists.org/da/spoergsmaal-kunne-der-vaere-flere-guder.html)
+- [Forklarer et multivers, hvorfor vi findes?](https://whygodexists.org/da/spoergsmaal-multivers.html)
+- [Opstår der partikler af ingenting i kvantefysikken?](https://whygodexists.org/da/spoergsmaal-kvantefysik-partikler-af-ingenting.html)
+- [Hvorfor kan der ikke være en uendelig kæde af årsager?](https://whygodexists.org/da/spoergsmaal-uendelig-kaede-af-aarsager.html)
+- [Beviser Big Bang en Skaber?](https://whygodexists.org/da/spoergsmaal-beviser-big-bang-en-skaber.html)
+- [Hvem skabte Gud? — Direkte svar](https://whygodexists.org/da/spoergsmaal-hvem-skabte-gud.html)
+- [Hvordan bliver man muslim?](https://whygodexists.org/da/spoergsmaal-hvordan-bliver-man-muslim.html)
+- [Er Koranen blevet ændret?](https://whygodexists.org/da/spoergsmaal-er-koranen-blevet-aendret.html)
+- [Nyttige ressourcer — Koranen, sunna & mere](https://whygodexists.org/da/ressourcer.html)
+
+## Turkish — Türkçe
+
+- [İlk Sebep — Bir Yaratıcı var mı? Her Şeyin Başlangıcına Yolculuk](https://whygodexists.org/tr/)
+- [1. Bölüm — Yoktan bir şey var olabilir mi?](https://whygodexists.org/tr/bolum-1.html)
+- [2. Bölüm — Evren kendi kendisinin sebebi olabilir mi?](https://whygodexists.org/tr/bolum-2.html)
+- [3. Bölüm — Güç, tesadüf yoksa Yaratıcı mı?](https://whygodexists.org/tr/bolum-3.html)
+- [4. Bölüm — İlk Sebep’in sıfatları](https://whygodexists.org/tr/bolum-4.html)
+- [5. Bölüm — Mesaj](https://whygodexists.org/tr/bolum-5.html)
+- [Yeni başlangıç — 6. Bölüm](https://whygodexists.org/tr/bolum-6.html)
+- [Büyük sorular, doğrudan cevaplar — Tanrı var mı? Kur’an Tanrı’dan mı?](https://whygodexists.org/tr/sorular.html)
+- [Bir maymun tesadüfen bir kitap yazabilir mi?](https://whygodexists.org/tr/soru-maymun-daktilo.html)
+- [Tanrı’nın ibadetimize ihtiyacı var mı? — Doğrudan cevap](https://whygodexists.org/tr/soru-tanrinin-ibadetimize-ihtiyaci-var-mi.html)
+- [DNA tesadüfen oluşmuş olabilir mi?](https://whygodexists.org/tr/soru-dna-tesadufen-mi-olustu.html)
+- [İnce ayar argümanı nedir?](https://whygodexists.org/tr/soru-ince-ayar-argumani.html)
+- [İslam’ın beş şartı nedir?](https://whygodexists.org/tr/soru-islamin-bes-sarti.html)
+- [Bir Yaratıcı var mı?](https://whygodexists.org/tr/soru-bir-yaratici-var-mi.html)
+- [Evren kendi kendini mi yarattı — yoksa sonsuz mu?](https://whygodexists.org/tr/soru-evren-kendini-mi-yaratti.html)
+- [Kur’an’ın meydan okuması nedir?](https://whygodexists.org/tr/soru-kuranin-meydan-okumasi.html)
+- [İslam insanın özgürlüğünü elinden alır mı?](https://whygodexists.org/tr/soru-islam-ozgurlugu-elinden-alir-mi.html)
+- [Her şey sadece tesadüfen mi oluştu? — Doğrudan cevap](https://whygodexists.org/tr/soru-her-sey-tesadufen-mi-olustu.html)
+- [Kur’an gerçekten Tanrı’dan mı? — Doğrudan cevap](https://whygodexists.org/tr/soru-kuran-tanridan-mi.html)
+- [Yoktan bir şey var olabilir mi? — Doğrudan cevap](https://whygodexists.org/tr/soru-yoktan-bir-sey-var-olabilir-mi.html)
+- [Doğal bir güç evreni yaratmış olabilir mi?](https://whygodexists.org/tr/soru-dogal-bir-guc-evreni-yaratmis-olabilir-mi.html)
+- [Birden fazla tanrı olabilir mi? — Doğrudan cevap](https://whygodexists.org/tr/soru-birden-fazla-tanri-olabilir-mi.html)
+- [Çoklu evren, neden var olduğumuzu açıklar mı?](https://whygodexists.org/tr/soru-coklu-evren.html)
+- [Kuantum fiziğinde parçacıklar yoktan mı oluşur?](https://whygodexists.org/tr/soru-kuantum-fizigi-yoktan-parcaciklar.html)
+- [Neden sonsuz bir sebepler zinciri olamaz?](https://whygodexists.org/tr/soru-sonsuz-sebepler-zinciri.html)
+- [Büyük Patlama bir Yaratıcıyı kanıtlar mı?](https://whygodexists.org/tr/soru-buyuk-patlama-yaraticiyi-kanitlar-mi.html)
+- [Tanrı’yı kim yarattı? — Doğrudan cevap](https://whygodexists.org/tr/soru-tanriyi-kim-yaratti.html)
+- [Nasıl Müslüman olunur?](https://whygodexists.org/tr/soru-nasil-musluman-olunur.html)
+- [Kur’an değiştirildi mi?](https://whygodexists.org/tr/soru-kuran-degistirildi-mi.html)
+- [Faydalı kaynaklar — Kur’an, Sünnet ve fazlası](https://whygodexists.org/tr/kaynaklar.html)
+
+## Swedish — Svenska
+
+- [Den Första Orsaken — Finns det en Skapare? Resan till början av allt](https://whygodexists.org/sv/)
+- [Kapitel 1 — Kan något uppstå ur ingenting?](https://whygodexists.org/sv/kapitel-1.html)
+- [Kapitel 2 — Kan universum ha orsakat sig självt?](https://whygodexists.org/sv/kapitel-2.html)
+- [Kapitel 3 — Kraft, slump eller Skapare?](https://whygodexists.org/sv/kapitel-3.html)
+- [Kapitel 4 — Den Första Orsakens egenskaper](https://whygodexists.org/sv/kapitel-4.html)
+- [Kapitel 5 — Budskapet](https://whygodexists.org/sv/kapitel-5.html)
+- [Den nya början — Kapitel 6](https://whygodexists.org/sv/kapitel-6.html)
+- [Stora frågor, direkta svar — Finns Gud? Är Koranen från Gud?](https://whygodexists.org/sv/fragor.html)
+- [Kan en apa skriva en bok av en slump?](https://whygodexists.org/sv/fraga-apa-skrivmaskin.html)
+- [Behöver Gud vår dyrkan? — Direkt svar](https://whygodexists.org/sv/fraga-behover-gud-var-dyrkan.html)
+- [Kan DNA ha uppstått av en slump?](https://whygodexists.org/sv/fraga-dna-av-en-slump.html)
+- [Vad är finjusteringsargumentet?](https://whygodexists.org/sv/fraga-finjusteringsargumentet.html)
+- [Vilka är islams fem pelare?](https://whygodexists.org/sv/fraga-islams-fem-pelare.html)
+- [Finns det en Skapare?](https://whygodexists.org/sv/fraga-finns-det-en-skapare.html)
+- [Har universum skapat sig självt — eller är det evigt?](https://whygodexists.org/sv/fraga-har-universum-skapat-sig-sjalvt.html)
+- [Vad är Koranens utmaning?](https://whygodexists.org/sv/fraga-koranens-utmaning.html)
+- [Tar islam ifrån en friheten?](https://whygodexists.org/sv/fraga-tar-islam-friheten.html)
+- [Har allt bara uppstått av en slump? — Direkt svar](https://whygodexists.org/sv/fraga-har-allt-uppstatt-av-en-slump.html)
+- [Är Koranen verkligen från Gud? — Direkt svar](https://whygodexists.org/sv/fraga-ar-koranen-fran-gud.html)
+- [Kan något uppstå ur ingenting? — Direkt svar](https://whygodexists.org/sv/fraga-kan-nagot-uppsta-ur-ingenting.html)
+- [Kan en naturlig kraft ha skapat universum?](https://whygodexists.org/sv/fraga-kan-en-kraft-ha-skapat-universum.html)
+- [Kan det finnas flera gudar? — Direkt svar](https://whygodexists.org/sv/fraga-kan-det-finnas-flera-gudar.html)
+- [Förklarar ett multiversum varför vi finns?](https://whygodexists.org/sv/fraga-multiversum.html)
+- [Uppstår partiklar ur ingenting i kvantfysiken?](https://whygodexists.org/sv/fraga-kvantfysik-partiklar-ur-ingenting.html)
+- [Varför kan det inte finnas en oändlig kedja av orsaker?](https://whygodexists.org/sv/fraga-oandlig-kedja-av-orsaker.html)
+- [Bevisar Big Bang en Skapare?](https://whygodexists.org/sv/fraga-bevisar-big-bang-en-skapare.html)
+- [Vem skapade Gud? — Direkt svar](https://whygodexists.org/sv/fraga-vem-skapade-gud.html)
+- [Hur blir man muslim?](https://whygodexists.org/sv/fraga-hur-blir-man-muslim.html)
+- [Har Koranen ändrats?](https://whygodexists.org/sv/fraga-har-koranen-andrats.html)
+- [Användbara resurser — Koranen, sunna & mer](https://whygodexists.org/sv/resurser.html)
