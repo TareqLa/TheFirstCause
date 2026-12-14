@@ -147,7 +147,7 @@ Check: in the browser at 375, 768 and 1280 px (homepage, a station, a question p
   - "Challenge of the Quran": the verses 2:23 · 10:38 · 11:13 · 17:88 · 52:33–34, each a link to quran.com.
   - "Has the Quran been changed?": the Birmingham Quran manuscript, radiocarbon-dated to AD 568–645 (University of Birmingham, 2015), and the Tübingen Quran fragment, AD 649–675 (University of Tübingen, 2014), each a link to the university's own page.
   Files: the 16 question pages, `css/style.css` (`.src-note`).
-- **Datenschutz:** the broken IONOS terms link now points to `https://www.ionos.de/terms-gtc/terms/` (the IONOS AGB). Nothing else in the text changed, the date "Stand" too.
+- **Datenschutz:** the broken IONOS terms link now points to `https://www.ionos.de/terms-gtc/terms/` (the IONOS AGB). A new section "Vorlesefunktion" says that the browser may send the read-aloud text to its maker (Google in Chrome, Microsoft in Edge), and the date now reads "Stand: 14. Dezember 2026".
 - **Browser cache rules** in `.htaccess`: pages, sitemap and text files are always checked for a newer version; CSS, JS and pictures are kept 30 days, fonts 1 year. This makes return visits faster. CSS and JS still change safely because of the `?v=` number.
 
 ---
@@ -175,5 +175,4 @@ Check: in the browser at 375, 768 and 1280 px (homepage, a station, a question p
 ## Worth a look (found during the check, not changed)
 
 - **Cormorant accents.** In Cormorant Garamond the circumflex sits a little off-centre on some letters ("ê" to the right, "â" to the left). This is how the font is drawn: the current Google Fonts file (version 4.001) is the same as ours and looks the same, so a newer font file would not fix it. Only a different heading font would.
-- **Read-aloud and privacy.** The Listen button uses the browser's own voices. In Chrome and Edge some "online" voices send the text to Google or Microsoft. The privacy policy doesn't mention this yet; a suggested paragraph is waiting for your decision.
-- **Danish Quran verses.** They are still the Ahmadiyya edition (alislam.org). The alternative, "Den Klare Koran" (Tronen.dk, shown on adan.dk), may only be copied with Tronen's permission.
+- **Danish Quran verses.** They are still the Ahmadiyya edition (alislam.org). The alternative, "Den Klare Koran" (Tronen.dk, shown on adan.dk), may only be copied with Tronen's permission. Your decision (14 Dec 2026): the Ahmadiyya verses stay for now; you ask Tronen, and once they say yes, the 8 verses in the 4 files are swapped.
