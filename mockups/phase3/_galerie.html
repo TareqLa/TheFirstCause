@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vorschau: Fragenseiten auf dem Handy</title>
+  <link rel="stylesheet" href="../../website/css/fonts.css">
+  <style>
+    :root { --bg:#04070e; --ink:#e9e6dc; --soft:#a9adb8; --gold:#d4af5f; --line:rgba(212,175,95,.22); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:radial-gradient(ellipse at top, #0d1528 0%, var(--bg) 60%); color:var(--ink); font-family:"Inter",-apple-system,"Segoe UI",sans-serif; min-height:100vh; }
+    header { max-width:1240px; margin:0 auto; padding:2.4rem 1.5rem 1rem; }
+    .kicker { color:var(--gold); font-size:.72rem; letter-spacing:.3em; text-transform:uppercase; font-weight:600; margin:0 0 .6rem; }
+    h1 { font-family:"Cormorant Garamond",serif; font-weight:600; font-size:clamp(1.8rem,3.4vw,2.6rem); margin:0 0 .7rem; }
+    header p.sub { color:var(--soft); max-width:46rem; line-height:1.6; margin:0; }
+    .legend { display:flex; flex-wrap:wrap; gap:.6rem 1.4rem; margin:1.2rem 0 0; padding:0; list-style:none; color:var(--soft); font-size:.86rem; }
+    .legend b { color:var(--ink); font-weight:600; }
+    .phones { max-width:1240px; margin:0 auto; padding:1.5rem 1.5rem 4rem; display:flex; flex-wrap:wrap; gap:2.6rem; justify-content:center; }
+    figure { margin:0; width:395px; }
+    .phone { position:relative; width:395px; height:812px; border-radius:56px; padding:10px; background:linear-gradient(145deg,#2a2c33,#0c0d10 40%,#1d1f25); box-shadow:0 0 0 2px #3a3d45, 0 30px 80px rgba(0,0,0,.7), 0 0 60px rgba(212,175,95,.06); }
+    .screen { position:relative; width:375px; height:792px; border-radius:46px; overflow:hidden; background:#060a13; }
+    .screen iframe { width:375px; height:calc(100% - 50px); border:0; display:block; }
+    .statusbar { height:50px; background:#060a13; color:#fff; font-size:.85rem; font-weight:600; display:flex; align-items:center; justify-content:space-between; padding:6px 30px 0 34px; }
+    .statusbar span:last-child { letter-spacing:.1em; font-size:.7rem; }
+    .island { position:absolute; top:11px; left:50%; transform:translateX(-50%); width:118px; height:34px; border-radius:20px; background:#000; z-index:3; pointer-events:none; }
+    .home-bar { position:absolute; bottom:8px; left:50%; transform:translateX(-50%); width:130px; height:5px; border-radius:3px; background:rgba(255,255,255,.55); z-index:3; pointer-events:none; }
+    figcaption { margin-top:1.2rem; }
+    .tag { display:inline-block; font-size:.66rem; letter-spacing:.2em; text-transform:uppercase; font-weight:700; padding:.3rem .6rem; border-radius:999px; border:1px solid var(--line); color:var(--gold); }
+    .tag.old { color:#9fb3d6; border-color:rgba(159,179,214,.3); }
+    figcaption h2 { font-family:"Cormorant Garamond",serif; font-size:1.4rem; font-weight:600; margin:.6rem 0 .3rem; line-height:1.25; }
+    figcaption code { font-size:.78rem; color:var(--soft); }
+    figcaption ul { margin:.7rem 0 0; padding-left:1.1rem; color:var(--soft); font-size:.88rem; line-height:1.55; }
+    figcaption a { color:var(--gold); }
+    @media (max-width:440px) { figure, .phone { width:100%; } .phone { height:auto; padding:0; border-radius:0; box-shadow:none; background:none; } .screen { width:100%; height:740px; border-radius:16px; } .screen iframe { width:100%; } .island, .home-bar, .statusbar { display:none; } .screen iframe { height:100%; } }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="kicker">Phase 3 · Entwurf zur Ansicht</p>
+    <h1>So könnten die Fragenseiten auf dem Handy aussehen</h1>
+    <p class="sub">Jedes Handy zeigt die echte Seite mit dem CSS und JavaScript der Website, in 375&nbsp;px Breite. Du kannst in jedem Handy scrollen. Noch ist nichts auf der Website eingebaut.</p>
+    <ul class="legend">
+      <li><b>Goldener Kasten oben</b> = „Kurze Antwort“ (das, was Google und KI-Tools zitieren)</li>
+      <li><b>Gestrichelt</b> = Zur Einordnung (bestehende Seiten)</li>
+      <li><b>Linker Goldstrich</b> = Fazit</li>
+    </ul>
+  </header>
+
+  <main class="phones">
+    <figure>
+      <div class="phone"><div class="screen"><div class="island"></div><div class="statusbar" aria-hidden="true"><span>9:41</span><span>●●● ▮</span></div><iframe src="frage-unendliche-kette-von-ursachen.html" title="Vorschau: Warum kann es keine unendliche Kette von Ursachen geben?"></iframe><div class="home-bar"></div></div></div>
+      <figcaption>
+        <span class="tag">Neu · Pilotseite 1</span>
+        <h2>Warum kann es keine unendliche Kette von Ursachen geben?</h2>
+        <code>frage-unendliche-kette-von-ursachen.html · aus Station II</code>
+        <ul>
+          <li>Kurze Antwort → Gedankenexperiment (geliehenes Buch) → Prinzip und Dominosteine → „Jemand könnte sagen …“ → Fazit → Weiter zur Station</li>
+          <li>Fast alles sind deine Sätze aus Kapitel II und III. Neu sind nur der erste Satz der Kurzantwort, der Einwand in Anführungszeichen und der erste Satz im Fazit.</li>
+          <li><a href="frage-unendliche-kette-von-ursachen.html" target="_blank">Ganzseitig öffnen ↗</a></li>
+        </ul>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <div class="phone"><div class="screen"><div class="island"></div><div class="statusbar" aria-hidden="true"><span>9:41</span><span>●●● ▮</span></div><iframe src="frage-affe-schreibmaschine.html" title="Vorschau: Könnte ein Affe zufällig ein Buch schreiben?"></iframe><div class="home-bar"></div></div></div>
+      <figcaption>
+        <span class="tag">Neu · Pilotseite 2</span>
+        <h2>Könnte ein Affe zufällig ein Buch schreiben?</h2>
+        <code>frage-affe-schreibmaschine.html · aus Station III</code>
+        <ul>
+          <li>Affe und „IM ANFANG“ mit Zahlenkasten (wie auf der Startseite) → Buch über das schnellste Auto → Einwand „genug Zeit“ → Bibliothek in dir (DNA) → Fazit</li>
+          <li>Zahlen nur von der Startseite und aus Kapitel III (7,6 Billionen, über 2 Millionen Jahre, 3,2 Milliarden).</li>
+          <li><a href="frage-affe-schreibmaschine.html" target="_blank">Ganzseitig öffnen ↗</a></li>
+        </ul>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <div class="phone"><div class="screen"><div class="island"></div><div class="statusbar" aria-hidden="true"><span>9:41</span><span>●●● ▮</span></div><iframe src="bestehend-kann-etwas-aus-dem-nichts-entstehen.html" title="Vorschau: bestehende Seite mit Kurzantwort"></iframe><div class="home-bar"></div></div></div>
+      <figcaption>
+        <span class="tag old">Bestehende Seite · nur ergänzt</span>
+        <h2>Kann etwas aus dem Nichts entstehen?</h2>
+        <code>frage-kann-etwas-aus-dem-nichts-entstehen.html</code>
+        <ul>
+          <li>So würden die 8 bestehenden Seiten aussehen: nur der Kasten „Kurze Antwort“ kommt oben dazu, der Rest bleibt unverändert.</li>
+          <li>Der Text ist die Antwort, die schon unsichtbar im Code steht (JSON-LD), jetzt auch sichtbar.</li>
+          <li><a href="bestehend-kann-etwas-aus-dem-nichts-entstehen.html" target="_blank">Ganzseitig öffnen ↗</a></li>
+        </ul>
+      </figcaption>
+    </figure>
+  </main>
+</body>
+</html>

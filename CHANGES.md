@@ -138,22 +138,23 @@ Check: in the browser at 375, 768 and 1280 px (homepage, a station, a question p
 
 ## Before the upload (14 Dec 2026)
 
-- **Fresh CSS and JS for returning visitors.** Every page now loads `css/…` and `js/…` with `?v=20261214` at the end. Browsers that still have the old files saved then fetch the new ones, so the new menu never shows with an old `style.css`. After a later change to a CSS or JS file, raise the number in all pages (search and replace `v=20261214`).
+- **Fresh CSS and JS for returning visitors.** Every page now loads `css/…` and `js/…` with `?v=20261214` at the end. Browsers that still have the old files saved then fetch the new ones, so the new menu never shows with an old `style.css`. After a later change to a CSS or JS file, raise the number in all pages (search and replace `v=20261214b`, the current number).
 - **"Deine Reise" chip no longer covers the Listen button.** On station pages the progress chip now also fades out while the read-aloud bar is on screen (before: only near the footer). File: `js/main.js`.
 - **No more "Book" for Google.** The hidden Google block on the 8 homepages now says `"@type": "CreativeWork"` instead of `"Book"`.
 - **Old Italian address.** `website/.htaccess` now sends the old misspelled address `it/domanda-una-forza-potrebbe-aver-creato-lumiverso.html` to the new one (permanent redirect, 301). You don't need to delete the old file on the server; it simply is never shown again.
+
+- **Sources on the Quran question pages.** The 16 `TODO Simon` places now have a small source line under the sentence, in all 8 languages:
+  - "Challenge of the Quran": the verses 2:23 · 10:38 · 11:13 · 17:88 · 52:33–34, each a link to quran.com.
+  - "Has the Quran been changed?": the Birmingham Quran manuscript, radiocarbon-dated to AD 568–645 (University of Birmingham, 2015), and the Tübingen Quran fragment, AD 649–675 (University of Tübingen, 2014), each a link to the university's own page.
+  Files: the 16 question pages, `css/style.css` (`.src-note`).
+- **Datenschutz:** the broken IONOS terms link now points to `https://www.ionos.de/terms-gtc/terms/` (the IONOS AGB). Nothing else in the text changed, the date "Stand" too.
+- **Browser cache rules** in `.htaccess`: pages, sitemap and text files are always checked for a newer version; CSS, JS and pictures are kept 30 days, fonts 1 year. This makes return visits faster. CSS and JS still change safely because of the `?v=` number.
 
 ---
 
 ## What you still have to do yourself
 
-1. **Fill in the `TODO Simon` comments.** They mark the two places where a source should be added. They are invisible on the page, so the site works without them. There are 16, two per language:
-   - Quran verse for the challenge ("Koranvers zur Herausforderung"): `frage-herausforderung-des-korans.html`, `en/question-challenge-of-the-quran.html`, `es/pregunta-desafio-del-coran.html`, `pt/pergunta-desafio-do-alcorao.html`, `fr/question-defi-du-coran.html`, `it/domanda-sfida-del-corano.html`, `hi/prashn-quran-ki-chunauti.html` (each at line 112), `da/spoergsmaal-koranens-udfordring.html` (line 113)
-   - Early Quran manuscripts ("frühe Koranmanuskripte"): `frage-wurde-der-koran-veraendert.html`, `en/question-has-the-quran-been-changed.html`, `es/pregunta-ha-sido-modificado-el-coran.html`, `pt/pergunta-o-alcorao-foi-alterado.html`, `fr/question-le-coran-a-t-il-ete-modifie.html`, `it/domanda-il-corano-e-stato-modificato.html`, `hi/prashn-kya-quran-badla-gaya.html` (each at line 120), `da/spoergsmaal-er-koranen-blevet-aendret.html` (line 122)
-
-   Search the files for `TODO Simon` to find them.
-2. **Put it live.**
-   - Merge the branch `homepage-beispiele` into `main`.
+1. **Put it live.**
    - Upload the contents of the `website/` folder with FileZilla to IONOS, into `/public`. Overwrite the old files. Upload `css/` and `js/` too, otherwise the new pages look wrong.
    - Upload the new `img/og/` folder and the new `da/` folder too, otherwise the share pictures and the Danish pages are missing.
    - Upload `.htaccess` (it has the new redirect). FileZilla only shows it with "Server → Force showing hidden files"; turn that on, also on your own computer's side.
@@ -161,10 +162,10 @@ Check: in the browser at 375, 768 and 1280 px (homepage, a station, a question p
    - After the upload, open a page and press Ctrl+F5, then check `https://whygodexists.org/da/` and `https://whygodexists.org/img/og/de/index.jpg`.
    - Then run the IndexNow command from `INDEXNOW-ANLEITUNG.txt` in PowerShell (answer 200 = done).
    - Don't upload `CHANGES.md`, `STYLE-NOTES.md`, `INDEXNOW-ANLEITUNG.txt`, `mockups/`, `ui-ux-review/` or `tools/`; they are outside `website/`.
-3. **Submit the sitemap** `https://whygodexists.org/sitemap.xml`:
+2. **Submit the sitemap** `https://whygodexists.org/sitemap.xml`:
    - in Google Search Console (Sitemaps → add the address → Submit);
    - in Bing Webmaster Tools (Sitemaps → Submit sitemap). Bing feeds ChatGPT search.
-4. **Test 3 pages in Google's Rich Results Test** (https://search.google.com/test/rich-results), after the upload:
+3. **Test 3 pages in Google's Rich Results Test** (https://search.google.com/test/rich-results), after the upload:
    - `https://whygodexists.org/fragen.html`: the FAQ page (FAQPage with 21 questions);
    - `https://whygodexists.org/frage-urknall-schoepfer.html`: a new question page (QAPage);
    - `https://whygodexists.org/en/question-is-there-a-creator.html`: an English question page (QAPage).
@@ -173,6 +174,6 @@ Check: in the browser at 375, 768 and 1280 px (homepage, a station, a question p
 
 ## Worth a look (found during the check, not changed)
 
-- The self-hosted Cormorant Garamond font puts the circumflex in "chaîne" (and similar letters) slightly to the left, both on the site and in the share pictures. It comes from the font file, not from the page text.
-- On `datenschutz.html`, the IONOS link `https://www.ionos.de/terms-gtc/terms-gtc/` currently gives a "page not found" error. IONOS may have moved that page. Since this is your legal text, I left it alone: send me the new link and I'll put it in.
-- The Listen button uses the browser's own voices. In Chrome and Edge some "online" voices send the text to Google or Microsoft. The privacy policy doesn't mention this; whether it needs a sentence is for you (or whoever checks your legal texts) to decide.
+- **Cormorant accents.** In Cormorant Garamond the circumflex sits a little off-centre on some letters ("ê" to the right, "â" to the left). This is how the font is drawn: the current Google Fonts file (version 4.001) is the same as ours and looks the same, so a newer font file would not fix it. Only a different heading font would.
+- **Read-aloud and privacy.** The Listen button uses the browser's own voices. In Chrome and Edge some "online" voices send the text to Google or Microsoft. The privacy policy doesn't mention this yet; a suggested paragraph is waiting for your decision.
+- **Danish Quran verses.** They are still the Ahmadiyya edition (alislam.org). The alternative, "Den Klare Koran" (Tronen.dk, shown on adan.dk), may only be copied with Tronen's permission.
