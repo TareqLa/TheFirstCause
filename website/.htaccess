@@ -9,3 +9,6 @@ RewriteEngine On
 RewriteCond %{HTTPS} !=on [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://whygodexists.org%{REQUEST_URI} [R=301,L]
+
+# Old Italian file name (typo "lumiverso") -> new name
+RewriteRule ^it/domanda-una-forza-potrebbe-aver-creato-lumiverso\.html$ https://whygodexists.org/it/domanda-una-forza-potrebbe-aver-creato-luniverso.html [R=301,L]

@@ -1,0 +1,49 @@
+INDEXNOW - EINFACHE ERKLAERUNG
+================================
+
+WAS IST DAS?
+IndexNow ist ein kostenloser Dienst von Bing. Er sagt Bing sofort Bescheid,
+wenn sich etwas auf der Webseite whygodexists.org geaendert hat, damit Bing
+die Seite schneller neu durchsucht (crawlt) und in der Suche anzeigt.
+
+WICHTIG: Das garantiert nicht, dass die Seite in der Suche erscheint oder
+gut rankt. Es sorgt nur dafuer, dass Bing schneller davon erfaehrt.
+
+WAS WURDE EINGERICHTET?
+1. Eine Schluessel-Datei liegt auf dem Server bei IONOS:
+   https://whygodexists.org/d1efd61d0d624acebe8352f14098cfb2.txt
+   Diese Datei beweist Bing, dass die Anmeldung wirklich von uns kommt.
+   Diese Datei bitte NICHT loeschen.
+
+2. Einmalig wurden alle 120 Seiten aus der sitemap.xml an IndexNow gemeldet.
+   Das hat geklappt (Antwort: Status 200 = Erfolg).
+   Stand Dezember 2026 stehen 241 Seiten in der sitemap.xml (8 Sprachen).
+   Der Befehl unten meldet immer automatisch alle Seiten aus der Sitemap.
+
+WAS MUSS ICH KUENFTIG TUN?
+Immer wenn neue oder geaenderte Seiten per FileZilla auf IONOS hochgeladen
+wurden, folgenden Befehl in PowerShell ausfuehren (im Projektordner):
+
+$urls = Select-String -Path "website\sitemap.xml" -Pattern '<loc>([^<]*)</loc>' -AllMatches |
+    ForEach-Object { $_.Matches } | ForEach-Object { $_.Groups[1].Value }
+
+$body = @{
+    host        = "whygodexists.org"
+    key         = "d1efd61d0d624acebe8352f14098cfb2"
+    keyLocation = "https://whygodexists.org/d1efd61d0d624acebe8352f14098cfb2.txt"
+    urlList     = $urls
+} | ConvertTo-Json
+
+$response = Invoke-WebRequest -Uri "https://api.indexnow.org/indexnow" -Method Post -Body $body -ContentType "application/json" -UseBasicParsing
+$response.StatusCode
+
+Ergebnis 200 = erfolgreich gemeldet.
+
+HINWEIS: Falls neue Seiten dazukommen, muessen sie zuerst in
+website/sitemap.xml eingetragen werden, sonst tauchen sie in diesem
+Befehl nicht auf.
+
+ZUSAETZLICH SINNVOLL (nicht Teil von IndexNow, aber hilft beim Ranking):
+- Sitemap bei Bing Webmaster Tools einreichen
+- Sitemap bei Google Search Console einreichen
+- Backlinks von anderen Webseiten aufbauen

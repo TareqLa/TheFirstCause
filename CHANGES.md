@@ -109,6 +109,42 @@ Check: 240 pages with language links, all pointing at each other correctly; all 
 
 ---
 
+## UI/UX review: your picks 4–9 (not committed yet)
+
+What you picked on the review page (`ui-ux-review/index.html`), built in all 8 languages.
+
+- **4 · Homepage ending (Option A).** Under the last line of the argument chain ("Die Frage: Welche Botschaft beschreibt genau diese Ursache?") there is now a closing card: "Finde es heraus", one line ("Die Antwort steht am Ende der Reise. Sechs Stationen, Schritt für Schritt."), the gold button "Mit Station I beginnen →" and the small link "Ich habe eine bestimmte Frage" (to the FAQ page). Translated from the German.
+  Files: the 8 homepages (`index.html`, `en/`, `es/`, `pt/`, `fr/`, `it/`, `hi/`, `da/index.html`), `css/home.css`.
+- **5 · Phone menu (Option B + language row).** Each station row shows its title and reading time (as on that language's homepage cards). Above the rows: "2 von 6 Stationen gelesen" with a small gold bar, and a gold "Weiter mit Station III →" once someone has started reading (it uses the reading memory the site already had). Read stations get a ✓. Fragen and Ressourcen sit side by side. Below them is the row "🌐 Sprache · Language — Deutsch ›", which opens a list of all languages in their own names (no flags). Esc closes the list, a second Esc closes the menu. This replaces the row of codes. All new words are in the language tables in `js/main.js`.
+  Files: `js/main.js`, `css/style.css`.
+- **6 · Hindi font.** The Hindi pages now use the self-hosted Tiro Devanagari Hindi, with more line height (1.4) and no fake bold, as in the review.
+  File: `css/style.css` (end of the file).
+- **7 · Text sizes.** Station card label 12 px and a bit brighter; argument chain labels 12 px; the fact box in the monkey example 15.5 px; footer links 13.5 px / 400; Impressum and Datenschutz 12.5 px / 400; chapter and question text weight 400 on phones (instead of 300).
+  Files: `css/style.css`, `css/home.css`.
+- **8 · Share pictures (Option B).** Every page in the sitemap (241 pages) now has its own 1200 × 630 picture in the night-and-gold look: "✦ Die Erste Ursache" (in each language), the page's own question or title, and whygodexists.org. Stations also show "Station III". Hindi is set in Tiro. The pictures are JPEGs of 23–60 KB in `img/og/<language>/` (German: `img/og/de/`). Every one of those pages got `og:image`, its width and height, `og:image:alt`, and `twitter:card` = `summary_large_image`. Impressum, Datenschutz and 404 are not indexed, so they got none. No share button (not picked).
+  To make the pictures again (for example after a new page or a changed title), run from the repo folder: `node tools/og-images/make-og-images.mjs`, then `python tools/og-images/add-og-tags.py`. It needs Node and Microsoft Edge or Chrome, nothing else. The tools are outside `website/` and are not uploaded.
+  Files: all 241 pages (5 lines in the page head), new folder `website/img/og/`, new folder `tools/og-images/`.
+- **9 · Five small fixes.**
+  - **a** The station header line now reads "9 Min. Lesezeit · Station III von VI"; on phones it is two lines that never break in the middle.
+  - **b** "Station" (Estación, Estação, Étape, Tappa, पड़ाव) is now used in the footer (Station I … Station VI instead of "Kapitel I … Der neue Anfang"), in the buttons at the end of each station and question page ("Weiter zu Station IV →", "← Zurück zu Station II"), on the homepage station cards ("Station 1 · 2 Min.") and in the small contents list of Stations V and VI ("In dieser Station"). Your own text was not touched. These stay as they are: page titles, the station header "Station III · Kapitel Drei", the "Wort für Wort aus Kapitel …" labels and the prose.
+  - **c** Homepage lines appear 0.08 s after each other (was 0.18 s), never more than 0.6 s in total.
+  - **d** "↓ Weiterscrollen" now sits at the very bottom over a dark strip and fades out after about 4 seconds.
+  - **e** On computers the row of language codes is now one small button, "🌐 DE ▾", that opens a list of language names (keyboard: ↓ opens it, ↑/↓ move, Esc closes it). The full top bar now fits from 1000 px (before: 1181 px), so an iPad held sideways gets it again. This is the computer half of Option A from point 1 of the review. Without JavaScript the old row of codes stays.
+  Files: `js/main.js`, `js/home.js`, `css/style.css`, `css/home.css`, and the footer, end buttons and card labels in 243 pages.
+
+The chapter files changed only in their page head (share picture), the buttons at the end of each station and the footer. The chapter text itself was not touched.
+
+Check: in the browser at 375, 768 and 1280 px (homepage, a station, a question page and the FAQ page in all 8 languages, with the menu and language list open), plus all 244 pages at 375 px: no sideways scrolling, no script errors. The top bar was measured at 1000, 1100 and 1280 px in all languages.
+
+## Before the upload (14 Dec 2026)
+
+- **Fresh CSS and JS for returning visitors.** Every page now loads `css/…` and `js/…` with `?v=20261214` at the end. Browsers that still have the old files saved then fetch the new ones, so the new menu never shows with an old `style.css`. After a later change to a CSS or JS file, raise the number in all pages (search and replace `v=20261214`).
+- **"Deine Reise" chip no longer covers the Listen button.** On station pages the progress chip now also fades out while the read-aloud bar is on screen (before: only near the footer). File: `js/main.js`.
+- **No more "Book" for Google.** The hidden Google block on the 8 homepages now says `"@type": "CreativeWork"` instead of `"Book"`.
+- **Old Italian address.** `website/.htaccess` now sends the old misspelled address `it/domanda-una-forza-potrebbe-aver-creato-lumiverso.html` to the new one (permanent redirect, 301). You don't need to delete the old file on the server; it simply is never shown again.
+
+---
+
 ## What you still have to do yourself
 
 1. **Fill in the `TODO Simon` comments.** They mark the two places where a source should be added. They are invisible on the page, so the site works without them. There are 16, two per language:
@@ -119,7 +155,12 @@ Check: 240 pages with language links, all pointing at each other correctly; all 
 2. **Put it live.**
    - Merge the branch `homepage-beispiele` into `main`.
    - Upload the contents of the `website/` folder with FileZilla to IONOS, into `/public`. Overwrite the old files. Upload `css/` and `js/` too, otherwise the new pages look wrong.
-   - Don't upload `CHANGES.md`, `STYLE-NOTES.md`, `INDEXNOW-ANLEITUNG.txt` or `mockups/`; they are outside `website/`.
+   - Upload the new `img/og/` folder and the new `da/` folder too, otherwise the share pictures and the Danish pages are missing.
+   - Upload `.htaccess` (it has the new redirect). FileZilla only shows it with "Server → Force showing hidden files"; turn that on, also on your own computer's side.
+   - Keep `d1efd61d0d624acebe8352f14098cfb2.txt` in `/public`: it is the IndexNow key. Never delete it.
+   - After the upload, open a page and press Ctrl+F5, then check `https://whygodexists.org/da/` and `https://whygodexists.org/img/og/de/index.jpg`.
+   - Then run the IndexNow command from `INDEXNOW-ANLEITUNG.txt` in PowerShell (answer 200 = done).
+   - Don't upload `CHANGES.md`, `STYLE-NOTES.md`, `INDEXNOW-ANLEITUNG.txt`, `mockups/`, `ui-ux-review/` or `tools/`; they are outside `website/`.
 3. **Submit the sitemap** `https://whygodexists.org/sitemap.xml`:
    - in Google Search Console (Sitemaps → add the address → Submit);
    - in Bing Webmaster Tools (Sitemaps → Submit sitemap). Bing feeds ChatGPT search.
@@ -132,5 +173,6 @@ Check: 240 pages with language links, all pointing at each other correctly; all 
 
 ## Worth a look (found during the check, not changed)
 
-- On `datenschutz.html`, the IONOS link `https://www.ionos.de/terms-gtc/terms-gtc/` currently gives a server error. IONOS may have moved that page. Since this is your legal text, I left it alone.
-- The homepages in all 7 languages describe the site to Google as `"@type": "Book"` (in the hidden JSON-LD block). This was already there before Phase 1. If you want Google not to treat it as a book, that line can be changed later.
+- The self-hosted Cormorant Garamond font puts the circumflex in "chaîne" (and similar letters) slightly to the left, both on the site and in the share pictures. It comes from the font file, not from the page text.
+- On `datenschutz.html`, the IONOS link `https://www.ionos.de/terms-gtc/terms-gtc/` currently gives a "page not found" error. IONOS may have moved that page. Since this is your legal text, I left it alone: send me the new link and I'll put it in.
+- The Listen button uses the browser's own voices. In Chrome and Edge some "online" voices send the text to Google or Microsoft. The privacy policy doesn't mention this; whether it needs a sentence is for you (or whoever checks your legal texts) to decide.

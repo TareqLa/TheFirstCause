@@ -551,11 +551,11 @@ a { color: var(--gold); text-decoration: none; }
 }
 .station-eyebrow {
   font-family: var(--sans);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.3em;
+  letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: #a7aebd;
   display: block;
   margin-bottom: 0.5rem;
 }
@@ -772,8 +772,9 @@ footer .footer-nav {
   gap: 1.4rem;
   margin-top: 1.4rem;
   font-family: var(--sans);
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
+  font-size: 0.844rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 footer .footer-nav a { color: var(--muted); transition: color 0.25s ease; }
@@ -785,8 +786,9 @@ footer .footer-legal {
   gap: 1.4rem;
   margin-top: 1.3rem;
   font-family: var(--sans);
-  font-size: 0.7rem;
-  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 footer .footer-legal a { color: var(--muted); opacity: 0.75; transition: color 0.25s ease, opacity 0.25s ease; }
@@ -836,8 +838,8 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
   display: inline-block;
   margin-left: 0.5rem;
   color: var(--gold);
-  font-size: 0.65rem;
-  letter-spacing: 0.24em;
+  font-size: inherit;
+  letter-spacing: inherit;
 }
 .nav-stations a.is-done {
   color: var(--gold);
@@ -891,6 +893,14 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
   animation: rise 1.3s 0.75s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
 }
 .chapter-meta .meta-dot { color: var(--gold); margin: 0 0.45rem; }
+.chapter-meta .meta-part { white-space: nowrap; }
+.chapter-meta b { color: var(--ink-soft); font-weight: 600; }
+/* Phones: "9 Min. Lesezeit" and "Station III von VI" on two clean lines */
+@media (max-width: 600px) {
+  .chapter-meta .meta-part { display: block; }
+  .chapter-meta .meta-dot { display: none; }
+  .chapter-meta .meta-station { margin-top: 0.35rem; }
+}
 
 /* ---------- Scroll reveal ---------- */
 .reveal {
@@ -1059,6 +1069,7 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
 /* ---------- Responsive ---------- */
 @media (max-width: 720px) {
   body { font-size: 1.05rem; }
+  .prose { font-weight: 400; } /* thin 300 is hard to read on small screens */
   .nav-stations .nav-label { display: none; }
   .nav-stations { gap: 0.1rem; }
   .topnav { padding: 0.9rem 1.1rem; }
@@ -1112,9 +1123,11 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
   inset: 0;
   z-index: 95;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
-  padding: 5rem 1.5rem 2.5rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4.6rem 1.5rem 2.5rem;
   background: rgba(6, 10, 19, 0.95);
   -webkit-backdrop-filter: blur(22px);
   backdrop-filter: blur(22px);
@@ -1127,7 +1140,8 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
 .mobile-menu-inner {
   position: relative;
   width: 100%;
-  max-width: 21rem;
+  max-width: 23rem;
+  margin: auto 0;
   transform: translateY(14px);
   transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
@@ -1160,83 +1174,293 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
   text-transform: uppercase;
   color: var(--gold);
   text-align: center;
-  margin: 0 0 1.5rem;
+  margin: 0 0 1rem;
 }
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Progress + "continue" shortcut */
+.mobile-menu-progress { margin: 0 0 1rem; }
+.mobile-menu-progress[hidden] { display: none; }
+.mm-progress-text {
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  margin: 0 0 0.45rem;
+  line-height: 1.4;
+}
+.mm-bar {
+  display: block;
+  height: 4px;
+  border-radius: 4px;
+  background: rgba(233, 230, 220, 0.1);
+  overflow: hidden;
+}
+.mm-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #8a6d2f, var(--gold), #f0d896);
+}
+.mobile-menu-continue {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: 0.85rem;
+  padding: 0.8rem 1.1rem;
+  border-radius: 14px;
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #10131c;
+  background: linear-gradient(135deg, #e8cd8a, var(--gold) 55%, #a8843c);
+  box-shadow: 0 6px 22px rgba(212, 175, 95, 0.22);
+}
+
+/* Station rows: number, title + minutes, ✓ */
 .mobile-menu-stations {
   display: flex;
   flex-direction: column;
   border-top: 1px solid var(--line-soft);
-  margin-bottom: 1.6rem;
+  margin-bottom: 1.2rem;
 }
 .mobile-menu-station {
   display: flex;
   align-items: center;
-  gap: 1rem;
-  padding: 0.9rem 0.3rem;
+  gap: 0.85rem;
+  padding: 0.62rem 0.2rem;
   border-bottom: 1px solid var(--line-soft);
   color: var(--ink);
 }
 .mobile-menu-station .mm-num {
   flex: 0 0 auto;
-  width: 2.3rem;
-  height: 2.3rem;
+  width: 2.1rem;
+  height: 2.1rem;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 50%;
   border: 1px solid var(--line);
   font-family: var(--serif);
-  font-size: 1.05rem;
+  font-size: 1rem;
   font-weight: 600;
   color: var(--gold);
   transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 .mobile-menu-station .mm-label {
-  font-family: var(--sans);
-  font-size: 0.92rem;
-  letter-spacing: 0.02em;
-  color: var(--ink-soft);
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
 }
-.mobile-menu-station.is-done .mm-num,
-.mobile-menu-station.is-active .mm-num {
+.mobile-menu-station .mm-title {
+  font-family: var(--serif);
+  font-size: 1.08rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--ink);
+}
+.mobile-menu-station .mm-time {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  line-height: 1.3;
+  color: var(--muted);
+}
+.mobile-menu-station .mm-check {
+  flex: 0 0 auto;
+  display: none;
+  color: var(--gold);
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+.mobile-menu-station.is-done .mm-check { display: block; }
+.mobile-menu-station.is-done .mm-num {
   background: var(--gold);
   color: var(--bg);
   border-color: var(--gold);
 }
-.mobile-menu-station.is-active .mm-label { color: var(--ink); }
+.mobile-menu-station.is-next .mm-num {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(212, 175, 95, 0.18), 0 0 14px var(--gold-glow);
+}
+.mobile-menu-station.is-active {
+  background: linear-gradient(90deg, rgba(212, 175, 95, 0.1), transparent 85%);
+  box-shadow: inset 2px 0 0 var(--gold);
+}
+.mobile-menu-station:hover .mm-title { color: #fff; }
+
+/* Fragen | Ressourcen side by side */
+.mobile-menu-pills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  gap: 0.6rem;
+}
 .mobile-menu-link {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
   font-family: var(--sans);
-  font-size: 0.74rem;
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--gold);
-  padding: 0.95rem 1.5rem;
+  padding: 0.85rem 0.6rem;
   border-radius: 999px;
   border: 1px solid var(--line);
   transition: border-color 0.25s ease, background 0.25s ease;
 }
 .mobile-menu-link:hover { border-color: var(--gold); background: rgba(212, 175, 95, 0.07); }
-.mobile-menu-link + .mobile-menu-link { margin-top: 0.7rem; }
-.mobile-menu-langs {
-  display: flex;
-  justify-content: center;
-  gap: 0.5rem;
-  margin: 1.6rem 0 0;
-  padding: 0;
-  border-left: none;
-}
-.mobile-menu-langs a {
-  padding: 0.5rem 0.9rem;
-  font-size: 0.72rem;
-  border: 1px solid var(--line-soft);
-}
+.mobile-menu-link.is-active { color: var(--bg); background: var(--gold); border-color: var(--gold); }
 
-/* The full top bar (stations, Fragen, Ressourcen, 8 languages) needs about
-   1150px; below that it ran off the right edge, so use the menu button. */
+/* Language row + list of names */
+.mobile-menu-lang {
+  margin-top: 1rem;
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+}
+.mm-lang-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  padding: 0.85rem 0.2rem;
+  background: none;
+  border: none;
+  color: var(--ink-soft);
+  font-family: var(--sans);
+  font-size: 0.86rem;
+  text-align: left;
+  cursor: pointer;
+}
+.mm-lang-label { display: inline-flex; align-items: center; gap: 0.55rem; }
+.mm-lang-label .globe { width: 1.05rem; height: 1.05rem; color: var(--gold); flex: none; }
+.mm-lang-current { color: var(--gold); font-weight: 600; white-space: nowrap; }
+.mm-chev { display: inline-block; margin-left: 0.25rem; transition: transform 0.25s ease; }
+.mm-lang-toggle[aria-expanded="true"] .mm-chev { transform: rotate(90deg); }
+.mm-lang-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0.9rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.45rem;
+}
+.mm-lang-list[hidden] { display: none; }
+.mm-lang-list a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 12px;
+  border: 1px solid var(--line-soft);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: var(--ink);
+  transition: border-color 0.2s, background 0.2s;
+}
+.mm-lang-list a:hover { border-color: var(--line); background: rgba(212, 175, 95, 0.06); }
+.mm-lang-list a small { font-size: 0.68rem; color: var(--muted); letter-spacing: 0.06em; }
+.mm-lang-list a.is-active { border-color: var(--gold); color: var(--gold); }
+.mm-lang-list a.is-active small { color: var(--gold); }
+.mm-lang-list a:lang(hi) span { font-family: "Tiro Devanagari Hindi", var(--sans); font-size: 1rem; }
+
+/* ---------- Desktop language dropdown ("🌐 DE ▾") ---------- */
+.lang-switch.is-replaced { display: none; }
+.lang-dd {
+  position: relative;
+  margin-left: 0.55rem;
+  padding-left: 0.6rem;
+  border-left: 1px solid var(--line-soft);
+}
+.nav-stations .lang-dd-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 2rem;
+  padding: 0 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--line-soft);
+  background: none;
+  color: var(--ink-soft);
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+}
+.lang-dd-btn:hover,
+.lang-dd.is-open .lang-dd-btn { color: var(--gold); border-color: var(--line); }
+.lang-dd-btn .globe { width: 0.95rem; height: 0.95rem; color: var(--gold); }
+.lang-dd-caret { font-size: 0.65rem; transition: transform 0.2s ease; }
+.lang-dd.is-open .lang-dd-caret { transform: rotate(180deg); }
+.lang-dd-list {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  right: 0;
+  z-index: 5;
+  min-width: 13.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.4rem;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: rgba(10, 16, 32, 0.98);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+}
+.lang-dd-list[hidden] { display: none; }
+.nav-stations .lang-dd-list a {
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem 0.8rem;
+  border-radius: 9px;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+.nav-stations .lang-dd-list a:hover,
+.nav-stations .lang-dd-list a:focus-visible { background: rgba(212, 175, 95, 0.1); color: var(--gold); }
+.nav-stations .lang-dd-list a.is-active { color: var(--gold); background: none; box-shadow: none; }
+.lang-dd-list a small { font-size: 0.68rem; font-weight: 600; color: var(--muted); letter-spacing: 0.06em; }
+.lang-dd-list a.is-active small { color: var(--gold); }
+.lang-dd-list a:lang(hi) span { font-family: "Tiro Devanagari Hindi", var(--sans); font-size: 1rem; }
+
+/* With one language button the full top bar fits from about 1000px;
+   below that the menu button (☰) is used. Without the dropdown (no
+   JavaScript) the row of language codes stays, with the old 1180px limit. */
 @media (max-width: 1180px) {
+  .topnav:not(.has-lang-dd) .nav-stations { display: none; }
+}
+/* 1000–1180px: a little less spacing so every language fits with room */
+@media (min-width: 1000px) and (max-width: 1180px) {
+  .topnav { padding-left: 1.6rem; padding-right: 1.6rem; }
+  .nav-stations { gap: 0.2rem; }
+  .nav-stations a { width: 1.9rem; height: 1.9rem; }
+  .nav-stations .nav-label { letter-spacing: 0.16em; margin-right: 0.4rem; }
+  .nav-stations .nav-link { padding: 0.42rem 0.75rem; letter-spacing: 0.13em; margin-left: 0.4rem; }
+  .lang-dd { margin-left: 0.4rem; padding-left: 0.45rem; }
+  .brand { letter-spacing: 0.12em; }
+}
+@media (max-width: 999.98px) {
   .nav-stations { display: none; }
   .nav-toggle { display: inline-flex; }
   .brand .brand-text { display: inline; }
@@ -1277,7 +1501,7 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
 }
 .logic-chain .lc-tag {
   font-family: var(--sans);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.3em;
   text-transform: uppercase;
@@ -1813,3 +2037,28 @@ html[lang="hi"] :is(
 ) {
   letter-spacing: 0.02em;
 }
+
+/* ---------- Hindi: use the self-hosted Devanagari font ----------
+   Tiro Devanagari Hindi is defined in fonts.css. It has one weight (400),
+   so headings must not be set bold (the browser would fake it), and
+   Devanagari vowel signs above and below the line need more line height. */
+html[lang="hi"] {
+  --serif: "Tiro Devanagari Hindi", "Cormorant Garamond", serif;
+  --body: "Tiro Devanagari Hindi", "Spectral", serif;
+}
+html[lang="hi"] :is(h1, h2, h3, .ex-hook-q, .ex-line.q, .ex-line.no,
+                    .section-title, .big-question, .ex-bam .b) {
+  line-height: 1.4;
+  font-weight: 400;
+}
+html[lang="hi"] :is(.brand, .footer-brand, .lc-text, .mm-title,
+                    .home-end-text, .chapter-num, .station-node, .mm-num) {
+  font-weight: 400;
+}
+/* The homepage lines use Inter, which has no Devanagari letters */
+html[lang="hi"] .ex-line.t,
+html[lang="hi"] .ex-line.fact {
+  font-family: var(--body);
+  line-height: 1.75;
+}
+html[lang="hi"] .logic-chain li.lc-conclusion .lc-text { font-weight: 400; }

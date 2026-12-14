@@ -259,9 +259,9 @@
     da: "Station {n} af VI"
   };
   var TOC_LABEL = {
-    de: "In diesem Kapitel", en: "In this chapter", es: "En este capítulo",
-    pt: "Neste capítulo", fr: "Dans ce chapitre", it: "In questo capitolo", hi: "इस अध्याय में",
-    da: "I dette kapitel"
+    de: "In dieser Station", en: "In this station", es: "En esta estación",
+    pt: "Nesta estação", fr: "Dans cette étape", it: "In questa tappa", hi: "इस पड़ाव में",
+    da: "I denne station"
   };
   var CHIP_LABEL = {
     de: "Deine Reise", en: "Your journey", es: "Tu viaje",
@@ -279,17 +279,34 @@
     da: "{d} af 6 stationer gennemført — tilbage til oversigten"
   };
 
-  /* "Station III von VI" in the chapter meta line */
+  var READ_TIME = {
+    de: "<b>{m} Min.</b> Lesezeit", en: "<b>{m} min</b> read", es: "<b>{m} min</b> de lectura",
+    pt: "<b>{m} min</b> de leitura", fr: "<b>{m} min</b> de lecture", it: "<b>{m} min</b> di lettura",
+    hi: "पढ़ने का समय: <b>{m} मिनट</b>", da: "<b>{m} min.</b> læsetid"
+  };
+
+  /* Chapter meta line: "9 Min. Lesezeit · Station III von VI".
+     Two parts that never break in the middle; on phones they sit on
+     two lines (see .chapter-meta in style.css). */
   if (chapter) {
     var meta = document.querySelector(".chapter-meta");
     if (meta) {
+      var mins = (meta.textContent.match(/\d+/) || [])[0];
+      var mTime = document.createElement("span");
+      mTime.className = "meta-part meta-time";
+      if (mins) mTime.innerHTML = (READ_TIME[lang] || READ_TIME.de).replace("{m}", mins);
+      else mTime.textContent = meta.textContent.trim();
       var mDot = document.createElement("span");
       mDot.className = "meta-dot";
+      mDot.setAttribute("aria-hidden", "true");
       mDot.textContent = "·";
+      var mStation = document.createElement("span");
+      mStation.className = "meta-part meta-station";
+      mStation.textContent = (STATION_LABEL[lang] || STATION_LABEL.de).replace("{n}", ROMANS[chapter]);
+      meta.textContent = "";
+      meta.appendChild(mTime);
       meta.appendChild(mDot);
-      meta.appendChild(document.createTextNode(
-        (STATION_LABEL[lang] || STATION_LABEL.de).replace("{n}", ROMANS[chapter])
-      ));
+      meta.appendChild(mStation);
     }
   }
 
@@ -352,17 +369,21 @@
   }
   renderChip();
 
-  /* Fade the chip out when the footer scrolls into view so it never
-     overlaps the footer links. */
+  /* Fade the chip out while the footer or the read-aloud bar is on
+     screen, so it never covers the footer links or the play button. */
   var chipEl = document.querySelector(".journey-chip");
-  var footerEl = document.querySelector("footer");
-  if (chipEl && footerEl && "IntersectionObserver" in window) {
-    var chipIO = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        chipEl.classList.toggle("is-hidden", e.isIntersecting);
-      });
-    }, { threshold: 0 });
-    chipIO.observe(footerEl);
+  if (chipEl && "IntersectionObserver" in window) {
+    var chipHideBy = {};
+    var watchChip = function (el, key) {
+      if (!el) return;
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { chipHideBy[key] = e.isIntersecting; });
+        chipEl.classList.toggle("is-hidden", !!(chipHideBy.footer || chipHideBy.tts));
+      }, { threshold: 0 }).observe(el);
+    };
+    watchChip(document.querySelector("footer"), "footer");
+    /* The read-aloud bar is added further down in this script. */
+    setTimeout(function () { watchChip(document.querySelector(".tts-bar"), "tts"); }, 0);
   }
 
   /* ----- Chapter pages: save position, mark completion, resume pill ----- */
@@ -429,16 +450,93 @@
 
   /* ---------- Mobile menu (hamburger + drawer) ---------- */
   var MENU_LABELS = {
-    de: { open: "Menü öffnen", close: "Menü schließen" },
-    en: { open: "Open menu", close: "Close menu" },
-    es: { open: "Abrir menú", close: "Cerrar menú" },
-    pt: { open: "Abrir menu", close: "Fechar menu" },
-    fr: { open: "Ouvrir le menu", close: "Fermer le menu" },
-    it: { open: "Apri il menu", close: "Chiudi il menu" },
-    hi: { open: "मेनू खोलें", close: "मेनू बंद करें" },
-    da: { open: "Åbn menu", close: "Luk menu" }
+    de: { open: "Menü öffnen", close: "Menü schließen",
+          progress: "{d} von 6 Stationen gelesen", cont: "Weiter mit Station {n}",
+          min: "{m} Min.", done: "gelesen", language: "Sprache · Language" },
+    en: { open: "Open menu", close: "Close menu",
+          progress: "{d} of 6 stations read", cont: "Continue with Station {n}",
+          min: "{m} min", done: "read", language: "Language" },
+    es: { open: "Abrir menú", close: "Cerrar menú",
+          progress: "{d} de 6 estaciones leídas", cont: "Continuar con la Estación {n}",
+          min: "{m} min", done: "leída", language: "Idioma · Language" },
+    pt: { open: "Abrir menu", close: "Fechar menu",
+          progress: "{d} de 6 estações lidas", cont: "Continuar na Estação {n}",
+          min: "{m} min", done: "lida", language: "Idioma · Language" },
+    fr: { open: "Ouvrir le menu", close: "Fermer le menu",
+          progress: "{d} étapes sur 6 lues", cont: "Continuer avec l’Étape {n}",
+          min: "{m} min", done: "lue", language: "Langue · Language" },
+    it: { open: "Apri il menu", close: "Chiudi il menu",
+          progress: "{d} di 6 tappe lette", cont: "Continua con la Tappa {n}",
+          min: "{m} min", done: "letta", language: "Lingua · Language" },
+    hi: { open: "मेनू खोलें", close: "मेनू बंद करें",
+          progress: "6 में से {d} पड़ाव पढ़े गए", cont: "पड़ाव {n} से आगे पढ़ें",
+          min: "{m} मिनट", done: "पढ़ा गया", language: "भाषा · Language" },
+    da: { open: "Åbn menu", close: "Luk menu",
+          progress: "{d} af 6 stationer læst", cont: "Fortsæt med station {n}",
+          min: "{m} min.", done: "læst", language: "Sprog · Language" }
   };
   var ML = MENU_LABELS[lang] || MENU_LABELS.de;
+
+  /* Station titles and reading times, as on each language's homepage cards */
+  var STATION_TITLES = {
+    de: ["Kann etwas aus dem Nichts entstehen?", "Könnte das Universum sich selbst verursacht haben?",
+         "Kraft, Zufall — oder Schöpfer?", "Die Eigenschaften der Ersten Ursache",
+         "Die Botschaft", "Der neue Anfang"],
+    en: ["Can something come from nothing?", "Could the universe have caused itself?",
+         "Force, chance — or Creator?", "The properties of the First Cause",
+         "The Message", "The New Beginning"],
+    es: ["¿Puede algo surgir de la nada?", "¿Podría el universo haberse causado a sí mismo?",
+         "¿Fuerza, azar — o Creador?", "Las propiedades de la Primera Causa",
+         "El Mensaje", "El nuevo comienzo"],
+    pt: ["Pode algo surgir do nada?", "Poderia o universo ter causado a si mesmo?",
+         "Força, acaso — ou Criador?", "Os atributos da Primeira Causa",
+         "A Mensagem", "O novo começo"],
+    fr: ["Quelque chose peut-il naître du néant ?", "L'univers aurait-il pu se causer lui-même ?",
+         "Force, hasard — ou Créateur ?", "Les attributs de la Cause Première",
+         "Le Message", "Le nouveau commencement"],
+    it: ["Può qualcosa nascere dal nulla?", "L'universo potrebbe aver causato se stesso?",
+         "Forza, caso — o Creatore?", "Gli attributi della Causa Prima",
+         "Il Messaggio", "Il nuovo inizio"],
+    hi: ["क्या कुछ भी शून्य से उत्पन्न हो सकता है?", "क्या ब्रह्मांड स्वयं अपना कारण हो सकता है?",
+         "शक्ति, संयोग — या सृष्टिकर्ता?", "प्रथम कारण के गुण",
+         "संदेश", "नई शुरुआत"],
+    da: ["Kan noget opstå af ingenting?", "Kunne universet have forårsaget sig selv?",
+         "Kraft, tilfældighed — eller Skaber?", "Den Første Årsags egenskaber",
+         "Budskabet", "Den nye begyndelse"]
+  };
+  var STATION_MINUTES = [2, 6, 9, 6, 12, 13];
+
+  /* Each language in its own name (no flags) */
+  var LANG_NAMES = {
+    de: "Deutsch", en: "English", es: "Español", pt: "Português",
+    fr: "Français", it: "Italiano", hi: "हिन्दी", da: "Dansk"
+  };
+  var GLOBE_SVG = '<svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+    'stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/>' +
+    '<path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>';
+
+  /* Next station to read: the saved one if unfinished, else the next unread */
+  function nextStation() {
+    if (done.length >= TOTAL_STATIONS) return 0;
+    if (pos && pos.c >= 1 && pos.c <= TOTAL_STATIONS && done.indexOf(pos.c) === -1) return pos.c;
+    var from = pos && pos.c ? pos.c : 0, i;
+    for (i = from + 1; i <= TOTAL_STATIONS; i++) if (done.indexOf(i) === -1) return i;
+    for (i = 1; i <= TOTAL_STATIONS; i++) if (done.indexOf(i) === -1) return i;
+    return 0;
+  }
+
+  /* Language links taken from the page's own .lang-switch */
+  function langItems(sw) {
+    return Array.prototype.map.call(sw.querySelectorAll("a[hreflang]"), function (a) {
+      var code = a.getAttribute("hreflang");
+      return {
+        code: code,
+        href: a.getAttribute("href"),
+        name: LANG_NAMES[code] || a.textContent.trim(),
+        active: a.classList.contains("is-active")
+      };
+    });
+  }
 
   var topnav = document.querySelector(".topnav");
   var navStations = topnav && topnav.querySelector(".nav-stations");
@@ -457,6 +555,7 @@
     var navLabel = navStations.querySelector(".nav-label");
     var textLinks = navStations.querySelectorAll(".nav-link");
     var langSwitch = navStations.querySelector(".lang-switch");
+    var titles = STATION_TITLES[lang] || STATION_TITLES.de;
 
     var menu = document.createElement("div");
     menu.className = "mobile-menu";
@@ -479,41 +578,147 @@
       kicker.className = "mobile-menu-kicker";
       kicker.textContent = navLabel.textContent;
       inner.appendChild(kicker);
+      menu.setAttribute("aria-label", navLabel.textContent);
     }
+
+    /* "2 von 6 Stationen gelesen" + bar + "Weiter mit Station III →" */
+    var progWrap = document.createElement("div");
+    progWrap.className = "mobile-menu-progress";
+    inner.appendChild(progWrap);
 
     var stationsWrap = document.createElement("div");
     stationsWrap.className = "mobile-menu-stations";
-    stationLinks.forEach(function (a) {
+    var menuItems = [];
+    stationLinks.forEach(function (a, i) {
+      var c = chapterFromHref(a.getAttribute("href")) || i + 1;
       var item = document.createElement("a");
       item.href = a.getAttribute("href");
       item.className = "mobile-menu-station";
-      if (a.classList.contains("is-active")) item.classList.add("is-active");
-      if (a.classList.contains("is-done")) item.classList.add("is-done");
+      if (a.classList.contains("is-active")) {
+        item.classList.add("is-active");
+        item.setAttribute("aria-current", "page");
+      }
       var num = document.createElement("span");
       num.className = "mm-num";
+      num.setAttribute("aria-hidden", "true");
       num.textContent = a.textContent.trim();
       var label = document.createElement("span");
       label.className = "mm-label";
-      label.textContent = a.getAttribute("title") || a.textContent.trim();
+      var title = document.createElement("span");
+      title.className = "mm-title";
+      title.textContent = titles[c - 1] || a.getAttribute("title") || a.textContent.trim();
+      var time = document.createElement("span");
+      time.className = "mm-time";
+      time.textContent = ML.min.replace("{m}", STATION_MINUTES[c - 1]);
+      label.appendChild(title);
+      label.appendChild(time);
+      var check = document.createElement("span");
+      check.className = "mm-check";
+      check.innerHTML = '<span aria-hidden="true">✓</span><span class="sr-only">' + ML.done + "</span>";
       item.appendChild(num);
       item.appendChild(label);
+      item.appendChild(check);
       stationsWrap.appendChild(item);
+      menuItems.push({ el: item, c: c });
     });
     inner.appendChild(stationsWrap);
 
-    textLinks.forEach(function (link) {
-      var res = document.createElement("a");
-      res.href = link.getAttribute("href");
-      res.className = "mobile-menu-link";
-      if (link.classList.contains("is-active")) res.classList.add("is-active");
-      res.textContent = link.textContent.trim();
-      inner.appendChild(res);
-    });
+    /* Fragen + Ressourcen side by side */
+    if (textLinks.length) {
+      var pills = document.createElement("div");
+      pills.className = "mobile-menu-pills";
+      textLinks.forEach(function (link) {
+        var res = document.createElement("a");
+        res.href = link.getAttribute("href");
+        res.className = "mobile-menu-link";
+        if (link.classList.contains("is-active")) res.classList.add("is-active");
+        res.textContent = link.textContent.trim();
+        pills.appendChild(res);
+      });
+      inner.appendChild(pills);
+    }
 
+    /* Language row that expands into a list of names */
+    var langToggle = null, langList = null;
     if (langSwitch) {
-      var langs = langSwitch.cloneNode(true);
-      langs.className = "lang-switch mobile-menu-langs";
-      inner.appendChild(langs);
+      var items = langItems(langSwitch);
+      var current = items.filter(function (x) { return x.active; })[0];
+      var langWrap = document.createElement("div");
+      langWrap.className = "mobile-menu-lang";
+      langToggle = document.createElement("button");
+      langToggle.type = "button";
+      langToggle.className = "mm-lang-toggle";
+      langToggle.setAttribute("aria-expanded", "false");
+      langToggle.setAttribute("aria-controls", "mmLangList");
+      langToggle.innerHTML = '<span class="mm-lang-label">' + GLOBE_SVG +
+        "<span>" + ML.language + "</span></span>" +
+        '<span class="mm-lang-current">' + (current ? current.name : "") +
+        ' <span class="mm-chev" aria-hidden="true">›</span></span>';
+      langList = document.createElement("ul");
+      langList.className = "mm-lang-list";
+      langList.id = "mmLangList";
+      langList.hidden = true;
+      items.forEach(function (x) {
+        var li = document.createElement("li");
+        var a = document.createElement("a");
+        a.href = x.href;
+        a.hreflang = x.code;
+        a.lang = x.code;
+        if (x.active) { a.className = "is-active"; a.setAttribute("aria-current", "true"); }
+        a.innerHTML = "<span></span><small>" + (x.active ? "✓" : x.code.toUpperCase()) + "</small>";
+        a.firstChild.textContent = x.name;
+        li.appendChild(a);
+        langList.appendChild(li);
+      });
+      langWrap.appendChild(langToggle);
+      langWrap.appendChild(langList);
+      inner.appendChild(langWrap);
+
+      langToggle.addEventListener("click", function () {
+        setLangOpen(langList.hidden);
+      });
+    }
+    function setLangOpen(open) {
+      if (!langList) return;
+      langList.hidden = !open;
+      langToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) {
+        var first = langList.querySelector("a");
+        if (first) first.focus();
+      }
+    }
+
+    function updateMenuState() {
+      var nxt = nextStation();
+      menuItems.forEach(function (m) {
+        m.el.classList.toggle("is-done", done.indexOf(m.c) !== -1);
+        m.el.classList.toggle("is-next", m.c === nxt && done.length > 0);
+      });
+      progWrap.innerHTML = "";
+      var started = done.length > 0 || (pos && pos.c >= 1);
+      progWrap.hidden = !started;
+      if (!started) return;
+      var txt = document.createElement("p");
+      txt.className = "mm-progress-text";
+      txt.textContent = ML.progress.replace("{d}", done.length);
+      var bar = document.createElement("span");
+      bar.className = "mm-bar";
+      bar.setAttribute("aria-hidden", "true");
+      var barFill = document.createElement("span");
+      barFill.style.width = (done.length / TOTAL_STATIONS) * 100 + "%";
+      bar.appendChild(barFill);
+      progWrap.appendChild(txt);
+      progWrap.appendChild(bar);
+      /* No shortcut to the page the reader is already on */
+      if (nxt && nxt !== chapter && stationLinks[nxt - 1]) {
+        var go = document.createElement("a");
+        go.className = "mobile-menu-continue";
+        go.href = stationLinks[nxt - 1].getAttribute("href");
+        go.innerHTML = "<span></span><span aria-hidden=\"true\">→</span>";
+        go.firstChild.textContent = ML.cont.replace("{n}", ROMANS[nxt]);
+        go.addEventListener("click", function () { closeMenu(); });
+        progWrap.appendChild(go);
+      }
     }
 
     menu.appendChild(inner);
@@ -522,19 +727,25 @@
     var closeTimer = null;
     function openMenu() {
       if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
+      updateMenuState();
+      setLangOpen(false);
       menu.hidden = false;
       void menu.offsetWidth; /* force reflow so the opacity transition plays */
       menu.classList.add("is-open");
       toggle.classList.add("is-open");
       toggle.setAttribute("aria-expanded", "true");
       document.body.style.overflow = "hidden";
+      menu.scrollTop = 0;
+      closeBtn.focus({ preventScroll: true });
     }
     function closeMenu() {
+      if (!menu.classList.contains("is-open")) return;
       menu.classList.remove("is-open");
       toggle.classList.remove("is-open");
       toggle.setAttribute("aria-expanded", "false");
       document.body.style.overflow = "";
       closeTimer = setTimeout(function () { menu.hidden = true; }, 380);
+      if (menu.contains(document.activeElement)) toggle.focus({ preventScroll: true });
     }
     toggle.addEventListener("click", function () {
       if (menu.classList.contains("is-open")) closeMenu(); else openMenu();
@@ -542,10 +753,88 @@
     closeBtn.addEventListener("click", closeMenu);
     menu.addEventListener("click", function (e) { if (e.target === menu) closeMenu(); });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && menu.classList.contains("is-open")) closeMenu();
+      if (e.key !== "Escape" || !menu.classList.contains("is-open")) return;
+      if (langList && !langList.hidden) {
+        setLangOpen(false);
+        langToggle.focus();
+      } else {
+        closeMenu();
+      }
     });
     inner.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", function () { closeMenu(); });
+    });
+    /* The menu is only for narrow screens: close it if the window grows */
+    window.addEventListener("resize", function () {
+      if (window.getComputedStyle(toggle).display === "none") closeMenu();
+    });
+  }
+
+  /* ---------- Desktop language dropdown ("🌐 DE ▾") ----------
+     Replaces the row of language codes in the top bar (the row stays in the
+     HTML, so the links still work without JavaScript). */
+  var deskSwitch = document.querySelector(".topnav .nav-stations .lang-switch");
+  if (deskSwitch) {
+    var ddItems = langItems(deskSwitch);
+    var ddCur = ddItems.filter(function (x) { return x.active; })[0] || { code: lang, name: LANG_NAMES[lang] || lang };
+    var ddWrap = document.createElement("div");
+    ddWrap.className = "lang-dd";
+    var ddBtn = document.createElement("button");
+    ddBtn.type = "button";
+    ddBtn.className = "lang-dd-btn";
+    ddBtn.setAttribute("aria-expanded", "false");
+    ddBtn.setAttribute("aria-controls", "langDdList");
+    ddBtn.setAttribute("aria-label", ML.language + ": " + ddCur.name);
+    ddBtn.innerHTML = GLOBE_SVG + '<span class="lang-dd-code">' + ddCur.code.toUpperCase() +
+      '</span><span class="lang-dd-caret" aria-hidden="true">▾</span>';
+    var ddList = document.createElement("ul");
+    ddList.className = "lang-dd-list";
+    ddList.id = "langDdList";
+    ddList.hidden = true;
+    ddItems.forEach(function (x) {
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.href = x.href;
+      a.hreflang = x.code;
+      a.lang = x.code;
+      if (x.active) { a.className = "is-active"; a.setAttribute("aria-current", "true"); }
+      a.innerHTML = "<span></span><small>" + (x.active ? "✓" : x.code.toUpperCase()) + "</small>";
+      a.firstChild.textContent = x.name;
+      li.appendChild(a);
+      ddList.appendChild(li);
+    });
+    ddWrap.appendChild(ddBtn);
+    ddWrap.appendChild(ddList);
+    deskSwitch.parentNode.insertBefore(ddWrap, deskSwitch.nextSibling);
+    deskSwitch.classList.add("is-replaced");
+    deskSwitch.closest(".topnav").classList.add("has-lang-dd");
+
+    var ddLinks = function () { return Array.prototype.slice.call(ddList.querySelectorAll("a")); };
+    var ddSet = function (open, focusFirst) {
+      ddList.hidden = !open;
+      ddBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      ddWrap.classList.toggle("is-open", open);
+      if (open && focusFirst) ddLinks()[0].focus();
+    };
+    ddBtn.addEventListener("click", function () { ddSet(ddList.hidden, false); });
+    ddBtn.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown") { e.preventDefault(); ddSet(true, true); }
+    });
+    ddList.addEventListener("keydown", function (e) {
+      var links = ddLinks(), i = links.indexOf(document.activeElement);
+      if (e.key === "ArrowDown") { e.preventDefault(); links[(i + 1) % links.length].focus(); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); links[(i - 1 + links.length) % links.length].focus(); }
+      else if (e.key === "Home") { e.preventDefault(); links[0].focus(); }
+      else if (e.key === "End") { e.preventDefault(); links[links.length - 1].focus(); }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !ddList.hidden) { ddSet(false); ddBtn.focus(); }
+    });
+    document.addEventListener("click", function (e) {
+      if (!ddList.hidden && !ddWrap.contains(e.target)) ddSet(false);
+    });
+    ddWrap.addEventListener("focusout", function (e) {
+      if (!ddList.hidden && e.relatedTarget && !ddWrap.contains(e.relatedTarget)) ddSet(false);
     });
   }
 

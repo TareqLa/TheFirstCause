@@ -12,6 +12,12 @@
       "runtimeExecutable": "python",
       "runtimeArgs": ["-m", "http.server", "8012", "--directory", "website"],
       "port": 8012
+    },
+    {
+      "name": "ui-review",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8021", "--directory", "ui-ux-review"],
+      "port": 8021
     }
   ]
 }

@@ -15,6 +15,15 @@
   var tabs = Array.prototype.slice.call(root.querySelectorAll('[role="tab"]'));
   var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute("aria-controls")); });
   var hint = document.getElementById("scrollHint");
+  var hintTimer = null;
+  var hintExpired = false;
+  /* The pill sits in a dark strip at the very bottom of the screen */
+  if (hint && !hint.querySelector("span")) {
+    var pillText = document.createElement("span");
+    pillText.textContent = hint.textContent.trim();
+    hint.textContent = "";
+    hint.appendChild(pillText);
+  }
 
   var cur = 0;
   var obs = null;
@@ -35,7 +44,8 @@
     el.setAttribute("data-shown", "1");
     if (obs) obs.unobserve(el);
     if (instant) { el.classList.add("in"); return; }
-    var delay = queue * 180;
+    /* 0.08 s per line, never more than 0.6 s in total */
+    var delay = Math.min(queue * 80, 600);
     queue++;
     timers.push(setTimeout(function () {
       el.classList.add("in");
@@ -103,7 +113,7 @@
     if (!hint) return;
     var after = panels[cur].querySelector(".ex-after");
     var atEnd = after && after.getBoundingClientRect().top < window.innerHeight;
-    hint.classList.toggle("is-off", window.scrollY > hintBase + 60 || atEnd);
+    hint.classList.toggle("is-off", hintExpired || window.scrollY > hintBase + 60 || atEnd);
   }
 
   /* ---------- Tabs ---------- */
@@ -133,7 +143,13 @@
       if (window.scrollY > top) window.scrollTo({ top: top, behavior: "instant" });
     }
     hintBase = window.scrollY;
-    if (hint) hint.hidden = reduced;
+    if (hint) {
+      hint.hidden = reduced;
+      /* Show the hint for about 4 seconds, then let it go */
+      hintExpired = false;
+      clearTimeout(hintTimer);
+      hintTimer = setTimeout(function () { hintExpired = true; updateHint(); }, 4000);
+    }
 
     /* Wait a frame so the jump has happened before observing. */
     requestAnimationFrame(function () {

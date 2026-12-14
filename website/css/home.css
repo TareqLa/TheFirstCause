@@ -185,7 +185,7 @@ html.js .ex-title {
   margin: 0 0 8px;
 }
 .ex-line.fact {
-  font-size: 0.85rem;
+  font-size: 0.97rem;
   line-height: 1.5;
   background: rgba(255, 255, 255, 0.06);
   border-radius: 12px;
@@ -274,26 +274,37 @@ html:not(.js) .ex-more,
 html:not(.js) .ex-hint { display: none; }
 html:not(.js) .reveal { opacity: 1; transform: none; }
 
-/* ---------- "↓ Weiterscrollen" hint ---------- */
+/* ---------- "↓ Weiterscrollen" hint ----------
+   A dark strip at the very bottom of the screen, so the pill never sits
+   on top of text. It also fades out after about 4 seconds (home.js). */
 .ex-hint {
   position: fixed;
-  bottom: 20px;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 0;
+  right: 0;
+  bottom: 0;
   z-index: 60;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 64px;
+  padding-bottom: max(10px, env(safe-area-inset-bottom));
+  background: linear-gradient(to top, rgba(6, 10, 19, 0.96) 30%, rgba(6, 10, 19, 0));
+  pointer-events: none;
+  transition: opacity 0.4s;
+}
+.ex-hint > span {
   font-family: var(--sans);
   font-size: 0.75rem;
   font-weight: 600;
   color: #0a0f24;
   background: #e2bd6f;
-  padding: 6px 12px;
+  padding: 5px 12px;
   border-radius: 14px;
-  pointer-events: none;
   white-space: nowrap;
-  transition: opacity 0.4s;
   animation: ex-bob 1.6s infinite;
 }
 .ex-hint.is-off { opacity: 0; }
+.ex-hint[hidden] { display: none; }
 @keyframes ex-bob { 50% { margin-bottom: 5px; } }
 
 /* ---------- Scenes ---------- */
@@ -429,6 +440,52 @@ html[lang="hi"] .ex-hook-label { letter-spacing: 0.02em; font-size: 0.82rem; }
 
 /* ---------- Below the examples: keep old sections, slightly tighter ---------- */
 .home .journey { padding-top: clamp(3rem, 8vw, 5rem); }
+
+/* ---------- Closing card under the argument chain ---------- */
+.home-end {
+  max-width: 40rem;
+  margin: 3rem auto 0;
+  padding: clamp(2rem, 5vw, 2.8rem) clamp(1.3rem, 5vw, 2.6rem);
+  text-align: center;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background:
+    radial-gradient(ellipse 90% 100% at 50% 0%, rgba(212, 175, 95, 0.1), transparent 70%),
+    rgba(10, 16, 32, 0.55);
+}
+.home-end-kicker {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0 0 0.7rem;
+}
+.home-end-text {
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  line-height: 1.4;
+  color: var(--ink);
+  max-width: 26em;
+  margin: 0 auto 1.6rem;
+}
+.home-end .btn { max-width: 100%; justify-content: center; text-align: center; line-height: 1.4; }
+.home-end-link {
+  display: inline-block;
+  margin-top: 1.1rem;
+  padding: 0.3rem 0.2rem;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  border-bottom: 1px dotted rgba(212, 175, 95, 0.5);
+}
+.home-end-link:hover { color: var(--gold); border-bottom-style: solid; }
+@media (max-width: 520px) {
+  .home-end .btn { padding: 1rem 1.4rem; letter-spacing: 0.12em; }
+  .home-end-text { font-size: 1.25rem; }
+}
+html[lang="hi"] .home-end-kicker { letter-spacing: 0.02em; font-size: 0.85rem; }
 
 /* ---------- Reduced motion: no animation, all text visible ---------- */
 @media (prefers-reduced-motion: reduce) {
