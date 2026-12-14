@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Draft: Homepage, example conclusions & believer route — options</title>
+<link rel="stylesheet" href="../website/css/fonts.css">
+<style>
+  :root {
+    --bg: #060a13; --bg-2: #0a1020; --bg-3: #0e1628; --ink: #e9e6dc; --ink-soft: #c3c4c9; --muted: #8b93a5;
+    --gold: #d4af5f; --gold-hi: #e2bd6f; --line: rgba(212,175,95,.2); --line-soft: rgba(233,230,220,.08);
+    --ok: #7fc8a0; --bad: #e08a7a; --warn: #e2bd6f;
+    --serif: "Cormorant Garamond", "Times New Roman", serif;
+    --body: "Spectral", Georgia, serif;
+    --sans: "Inter", -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #03060c; color: var(--ink); font-family: var(--sans); line-height: 1.55; }
+  a { color: var(--gold); }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
+
+  /* ---------- Document chrome ---------- */
+  .doc-head { padding: 3.5rem 0 2rem; border-bottom: 1px solid var(--line-soft);
+    background: radial-gradient(80% 120% at 50% 0%, #0e1628 0%, #03060c 70%); }
+  .eyebrow { font-size: .72rem; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin: 0 0 .5rem; }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(2.2rem, 4.5vw, 3.2rem); line-height: 1.05; margin: 0 0 1rem; }
+  .lede { max-width: 50rem; color: var(--ink-soft); font-size: 1.02rem; margin: 0 0 1.5rem; }
+  .toc { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+  .toc a { display: inline-block; padding: .45rem .9rem; border: 1px solid var(--line); border-radius: 999px; font-size: .82rem; text-decoration: none; color: var(--ink-soft); }
+  .toc a:hover { color: var(--gold); border-color: var(--gold); }
+
+  section.part { padding: 3.5rem 0 1rem; }
+  .part-head { display: flex; gap: 1rem; align-items: baseline; margin-bottom: .4rem; }
+  .part-num { font-family: var(--serif); font-size: 3rem; line-height: 1; color: var(--gold); font-weight: 600; }
+  h2 { font-family: var(--serif); font-weight: 600; font-size: 2.1rem; line-height: 1.1; margin: 0; }
+  .part-intro { max-width: 52rem; color: var(--ink-soft); margin: .6rem 0 2rem; }
+  h3 { font-family: var(--serif); font-weight: 600; font-size: 1.55rem; margin: 0 0 .3rem; line-height: 1.15; }
+  h4 { font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin: 1.2rem 0 .45rem; }
+
+  /* Problem box */
+  .problem { display: grid; grid-template-columns: 340px 1fr; gap: 2.2rem; align-items: start;
+    border: 1px solid var(--line-soft); border-radius: 18px; padding: 1.6rem; background: var(--bg-2); margin-bottom: 2.4rem; }
+  .problem ul { margin: .3rem 0 0; padding-left: 1.1rem; color: var(--ink-soft); }
+  .problem li { margin: .35rem 0; }
+  .problem li b { color: var(--ink); }
+  .tag { display: inline-block; font-size: .66rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600;
+    padding: .2rem .55rem; border-radius: 999px; border: 1px solid currentColor; }
+  .tag.today { color: var(--bad); }
+  .tag.rec { color: var(--ok); }
+  .tag.alt { color: var(--muted); }
+
+  /* Option cards */
+  .options { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.6rem; }
+  .opt { border: 1px solid var(--line-soft); border-radius: 18px; background: var(--bg-2); padding: 1.4rem; display: flex; flex-direction: column; }
+  .opt.is-rec { border-color: rgba(127,200,160,.45); box-shadow: 0 0 0 1px rgba(127,200,160,.15) inset; }
+  .opt-top { display: flex; justify-content: space-between; align-items: center; gap: .6rem; margin-bottom: .5rem; }
+  .opt-id { font-family: var(--serif); font-size: 1.05rem; color: var(--gold); font-weight: 600; }
+  .opt p.sum { color: var(--ink-soft); font-size: .92rem; margin: 0 0 1rem; }
+  .pc { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; font-size: .84rem; margin-top: auto; padding-top: 1rem; }
+  .pc ul { margin: 0; padding-left: 1rem; color: var(--ink-soft); }
+  .pc li { margin: .2rem 0; }
+  .pc .pro h4 { color: var(--ok); margin-top: 0; }
+  .pc .con h4 { color: var(--bad); margin-top: 0; }
+  .effort { margin-top: .9rem; font-size: .8rem; color: var(--muted); border-top: 1px solid var(--line-soft); padding-top: .7rem; }
+  .effort b { color: var(--ink-soft); font-weight: 600; }
+
+  /* ---------- Phone mockups (site look) ---------- */
+  .phone { position: relative; width: 300px; height: 560px; margin: 0 auto 1rem; border-radius: 30px; border: 1px solid #1c2336;
+    background: radial-gradient(120% 60% at 50% 0%, #0e1628, var(--bg)); overflow: hidden; box-shadow: 0 18px 50px rgba(0,0,0,.55);
+    font-family: var(--sans); }
+  .phone.short { height: 470px; }
+  .phone.tall { height: 720px; }
+  .phone .bar { display: flex; align-items: center; justify-content: space-between; padding: .75rem 1rem; border-bottom: 1px solid var(--line-soft); }
+  .phone .brand { display: flex; align-items: center; gap: .35rem; color: var(--gold); font-size: 1.15rem; }
+  .phone .brand span { font-family: var(--serif); font-size: 1rem; font-weight: 600; color: var(--ink); }
+  .phone .burger { width: 2.2rem; height: 2.2rem; border-radius: 999px; border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; }
+  .phone .burger i, .phone .burger i::before, .phone .burger i::after { content: ""; display: block; width: 15px; height: 1.5px; background: var(--ink); position: relative; }
+  .phone .burger i::before { position: absolute; top: -5px; } .phone .burger i::after { position: absolute; top: 5px; }
+  .phone .scr { padding: 1.2rem 1.1rem; }
+  .m-kick { font-size: .6rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-hi); font-weight: 600; margin: 0; }
+  .m-h1 { font-family: var(--serif); font-weight: 600; font-size: 1.75rem; line-height: 1.07; color: #f4f1e7; margin: .35rem 0 .6rem; }
+  .m-h1.sm { font-size: 1.45rem; }
+  .m-p { font-family: var(--body); font-size: .8rem; color: var(--ink-soft); margin: 0 0 .7rem; line-height: 1.5; }
+  .m-chips { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0 0 .9rem; }
+  .m-chip { font-size: .62rem; padding: .28rem .55rem; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft); white-space: nowrap; }
+  .m-chip b { color: var(--gold-hi); font-weight: 600; }
+  .m-btn { display: block; text-align: center; font-size: .74rem; font-weight: 600; padding: .65rem .8rem; border-radius: 999px;
+    background: linear-gradient(160deg, #e2bd6f, #b8893c); color: #120d04; margin: 0 0 .45rem; }
+  .m-btn.ghost { background: transparent; border: 1px solid var(--line); color: var(--ink); font-weight: 500; }
+  .m-link { display: block; text-align: center; font-size: .68rem; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+  .m-tabs { display: flex; gap: .3rem; overflow: hidden; margin: .9rem 0 .7rem; }
+  .m-tab { font-size: .6rem; padding: .35rem .55rem; border-radius: 999px; border: 1px solid var(--line-soft); color: var(--muted); white-space: nowrap; }
+  .m-tab.on { border-color: var(--gold); color: var(--gold-hi); background: rgba(212,175,95,.08); }
+  .m-hook { border: 1px solid var(--line); border-radius: 12px; padding: .6rem .7rem; background: rgba(212,175,95,.05); }
+  .m-hook small { font-size: .55rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
+  .m-hook p { font-family: var(--serif); font-size: .98rem; margin: .2rem 0 0; line-height: 1.2; }
+  .m-line { height: 7px; border-radius: 4px; background: rgba(233,230,220,.08); margin: .5rem 0; }
+  .m-line.w70 { width: 70%; } .m-line.w85 { width: 85%; } .m-line.w50 { width: 50%; }
+  .fade-bottom::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 70px; background: linear-gradient(transparent, var(--bg)); pointer-events: none; }
+  .callout { position: absolute; right: -8px; font-size: .6rem; background: var(--bad); color: #1a0703; font-weight: 700; padding: .2rem .5rem; border-radius: 6px 0 0 6px; }
+  .callout.ok { background: var(--ok); }
+
+  /* B: orientation strip */
+  .m-steps { display: flex; align-items: center; gap: .2rem; margin: 0 0 .9rem; font-size: .54rem; }
+  .m-steps span { padding: .26rem .38rem; border-radius: 999px; border: 1px solid var(--line-soft); color: var(--muted); white-space: nowrap; }
+  .m-steps span.on { border-color: var(--gold); color: var(--gold-hi); background: rgba(212,175,95,.1); }
+  .m-steps i { color: var(--muted); font-style: normal; }
+
+  /* C: threshold */
+  .m-threshold { text-align: center; padding: 2rem 1.1rem 1rem; }
+  .m-star { font-size: 2rem; color: var(--gold); line-height: 1; margin-bottom: .6rem; text-shadow: 0 0 22px rgba(212,175,95,.6); }
+
+  /* Chooser cards */
+  .m-choose { display: grid; gap: .45rem; }
+  .m-card { display: flex; gap: .6rem; align-items: center; padding: .6rem .7rem; border-radius: 12px; border: 1px solid var(--line);
+    background: linear-gradient(160deg, rgba(226,189,111,.08), rgba(184,137,60,.02)); text-align: left; }
+  .m-card .ic { width: 1.8rem; height: 1.8rem; flex: none; border-radius: 999px; border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; font-size: .85rem; }
+  .m-card b { display: block; font-family: var(--serif); font-size: .95rem; font-weight: 600; line-height: 1.15; color: var(--ink); }
+  .m-card small { display: block; font-size: .6rem; color: var(--muted); margin-top: .12rem; }
+  .m-card .go { margin-left: auto; color: var(--gold); font-size: .8rem; }
+  .m-card.hl { border-color: var(--gold); box-shadow: 0 0 0 1px rgba(212,175,95,.35); }
+
+  /* Track switch */
+  .m-switch { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; margin-bottom: .8rem; }
+  .m-switch div { border: 1px solid var(--line); border-radius: 12px; padding: .55rem .6rem; }
+  .m-switch div.on { border-color: var(--gold); background: rgba(212,175,95,.08); }
+  .m-switch b { display: block; font-family: var(--serif); font-size: .95rem; }
+  .m-switch small { font-size: .58rem; color: var(--muted); }
+  .m-path { list-style: none; margin: 0; padding: 0; counter-reset: p; }
+  .m-path li { position: relative; padding: .4rem 0 .4rem 1.9rem; font-size: .72rem; color: var(--ink-soft); border-left: 1px dashed var(--line); margin-left: .65rem; }
+  .m-path li::before { counter-increment: p; content: counter(p); position: absolute; left: -.68rem; top: .35rem; width: 1.3rem; height: 1.3rem; border-radius: 999px;
+    background: var(--bg-3); border: 1px solid var(--gold); color: var(--gold); font-size: .62rem; display: flex; align-items: center; justify-content: center; }
+  .m-path li em { font-style: normal; color: var(--muted); font-size: .6rem; margin-left: .3rem; }
+  .m-path li.islam::before { background: var(--gold); color: #120d04; }
+  .m-pathbar { display: flex; align-items: center; gap: .4rem; font-size: .6rem; color: var(--ink-soft); padding: .5rem 1rem; border-bottom: 1px solid var(--line-soft); background: rgba(212,175,95,.05); }
+  .m-pathbar .dots { display: flex; gap: 3px; margin-left: auto; }
+  .m-pathbar .dots i { width: 14px; height: 4px; border-radius: 2px; background: rgba(233,230,220,.15); }
+  .m-pathbar .dots i.on { background: var(--gold); }
+
+  /* Journey map w/ entry markers */
+  .m-map { position: relative; padding-left: 1.6rem; }
+  .m-map::before { content: ""; position: absolute; left: .62rem; top: .4rem; bottom: .4rem; width: 1px; background: var(--line); }
+  .m-st { position: relative; margin: 0 0 .5rem; padding: .45rem .6rem; border: 1px solid var(--line-soft); border-radius: 10px; font-size: .68rem; color: var(--ink-soft); }
+  .m-st::before { content: attr(data-n); position: absolute; left: -1.6rem; top: .35rem; width: 1.25rem; height: 1.25rem; border-radius: 999px; background: var(--bg-3);
+    border: 1px solid var(--gold); color: var(--gold); font-family: var(--serif); font-size: .62rem; display: flex; align-items: center; justify-content: center; }
+  .m-st b { color: var(--ink); font-family: var(--serif); font-size: .85rem; font-weight: 600; display: block; }
+  .m-entry { display: inline-block; margin-top: .3rem; font-size: .56rem; letter-spacing: .06em; padding: .18rem .45rem; border-radius: 999px; background: var(--gold); color: #120d04; font-weight: 700; }
+  .m-entry.alt { background: transparent; border: 1px solid var(--gold); color: var(--gold-hi); }
+
+  /* Bridge recap */
+  .m-bridge { border: 1px dashed var(--line); border-radius: 12px; padding: .7rem .75rem; background: rgba(14,22,40,.8); margin-bottom: .8rem; }
+  .m-bridge small { font-size: .55rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
+  .m-bridge ol { margin: .35rem 0 .4rem; padding-left: 1rem; font-size: .66rem; color: var(--ink-soft); }
+  .m-bridge ol li { margin: .12rem 0; }
+  .m-bridge ol li.c { color: var(--gold-hi); }
+  .m-bridge a { font-size: .62rem; }
+
+  /* Fork */
+  .m-bam { text-align: center; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: .7rem .3rem; margin: 0 0 .9rem; }
+  .m-bam small { font-size: .6rem; color: var(--muted); }
+  .m-bam p { font-family: var(--serif); font-size: 1rem; margin: .2rem 0 0; color: var(--gold-hi); line-height: 1.2; }
+  .m-q { font-family: var(--serif); text-align: center; font-size: 1.1rem; margin: 0 0 .6rem; }
+
+  /* ---------- Personas / route explorer ---------- */
+  .personas { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .8rem; margin-bottom: 1.4rem; }
+  .persona { text-align: left; font: inherit; color: var(--ink); cursor: pointer; border: 1px solid var(--line-soft); border-radius: 14px; background: var(--bg-2); padding: .9rem 1rem; }
+  .persona:hover { border-color: var(--line); }
+  .persona[aria-pressed="true"] { border-color: var(--gold); background: rgba(212,175,95,.08); }
+  .persona .pe { font-size: 1.3rem; }
+  .persona b { display: block; font-family: var(--serif); font-size: 1.15rem; margin: .2rem 0 .15rem; }
+  .persona small { color: var(--muted); font-size: .78rem; }
+  .routes { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }
+  .route { border: 1px solid var(--line-soft); border-radius: 16px; padding: 1.2rem 1.3rem; background: var(--bg-2); }
+  .route h3 { font-size: 1.3rem; display: flex; align-items: center; gap: .6rem; }
+  .flow { list-style: none; margin: .8rem 0 0; padding: 0; }
+  .flow li { position: relative; padding: .55rem .7rem .55rem 2.2rem; margin-bottom: .45rem; border-radius: 10px; border: 1px solid var(--line-soft); font-size: .88rem; color: var(--ink-soft); }
+  .flow li::before { position: absolute; left: .7rem; top: .55rem; font-size: .9rem; }
+  .flow li.ok::before { content: "✓"; color: var(--ok); }
+  .flow li.bad { border-color: rgba(224,138,122,.35); }
+  .flow li.bad::before { content: "✕"; color: var(--bad); }
+  .flow li.warn::before { content: "!"; color: var(--warn); font-weight: 700; }
+  .flow li.goal { border-color: var(--gold); color: var(--ink); background: rgba(212,175,95,.07); }
+  .flow li.goal::before { content: "✦"; color: var(--gold); }
+  .flow li small { display: block; font-size: .74rem; color: var(--muted); margin-top: .1rem; }
+  .route .time { margin-top: .6rem; font-size: .82rem; color: var(--muted); }
+  .route .time b { color: var(--gold-hi); }
+
+  /* Recommendation */
+  .rec-box { border: 1px solid rgba(127,200,160,.45); border-radius: 18px; padding: 1.6rem 1.8rem; background: linear-gradient(160deg, rgba(127,200,160,.07), rgba(6,10,19,0)); }
+  .rec-box ol { padding-left: 1.2rem; margin: .4rem 0 0; }
+  .rec-box li { margin: .55rem 0; color: var(--ink-soft); }
+  .rec-box li b { color: var(--ink); }
+  table.impl { width: 100%; border-collapse: collapse; font-size: .86rem; margin-top: 1rem; }
+  table.impl th, table.impl td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+  table.impl th { font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+  table.impl td { color: var(--ink-soft); }
+  table.impl td:first-child { color: var(--ink); white-space: nowrap; }
+  code { font-size: .82em; background: rgba(233,230,220,.06); padding: .08rem .35rem; border-radius: 5px; color: var(--ink); }
+  .note { font-size: .84rem; color: var(--muted); max-width: 52rem; }
+  .copy-de { font-family: var(--body); font-style: italic; color: var(--ink); }
+
+  .decide { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.4rem; }
+  .decide div { border: 1px solid var(--line-soft); border-radius: 14px; padding: 1rem 1.1rem; background: var(--bg-2); font-size: .88rem; color: var(--ink-soft); }
+  .decide b { display: block; color: var(--ink); font-family: var(--serif); font-size: 1.1rem; margin-bottom: .3rem; }
+
+  footer.doc { padding: 3rem 0 4rem; color: var(--muted); font-size: .8rem; text-align: center; }
+
+  @media (max-width: 860px) {
+    .problem, .routes { grid-template-columns: 1fr; }
+    .pc { grid-template-columns: 1fr; }
+  }
+  /* ---------- v2 additions ---------- */
+  .tag.done { color: var(--ok); background: rgba(127,200,160,.1); }
+  .part-head .tag { margin-left: .4rem; align-self: center; }
+  .done-box { display: grid; grid-template-columns: 300px 1fr; gap: 2.2rem; align-items: start; border: 1px solid rgba(127,200,160,.35);
+    border-radius: 18px; padding: 1.6rem; background: linear-gradient(160deg, rgba(127,200,160,.06), var(--bg-2)); }
+  .done-box ul { margin: .4rem 0 0; padding-left: 1.1rem; color: var(--ink-soft); }
+  .done-box li { margin: .4rem 0; }
+  .done-box li b { color: var(--ink); }
+  details.old { margin-top: 1.4rem; border: 1px solid var(--line-soft); border-radius: 14px; padding: .9rem 1.2rem; background: rgba(10,16,32,.5); }
+  details.old summary { cursor: pointer; color: var(--muted); font-size: .9rem; }
+  details.old[open] summary { margin-bottom: 1.2rem; }
+  .m-intro { font-family: var(--serif); font-size: .82rem; color: rgba(244,241,231,.7); margin: .9rem 0 0; }
+  .m-premise { font-family: var(--serif); font-size: .9rem; color: rgba(244,241,231,.84); line-height: 1.4; margin: 0 0 .7rem; }
+
+  /* "Bisher" card (the user's sketch) */
+  .m-sofar { border: 1px solid var(--line-soft); border-radius: 14px; background: rgba(14,20,34,.92); padding: .7rem .85rem; margin: .7rem 0; }
+  .m-sofar > small { font-size: .58rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-hi); font-weight: 700; }
+  .m-sofar ul { list-style: none; margin: .45rem 0 0; padding: 0; }
+  .m-sofar li { display: flex; gap: .5rem; font-family: var(--serif); font-size: .9rem; line-height: 1.25; margin: .35rem 0; color: var(--ink); }
+  .m-sofar li::before { content: "✓"; color: var(--gold); font-family: var(--sans); font-size: .8rem; line-height: 1.5; }
+  .m-sofar li.new { animation: sofarIn .9s ease; }
+  .m-sofar li.todo { color: rgba(233,230,220,.3); }
+  .m-sofar li.todo::before { content: "○"; color: rgba(233,230,220,.25); }
+  .m-sofar .exit { display: block; margin-top: .55rem; padding-top: .5rem; border-top: 1px solid var(--line-soft); font-size: .62rem; color: var(--gold); }
+  @keyframes sofarIn { from { opacity: 0; transform: translateY(-4px); background: rgba(212,175,95,.25); } to { opacity: 1; transform: none; background: transparent; } }
+  .demo-bar { display: flex; justify-content: space-between; align-items: center; font-size: .6rem; color: var(--muted); margin-bottom: .5rem; }
+  .demo-reset { font: inherit; font-size: .6rem; color: var(--gold); background: none; border: 1px solid var(--line); border-radius: 999px; padding: .2rem .55rem; cursor: pointer; }
+  button.m-btn { width: 100%; border: 0; cursor: pointer; font-family: var(--sans); }
+  .hint-try { text-align: center; font-size: .78rem; color: var(--gold-hi); margin: -.3rem 0 .8rem; }
+
+  /* E2: ticks on tabs + dropdown */
+  .m-tab.done { border-color: rgba(212,175,95,.45); color: var(--ink-soft); }
+  .m-tab.done::before { content: "✓ "; color: var(--gold); }
+  .m-drop { display: inline-flex; align-items: center; gap: .4rem; font-size: .62rem; padding: .32rem .65rem; border-radius: 999px; border: 1px solid var(--gold);
+    color: var(--gold-hi); background: rgba(212,175,95,.08); margin-bottom: .2rem; }
+
+  /* E3: sticky tray */
+  .m-tray { position: absolute; left: .6rem; right: .6rem; bottom: .7rem; border-radius: 14px; border: 1px solid var(--line); background: rgba(10,16,32,.97);
+    padding: .55rem .75rem; font-size: .66rem; color: var(--ink-soft); box-shadow: 0 -8px 24px rgba(0,0,0,.5); }
+  .m-tray .row { display: flex; align-items: center; gap: .5rem; }
+  .m-tray .dots5 { display: flex; gap: 4px; margin-left: auto; }
+  .m-tray .dots5 i { width: 8px; height: 8px; border-radius: 999px; border: 1px solid var(--gold); }
+  .m-tray .dots5 i.on { background: var(--gold); }
+
+  /* E4: ladder */
+  .m-ladder { list-style: none; margin: .3rem 0 .7rem; padding: 0; }
+  .m-ladder li { position: relative; font-family: var(--serif); font-size: .82rem; line-height: 1.2; padding: .4rem .6rem; border: 1px solid var(--line-soft);
+    border-radius: 10px; margin-bottom: .95rem; background: rgba(14,20,34,.8); }
+  .m-ladder li::after { content: "↓"; position: absolute; left: 50%; bottom: -.95rem; transform: translateX(-50%); color: var(--gold); font-size: .7rem; font-family: var(--sans); }
+  .m-ladder li span { color: var(--muted); font-family: var(--sans); font-size: .6rem; display: block; }
+
+  /* Labels table */
+  table.labels { width: 100%; border-collapse: collapse; font-size: .86rem; margin: .4rem 0 2rem; }
+  table.labels th, table.labels td { text-align: left; padding: .5rem .7rem; border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+  table.labels th { font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+  table.labels td { color: var(--ink-soft); }
+  table.labels td.de { font-family: var(--serif); font-size: 1rem; color: var(--ink); }
+
+  /* Touchpoint map */
+  .tp { list-style: none; margin: 0 0 2.4rem; padding: 0; border: 1px solid var(--line-soft); border-radius: 18px; overflow: hidden; }
+  .tp li { display: grid; grid-template-columns: 2.6rem 1.25fr 1.1fr 1.1fr; gap: 1rem; padding: .85rem 1.1rem; border-bottom: 1px solid var(--line-soft); font-size: .86rem; align-items: start; }
+  .tp li:last-child { border-bottom: 0; }
+  .tp li.head { background: rgba(212,175,95,.05); font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); font-weight: 600; padding: .6rem 1.1rem; }
+  .tp .pin { width: 1.9rem; height: 1.9rem; border-radius: 999px; border: 1px solid var(--gold); color: var(--gold); display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-weight: 600; }
+  .tp b { display: block; color: var(--ink); font-weight: 600; }
+  .tp .fix b { display: inline; color: var(--gold-hi); }
+  .tp small { color: var(--muted); }
+  .tp .now { color: var(--bad); }
+  .tp .now.ok { color: var(--ok); }
+  .tp .fix { color: var(--ink-soft); }
+  .tp .fix code { white-space: nowrap; }
+  .finding { border-left: 3px solid var(--gold); padding: .8rem 1.1rem; background: rgba(212,175,95,.05); border-radius: 0 12px 12px 0; margin: 0 0 2rem; color: var(--ink-soft); max-width: 60rem; }
+  .finding b { color: var(--ink); }
+  .finding q { font-family: var(--body); font-style: italic; color: var(--ink); }
+  .m-note { font-size: .62rem; line-height: 1.45; color: var(--ink-soft); border: 1px dashed var(--line); border-radius: 10px; padding: .55rem .65rem; margin-bottom: .8rem; background: rgba(14,22,40,.8); }
+  .m-note a { color: var(--gold); }
+  .m-alt-card { display: flex; gap: .55rem; align-items: center; padding: .55rem .65rem; border-radius: 12px; border: 1px solid var(--line); margin-top: .3rem; }
+  .m-alt-card b { display: block; font-family: var(--serif); font-size: .9rem; line-height: 1.15; }
+  .m-alt-card small { font-size: .58rem; color: var(--muted); }
+  .m-alt-card .go { margin-left: auto; color: var(--gold); }
+  .m-qnote { border: 1px dashed var(--line); border-radius: 12px; padding: .6rem .7rem; margin-bottom: .7rem; }
+  .m-qnote small, .m-excerpt small { font-size: .55rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+  .m-qnote p { font-size: .68rem; color: var(--ink-soft); margin: .25rem 0 0; line-height: 1.45; }
+  .m-props { display: flex; flex-wrap: wrap; gap: .3rem; margin: 0 0 .7rem; }
+  .m-props span { font-family: var(--serif); font-size: .78rem; padding: .2rem .55rem; border: 1px solid var(--line); border-radius: 999px; color: var(--gold-hi); }
+  .m-excerpt { border-left: 2px solid var(--gold); padding: .1rem 0 .1rem .7rem; margin-bottom: .8rem; }
+  .m-excerpt p { font-family: var(--body); font-size: .7rem; color: var(--ink-soft); margin: .3rem 0 0; line-height: 1.5; }
+  @media (max-width: 860px) {
+    .done-box { grid-template-columns: 1fr; }
+    .tp li { grid-template-columns: 2.4rem 1fr; }
+    .tp li > :nth-child(n+3) { grid-column: 2; }
+    .tp li.head { display: none; }
+  }
+  /* ---------- v3: scrollable phones in the real homepage look ---------- */
+  .phone.scroll { height: 640px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgba(212,175,95,.4) transparent; }
+  .phone.scroll .bar { position: sticky; top: 0; z-index: 3; background: rgba(6,10,19,.94); backdrop-filter: blur(6px); }
+  .scroll-tip { text-align: center; font-size: .74rem; color: var(--gold-hi); margin: -.4rem 0 .9rem; }
+  .vgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.8rem; align-items: start; }
+  .vcol h3 { text-align: center; }
+  .vcol .vsub { text-align: center; color: var(--ink-soft); font-size: .86rem; margin: 0 auto 1rem; max-width: 22rem; min-height: 3.6em; }
+  .vcol ul.vlist { font-size: .84rem; color: var(--ink-soft); padding-left: 1.1rem; margin: .2rem 0 0; }
+  .vcol ul.vlist li { margin: .3rem 0; }
+  .vcol ul.vlist li.p::marker { content: "＋ "; color: var(--ok); }
+  .vcol ul.vlist li.m::marker { content: "－ "; color: var(--bad); }
+
+  .r { padding: 1rem 1rem 0; }
+  .r-sec { padding: 1.6rem 1rem .4rem; border-top: 1px solid var(--line-soft); }
+  .r-kick { font-size: .56rem; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); text-align: center; margin: 0 0 .3rem; font-weight: 600; }
+  .r-title { font-family: var(--serif); font-size: 1.45rem; line-height: 1.1; text-align: center; margin: 0 0 1rem; color: #f4f1e7; font-weight: 600; }
+  .r-line { font-family: var(--body); font-size: .72rem; line-height: 1.5; color: var(--ink-soft); margin: 0 0 .55rem; }
+  .r-line.q { color: var(--ink); font-style: italic; }
+  .r-bam { border-radius: 16px; padding: .9rem .8rem; background: linear-gradient(160deg, #e2bd6f, #b8893c); color: #0a0f24; text-align: center; margin: .6rem 0 .7rem;
+    box-shadow: 0 0 24px rgba(212,175,95,.25); }
+  .r-bam small { display: block; font-size: .62rem; font-weight: 600; margin-bottom: .25rem; }
+  .r-bam p { margin: 0; font-family: var(--serif); font-size: 1.02rem; line-height: 1.2; font-weight: 600; }
+  .r-next { display: block; text-align: center; font-size: .7rem; font-weight: 600; padding: .65rem; border-radius: 11px; background: #f2efe6; color: #0a0f24; margin: 0 0 .45rem; }
+  .r-alt { display: block; text-align: center; font-size: .7rem; font-weight: 600; padding: .62rem; border-radius: 11px; border: 1px solid rgba(255,255,255,.3); color: #f2efe6; margin: 0 0 .45rem; }
+  .r-gold { display: block; text-align: center; font-size: .66rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: .7rem; border-radius: 999px;
+    background: linear-gradient(160deg, #e2bd6f, #b8893c); color: #120d04; margin: .6rem 0 .5rem; }
+  .r-textlink { display: block; text-align: center; font-size: .64rem; color: var(--gold-hi); text-decoration: underline; text-underline-offset: 3px; margin: .3rem 0 .6rem; }
+  .r-st { position: relative; margin: 0 0 .55rem 1.3rem; padding: .55rem .65rem; border: 1px solid var(--line-soft); border-radius: 12px; background: rgba(14,22,40,.6); }
+  .r-st::before { content: attr(data-n); position: absolute; left: -1.35rem; top: .5rem; width: 1.1rem; height: 1.1rem; border-radius: 999px; border: 1px solid var(--gold);
+    background: var(--bg); color: var(--gold); font-family: var(--serif); font-size: .55rem; display: flex; align-items: center; justify-content: center; }
+  .r-st small { display: block; font-size: .52rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+  .r-st b { display: block; font-family: var(--serif); font-size: .86rem; line-height: 1.15; font-weight: 600; color: var(--ink); margin: .15rem 0; }
+  .r-st p { margin: 0; font-size: .6rem; color: var(--muted); line-height: 1.4; }
+  .r-st .prem { display: block; margin-top: .35rem; padding-top: .35rem; border-top: 1px dashed var(--line); font-family: var(--serif); font-size: .76rem; color: var(--gold-hi); line-height: 1.2; }
+  .r-st.entry { border-color: var(--gold); }
+  .r-path { position: relative; }
+  .r-path::before { content: ""; position: absolute; left: .45rem; top: .4rem; bottom: .8rem; width: 1px; background: var(--line); }
+  .r-chain { list-style: none; margin: 0; padding: 0; }
+  .r-chain li { border: 1px solid var(--line-soft); border-radius: 10px; padding: .45rem .6rem; margin-bottom: .4rem; font-family: var(--serif); font-size: .8rem; line-height: 1.2; }
+  .r-chain li small { display: block; font-family: var(--sans); font-size: .5rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+  .r-chain li.c { border-color: var(--gold); color: var(--gold-hi); }
+  .r-end { text-align: center; border: 1px solid var(--line); border-radius: 14px; padding: .8rem; margin: .6rem 0; }
+  .r-end p { font-family: var(--serif); font-size: .9rem; margin: .2rem 0 0; }
+  .r-foot { border-top: 1px solid var(--line-soft); margin-top: 1rem; padding: 1.1rem 1rem 1.4rem; text-align: center; font-size: .58rem; color: var(--muted); }
+  .r-foot b { display: block; font-family: var(--serif); font-size: .9rem; color: var(--gold); font-weight: 600; margin-bottom: .2rem; }
+  .r-fold { border: 1px solid var(--line); border-radius: 12px; padding: .55rem .7rem; margin: .5rem 0; font-size: .64rem; color: var(--ink-soft); display: flex; justify-content: space-between; align-items: center; }
+  .r-fold b { font-family: var(--serif); font-size: .85rem; color: var(--ink); font-weight: 600; }
+  .r-fold span { color: var(--gold); }
+  .r-fork-q { font-family: var(--serif); font-size: 1.15rem; text-align: center; margin: .9rem 0 .5rem; }
+  .ann { display: inline-block; font-size: .55rem; font-weight: 700; padding: .15rem .45rem; border-radius: 6px; margin: 0 0 .35rem; }
+  .ann.bad { background: var(--bad); color: #1a0703; }
+  .ann.ok { background: var(--ok); color: #04170c; }
+  .ann.info { background: rgba(212,175,95,.18); color: var(--gold-hi); border: 1px solid var(--line); }
+  .r .m-sofar, .r-sec .m-sofar { margin: 0 0 .7rem; }
+  .r-ladder { list-style: none; margin: 0 0 .5rem; padding: 0; }
+  .r-ladder li { font-family: var(--serif); font-size: .78rem; line-height: 1.2; padding: .35rem .55rem; border: 1px solid var(--line-soft); border-radius: 9px; background: rgba(14,20,34,.85); margin-bottom: .75rem; position: relative; }
+  .r-ladder li::after { content: "↓"; position: absolute; left: 50%; bottom: -.78rem; transform: translateX(-50%); color: var(--gold); font-size: .6rem; font-family: var(--sans); }
+  .r-ladder li::before { content: "✓ "; color: var(--gold); font-family: var(--sans); font-size: .7rem; }
+  .order { counter-reset: o; list-style: none; padding: 0; margin: 1rem 0 0; }
+  .order li { counter-increment: o; position: relative; padding: .5rem 0 .5rem 2.4rem; color: var(--ink-soft); font-size: .9rem; }
+  .order li::before { content: counter(o); position: absolute; left: 0; top: .45rem; width: 1.6rem; height: 1.6rem; border-radius: 999px; border: 1px solid var(--gold); color: var(--gold);
+    display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-weight: 600; }
+  .order li b { color: var(--ink); }
+  .vorwort-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin-top: 1rem; }
+  .vorwort-opts div { border: 1px solid var(--line-soft); border-radius: 14px; padding: 1rem 1.1rem; background: var(--bg-2); font-size: .88rem; color: var(--ink-soft); }
+  .vorwort-opts div.is-rec { border-color: rgba(127,200,160,.45); }
+  .vorwort-opts b { display: block; font-family: var(--serif); font-size: 1.15rem; color: var(--ink); margin-bottom: .3rem; }
+  @media (max-width: 600px) { table.impl, table.labels { display: block; overflow-x: auto; } }
+  .split { display: grid; grid-template-columns: 300px 1fr; gap: 2.2rem; align-items: start; }
+  @media (max-width: 860px) { .split { grid-template-columns: 1fr; } }
+  /* ---------- v4: new head with "Wähle deinen Weg" ---------- */
+  .h-head { padding: 1.4rem 1.05rem .4rem; }
+  .h-kick { font-size: .56rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-hi); font-weight: 600; margin: 0; line-height: 1.6; }
+  .h-h1 { font-family: var(--serif); font-weight: 600; font-size: 2.05rem; line-height: 1.04; color: #f4f1e7; margin: .45rem 0 .8rem; }
+  .h-p { font-family: var(--serif); font-size: .9rem; line-height: 1.45; color: rgba(244,241,231,.84); margin: 0 0 .5rem; }
+  .h-list { margin: 0 0 .7rem; padding-left: 1.1rem; font-family: var(--serif); font-size: .9rem; line-height: 1.4; color: rgba(244,241,231,.84); }
+  .h-list li { margin: .2rem 0; }
+  .h-list.x { list-style: none; padding-left: 0; }
+  .h-list.x li { position: relative; padding: .35rem .6rem .35rem 1.9rem; border: 1px solid var(--line-soft); border-radius: 10px; margin: 0 0 .35rem; background: rgba(14,20,34,.6); }
+  .h-list.x li::before { content: "✕"; position: absolute; left: .65rem; top: .38rem; color: var(--bad); font-family: var(--sans); font-size: .72rem; }
+  .h-concl { font-family: var(--serif); font-size: .92rem; line-height: 1.4; color: #f4f1e7; margin: 0 0 .9rem; }
+  .h-concl.box { border: 1px solid var(--gold); border-radius: 12px; padding: .65rem .75rem; background: rgba(212,175,95,.07); }
+  .h-concl b { color: var(--gold-hi); font-weight: 600; }
+  .h-choose-t { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; color: #f4f1e7; margin: 1rem 0 .55rem; }
+  .h-choose-k { font-size: .55rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); font-weight: 700; margin: 1.1rem 0 .1rem; }
+  .h-card { display: block; border: 1px solid var(--line); border-radius: 14px; padding: .7rem .8rem; margin: 0 0 .5rem; background: rgba(14,20,34,.75); }
+  .h-card.main { border-color: var(--gold); background: linear-gradient(160deg, rgba(226,189,111,.16), rgba(184,137,60,.04)); }
+  .h-card .t { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; }
+  .h-card b { font-family: var(--serif); font-size: 1.05rem; font-weight: 600; color: #f4f1e7; }
+  .h-card .min { font-size: .6rem; color: var(--gold-hi); white-space: nowrap; font-weight: 600; }
+  .h-card p { margin: .2rem 0 0; font-size: .64rem; line-height: 1.45; color: var(--ink-soft); }
+  .h-card .go { display: block; margin-top: .5rem; font-size: .6rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+  .h-card.main .go { display: block; text-align: center; padding: .55rem; border-radius: 999px; background: linear-gradient(160deg, #e2bd6f, #b8893c); color: #120d04; letter-spacing: .1em; }
+  .h-row { display: grid; grid-template-columns: 1fr 1fr; gap: .45rem; }
+  .h-row .h-card { margin: 0; padding: .6rem .6rem; }
+  .h-row .h-card b { font-size: .95rem; display: block; }
+  .h-row .h-card .min { display: block; margin-top: .1rem; }
+  .h-row .h-card p { font-size: .6rem; }
+  .h-believer { display: block; text-align: center; font-size: .64rem; color: var(--gold-hi); text-decoration: underline; text-underline-offset: 3px; margin: .5rem 0 .3rem; }
+  .h-fold { position: absolute; left: 0; right: 0; height: 0; border-top: 2px dashed var(--bad); z-index: 2; pointer-events: none; }
+  .h-fold span { position: absolute; right: .4rem; top: -.65rem; font-size: .5rem; font-weight: 700; background: var(--bad); color: #1a0703; padding: .1rem .35rem; border-radius: 4px; }
+  .h-src { font-size: .5rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 .3rem; }
+  .h-ex { padding: .4rem 1.05rem 1rem; }
+  .h-head.compact .h-h1 { margin-bottom: .55rem; }
+  .h-head.compact .h-p { margin-bottom: .4rem; }
+  .h-head.compact .h-list.x li { padding: .22rem .5rem .22rem 1.7rem; margin-bottom: .25rem; font-size: .84rem; line-height: 1.3; }
+  .h-head.compact .h-list.x li::before { left: .55rem; top: .26rem; }
+  .h-head.compact .h-concl.box { padding: .5rem .65rem; font-size: .84rem; line-height: 1.35; margin-bottom: .1rem; }
+  .h-head.compact .h-choose-k { margin-top: .75rem; }
+  .h-head.compact .h-row .h-card p { display: none; }
+
+  .h-ex .m-tabs { margin-top: .3rem; }
+</style>
+</head>
+<body>
+
+<header class="doc-head">
+  <div class="wrap">
+    <p class="eyebrow">whygodexists.org · Draft for decision · v4 · 14 Dec 2026</p>
+    <h1>Homepage &amp; reader routing<br>— the options</h1>
+    <p class="lede" lang="de" style="border-left:3px solid var(--gold);padding-left:1rem"><b>Neu (v4):</b> <a href="#p8">Teil 8</a> zeigt den neuen Kopfbereich mit deinem Text (Argumentationskette aus dem Vorwort) und „Wähle deinen Weg“, in drei scrollbaren Varianten. Teil 7 (Variante 1) ist gebaut.</p>
+    <p class="lede"><b>Status 14 Dec:</b> part 1 (cold start) is done. Option 1A, the title card, is built on the German homepage. <b>New in this version:</b> part 2 shows how the reader can keep the conclusion of each example once they have gone through it (your "Bisher" sketch), and part 3 shows where and how a visitor who already believes in God can be led to the question of which message is true. Parts 4–6 are the earlier routing options, the route explorer and the updated order of work. The mockups use German site copy; nothing in the verbatim text of the Reise changes in any option.</p>
+    <ul class="toc">
+      <li><a href="#p8" style="border-color:var(--gold);color:var(--gold-hi)">8 · NEU: Kopfbereich + „Wähle deinen Weg“</a></li>
+      <li><a href="#p7">7 · Ende der Beispiele &amp; unterer Teil ✓</a></li>
+      <li><a href="#p1">1 · Cold start ✓</a></li>
+      <li><a href="#p2">2 · Conclusions of the examples</a></li>
+      <li><a href="#p3">3 · The believer</a></li>
+      <li><a href="#p4">4 · Routing by starting point</a></li>
+      <li><a href="#p5">5 · Route explorer</a></li>
+      <li><a href="#p6">6 · Recommendation</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ======================================================= PART 1 -->
+<section class="part" id="p1">
+  <div class="part-head"><span class="part-num">1</span><h2>Cold start</h2><span class="tag done">✓ Done · 1A built</span></div>
+  <p class="part-intro">Option 1A (title card) is now on the German homepage. Below is what the first screen looks like. The three options we compared are folded away at the end of this part.</p>
+  <div class="done-box">
+    <div class="phone short fade-bottom">
+      <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+      <div class="scr">
+        <p class="m-kick">✦ Die Erste Ursache · Die Reise zum Anfang von allem</p>
+        <p class="m-h1">Gibt es einen Schöpfer?</p>
+        <p class="m-premise">Eine Reise in kleinen, logischen Schritten: vom Nichts über den Anfang des Universums bis zur Frage, welche Botschaft diesen Schöpfer beschreibt.</p>
+        <div class="m-chips"><span class="m-chip"><b>5 Beispiele</b> · ca. 5 Min.</span><span class="m-chip"><b>6 Stationen</b> · ca. 48 Min.</span></div>
+        <span class="m-btn">Mit Beispiel 1 beginnen ↓</span>
+        <p class="m-intro">Fünf Beispiele, Schritt für Schritt. Am Ende ergibt sich ein klares Bild.</p>
+        <div class="m-tabs"><span class="m-tab on">1 ☕ Der Kaffee</span><span class="m-tab">2 🔋 Die Uhr</span><span class="m-tab">3 📖</span></div>
+      </div>
+    </div>
+    <div>
+      <span class="tag done">Live in the working copy</span>
+      <h3 style="margin-top:.6rem">What was built (German only)</h3>
+      <ul>
+        <li><b>Title card:</b> kicker "✦ Die Erste Ursache · Die Reise zum Anfang von allem", H1 <b>"Gibt es einen Schöpfer?"</b>, the premise sentence, two time chips and the button "Mit Beispiel 1 beginnen ↓" (jumps to the examples).</li>
+        <li><b>The old H1</b> ("Fünf Beispiele, Schritt für Schritt …") is now a plain intro line at the top of the examples.</li>
+        <li><b>Checked:</b> on a 375×812 phone the card takes ≈ 61% of the screen and the first example tab is still visible; on desktop everything up to the first question fits. The resume banner for returning readers still works.</li>
+        <li><b>Not done yet:</b> not committed, not uploaded to IONOS, and the 9 other languages still have the old header.</li>
+        <li><b>Left out on purpose:</b> the small link line under the button from the mockup. Part 3 below suggests what should go there.</li>
+      </ul>
+    </div>
+  </div>
+  <details class="old">
+    <summary>Show the three options we compared (1A title card · 1B orientation strip · 1C threshold screen)</summary>
+  <div class="options">
+    <!-- 1A -->
+    <article class="opt is-rec">
+      <div class="opt-top"><span class="opt-id">Option 1A · Title card</span><span class="tag rec">Recommended</span></div>
+      <h3>A compact title card above the examples</h3>
+      <p class="sum">A short opening block: brand, the real question as H1, one sentence of premise, two time chips and one primary button. It takes about 70% of a phone screen, so the first example tab still shows at the bottom. The current H1 sentence becomes the intro line of the examples section.</p>
+      <div class="phone">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <p class="m-kick">✦ Die Erste Ursache · Die Reise zum Anfang von allem</p>
+          <p class="m-h1">Gibt es einen Schöpfer?</p>
+          <p class="m-p">Eine Reise in kleinen, logischen Schritten: vom Nichts über den Anfang des Universums bis zur Frage, welche Botschaft diesen Schöpfer beschreibt.</p>
+          <div class="m-chips"><span class="m-chip"><b>5 Beispiele</b> · ca. 5 Min.</span><span class="m-chip"><b>6 Stationen</b> · ca. 48 Min.</span></div>
+          <span class="m-btn">Mit Beispiel 1 beginnen ↓</span>
+          <span class="m-link">Ich glaube schon an Gott · Ich will kurze Antworten</span>
+          <div class="m-tabs"><span class="m-tab on">1 ☕ Der Kaffee</span><span class="m-tab">2 🔋 Die Uhr</span><span class="m-tab">3 📖</span></div>
+          <div class="m-hook"><small>Eine Frage an dich</small><p>Hältst du es für möglich …</p></div>
+        </div>
+        <span class="callout ok" style="top:96px">title + premise</span>
+        <span class="callout ok" style="top:232px">time</span>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>Answers all four first-screen questions</li><li>The examples still start one thumb-scroll away</li><li>The small link line under the button hooks into the routing options (part 2)</li><li>Smallest change with the biggest effect</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>Pushes the coffee hook about one screen down</li><li>The premise sentence is new copy and has to pass your copy rules in 10 languages</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> new <code>&lt;header&gt;</code> markup + ~40 lines in <code>home.css</code>, one premise sentence × 10 languages. Times are calculated from the word counts.</p>
+    </article>
+
+    <!-- 1B -->
+    <article class="opt">
+      <div class="opt-top"><span class="opt-id">Option 1B · Orientation strip</span><span class="tag alt">Lightest</span></div>
+      <h3>Keep today's header and add a 3-step strip</h3>
+      <p class="sum">The H1 stays. Above it goes a small "you are here" strip: <span class="copy-de">Beispiele → Reise → Botschaft</span> with times, plus one premise line under the H1. The strip can stay sticky while the visitor scrolls through the examples.</p>
+      <div class="phone">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <div class="m-steps"><span class="on">① Beispiele · 5 Min.</span><i>→</i><span>② Reise · 48 Min.</span><i>→</i><span>③ Botschaft</span></div>
+          <p class="m-kick">Gibt es einen Schöpfer?</p>
+          <p class="m-h1 sm">Fünf Beispiele, Schritt für Schritt. Am Ende ergibt sich ein klares Bild.</p>
+          <p class="m-p">Mit Logik und Alltagsbeispielen der Frage auf den Grund gehen, ob das Universum einen Schöpfer hat.</p>
+          <div class="m-tabs"><span class="m-tab on">1 ☕ Der Kaffee</span><span class="m-tab">2 🔋 Die Uhr</span><span class="m-tab">3 📖</span></div>
+          <div class="m-hook"><small>Eine Frage an dich</small><p>Hältst du es für möglich, dass ein Kaffee …</p></div>
+          <div class="m-line"></div><div class="m-line w85"></div>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>Very little change to the layout you approved in Phase 1</li><li>The strip shows the whole route, including that the route leads to a message</li><li>As a sticky element it works as a progress indicator</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>The H1 still talks about the format, not the question</li><li>The strip is small; many people won't read it</li><li>Three steps across a 360px screen is tight in DE/HI</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> small. One strip component + one line × 10 languages; making it sticky needs ~15 lines in <code>home.js</code>.</p>
+    </article>
+
+    <!-- 1C -->
+    <article class="opt">
+      <div class="opt-top"><span class="opt-id">Option 1C · Threshold screen</span><span class="tag alt">Boldest</span></div>
+      <h3>A full first screen that asks "Wo stehst du?"</h3>
+      <p class="sum">The whole first screen is the entrance: star, title, premise, and the visitor picks one of four ways in right away. The examples come only after the choice (or after scrolling). This merges problem 1 and problem 2 into one screen.</p>
+      <div class="phone">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="m-threshold">
+          <div class="m-star">✦</div>
+          <p class="m-h1" style="font-size:1.55rem">Gibt es einen Schöpfer?</p>
+          <p class="m-p">Eine Reise in logischen Schritten, vom Nichts bis zur Ersten Ursache. Wo stehst du gerade?</p>
+          <div class="m-choose">
+            <div class="m-card"><span class="ic">🤔</span><div><b>Ich bin nicht sicher</b><small>5 Beispiele · ca. 5 Min.</small></div><span class="go">→</span></div>
+            <div class="m-card"><span class="ic">🙏</span><div><b>Ich glaube an Gott</b><small>Welche Botschaft? · ca. 25 Min.</small></div><span class="go">→</span></div>
+            <div class="m-card"><span class="ic">⚡</span><div><b>Kurz &amp; direkt</b><small>Der Schnellweg · ca. 15 Min.</small></div><span class="go">→</span></div>
+            <div class="m-card"><span class="ic">🧭</span><div><b>Alles von Anfang an</b><small>6 Stationen · ca. 48 Min.</small></div><span class="go">→</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>Every visitor knows right away what this is and which way fits them</li><li>Solves both problems with one screen</li><li>Feels like an entrance, which suits the "journey" brand</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>Adds a decision before any content, and some visitors leave at that point</li><li>The strongest hook (the coffee question) is no longer on the first screen</li><li>The visitors you most want to reach (doubters) have to click once more</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> medium. A new full-height section, 4 cards × 10 languages, and the examples have to work as a second section.</p>
+    </article>
+  </div>
+  </details>
+</section>
+
+<!-- ======================================================= PART 2 (new) -->
+<section class="part" id="p2">
+  <div class="part-head"><span class="part-num">2</span><h2>Keeping the conclusions of the examples</h2><span class="tag rec">New</span></div>
+  <p class="part-intro">Each example ends with a conclusion box ("Ein erster Hinweis: …"). When the reader opens the next tab, that box disappears. By example 5 the reader has to remember four conclusions to follow "Alle Hinweise zusammen zeigen". The options below keep each conclusion visible once the reader has reached it, so the five examples add up visibly. Your sketch (the "Bisher" box) is option E1.</p>
+
+  <h3>The five short conclusion lines</h3>
+  <p class="note" style="margin:.2rem 0 .6rem">Every option needs a short line per example. These are drafts based on the conclusion boxes that are already on the page (first two from your sketch). They are new site copy, so they follow your rules: no claims that can't be proven, and the work is never called "Buch". "Das geliehene Buch" is the name of example 3, not the work.</p>
+  <table class="labels">
+    <thead><tr><th>Example</th><th>Short line (draft)</th><th>Conclusion box on the page today</th></tr></thead>
+    <tbody>
+      <tr><td>☕ 1</td><td class="de">Kaffee: das Universum kann nicht ewig sein</td><td>Ein erster Hinweis: Das Universum kann nicht seit Ewigkeit existieren.</td></tr>
+      <tr><td>🔋 2</td><td class="de">Uhr: etwas hat es in Gang gesetzt</td><td>Ein zweiter Hinweis: Das Universum hatte einen Anfang – und etwas hat es in Gang gesetzt.</td></tr>
+      <tr><td>📖 3</td><td class="de">Geliehenes Buch: am Anfang steht eine Ursache ohne Ursache</td><td>Ein dritter Hinweis: Am Anfang steht eine Ursache, die selbst keine Ursache braucht.</td></tr>
+      <tr><td>🏠 4</td><td class="de">Haus: das Universum braucht einen Schöpfer</td><td>Alles zeigt in dieselbe Richtung: Das Universum braucht einen Schöpfer.</td></tr>
+      <tr><td>🧬 5</td><td class="de">Affe &amp; DNA: Zufall erklärt das Leben nicht</td><td>Alle Hinweise zusammen zeigen: Weder der Zufall noch eine geistlose Kraft …</td></tr>
+    </tbody>
+  </table>
+
+  <div class="options">
+    <!-- E1 -->
+    <article class="opt is-rec">
+      <div class="opt-top"><span class="opt-id">Option E1 · "Bisher" card</span><span class="tag rec">Recommended</span></div>
+      <h3>A list that grows at the end of each example</h3>
+      <p class="sum">Right after an example's conclusion box, above the "Weiter" button, a small card lists every conclusion reached so far. The newest line fades in. So after example 2 the reader sees ✓ Kaffee and ✓ Uhr, exactly as in your sketch. <b>Try it:</b> press the gold button in the phone.</p>
+      <div class="phone tall" id="sofarDemo">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <div class="demo-bar"><span id="sdStep">Ende von Beispiel 1</span><button type="button" class="demo-reset" id="sdReset">↺ von vorn</button></div>
+          <div class="m-tabs" id="sdTabs"></div>
+          <div class="m-bam"><small id="sdBamS"></small><p id="sdBamB"></p></div>
+          <div class="m-sofar"><small>Bisher</small><ul id="sdList"></ul></div>
+          <button type="button" class="m-btn" id="sdNext"></button>
+          <span class="m-link" id="sdAlt">Direkt die ganze Reise beginnen</span>
+        </div>
+      </div>
+      <p class="hint-try">↑ Click the gold button to go through the examples</p>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>Your own sketch, and the clearest way to show the examples building on each other</li><li>Appears at the moment the reader has just reached a conclusion</li><li>Takes no space before the reader has finished an example</li><li>Has room for a "Schon überzeugt?" line for believers (part 3)</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>The card gets longer each time (5 lines at most)</li><li>If a reader jumps straight to tab 4, the list shows gaps. Solution: show only the reached lines, always in 1–5 order</li></ul></div>
+      </div>
+      <p class="effort"><b>Placement:</b> after the conclusion box (recommended), or at the top of the <i>next</i> example under its question. <b>Effort:</b> small to medium. One empty card in each panel, filled by <code>home.js</code>; ~40 lines of JS, ~25 lines of CSS.</p>
+    </article>
+
+    <!-- E2 -->
+    <article class="opt">
+      <div class="opt-top"><span class="opt-id">Option E2 · Ticks on the tabs</span><span class="tag alt">Compact</span></div>
+      <h3>✓ on finished tabs, plus a "Deine Hinweise" fold-out</h3>
+      <p class="sum">Finished tabs get a gold ✓. Under the tab row a small pill "Deine Hinweise · 2 / 5" opens the same list. It is always in the same place, at the top of every example.</p>
+      <div class="phone short">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <div class="m-tabs"><span class="m-tab done">☕ Kaffee</span><span class="m-tab done">🔋 Uhr</span><span class="m-tab on">3 📖 Das …</span></div>
+          <span class="m-drop">✦ Deine Hinweise · 2 / 5 ▴</span>
+          <div class="m-sofar" style="margin-top:.4rem"><ul style="margin-top:0"><li>Kaffee: das Universum kann nicht ewig sein</li><li>Uhr: etwas hat es in Gang gesetzt</li></ul></div>
+          <div class="m-hook"><small>Eine Frage an dich</small><p>Hältst du es für möglich, ein Buch zu bekommen, das in Wahrheit niemand besitzt?</p></div>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>The ✓ on the tabs costs no space and is useful on its own</li><li>Progress is visible at a glance</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>Closed by default, so many readers will never open the list</li><li>Sits at the top of the example, not where the conclusion happens</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> small. The ✓ on the tabs is worth adding together with E1 in any case.</p>
+    </article>
+
+    <!-- E3 -->
+    <article class="opt">
+      <div class="opt-top"><span class="opt-id">Option E3 · Sticky tray</span><span class="tag alt">Most visible</span></div>
+      <h3>A small bar fixed at the bottom of the screen</h3>
+      <p class="sum">While the reader is in the examples, a bar at the bottom shows "Hinweise 2 / 5" with five dots. Tapping it opens the list. It disappears once the reader scrolls past the examples.</p>
+      <div class="phone short">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <div class="m-hook"><small>Eine Frage an dich</small><p>Hältst du es für möglich, dass sich ein Haus selbst baut …?</p></div>
+          <div class="m-line"></div><div class="m-line w85"></div><div class="m-line w70"></div><div class="m-line"></div><div class="m-line w50"></div>
+          <div class="m-line w85"></div><div class="m-line"></div><div class="m-line w70"></div>
+        </div>
+        <div class="m-tray"><div class="row">✦ <b style="color:var(--ink)">Deine Hinweise</b> 3 / 5<span class="dots5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span style="color:var(--gold)">▴</span></div></div>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>Always visible, so it works as a progress indicator too</li><li>Gives a reason to finish all five</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>Covers part of the text on small phones</li><li>Competes with the "↓ Weiterscrollen" hint at the bottom</li><li>More JS (show/hide on scroll)</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> medium.</p>
+    </article>
+
+    <!-- E4 -->
+    <article class="opt is-rec">
+      <div class="opt-top"><span class="opt-id">Option E4 · The ladder at example 5</span><span class="tag rec">Recommended with E1</span></div>
+      <h3>All five conclusions as steps to the final conclusion</h3>
+      <p class="sum">At the end of example 5 the "Bisher" card turns into a ladder: the five lines stacked with arrows, leading into "Alle Hinweise zusammen zeigen: … Das kann nur ein allmächtiger und allwissender Schöpfer." This is where the build-up pays off.</p>
+      <div class="phone tall">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <p class="m-kick" style="margin-bottom:.5rem">Deine fünf Hinweise</p>
+          <ol class="m-ladder">
+            <li><span>☕ Kaffee</span>Das Universum kann nicht ewig sein</li>
+            <li><span>🔋 Uhr</span>Etwas hat es in Gang gesetzt</li>
+            <li><span>📖 Geliehenes Buch</span>Am Anfang steht eine Ursache ohne Ursache</li>
+            <li><span>🏠 Haus</span>Das Universum braucht einen Schöpfer</li>
+            <li><span>🧬 Affe &amp; DNA</span>Zufall erklärt das Leben nicht</li>
+          </ol>
+          <div class="m-bam" style="margin-top:-.2rem"><small>Alle Hinweise zusammen zeigen:</small><p>… Das kann nur ein allmächtiger und allwissender Schöpfer.</p></div>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>Makes the final conclusion feel earned, not stated</li><li>The same ladder is a good image for a share card later</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>Pushes the final box ≈ one screen further down</li><li>If a reader skipped examples, the ladder must handle the gaps (show "noch offen" with a link to that tab)</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> small once E1 exists (same data, different layout).</p>
+    </article>
+  </div>
+  <p class="note" style="margin-top:1.4rem"><b>How "finished" is detected (for all options):</b> an example counts as reached when its conclusion box has scrolled into view. <code>home.js</code> already watches the lines with an IntersectionObserver, so this needs no new mechanism. The state is saved in <code>localStorage</code> per language, like the journey progress, so a returning reader sees their ticks again. Nothing in the example text changes.</p>
+</section>
+
+<!-- ======================================================= PART 3 (new) -->
+<section class="part" id="p3">
+  <div class="part-head"><span class="part-num">3</span><h2>The believer: "Which message is true?"</h2><span class="tag rec">New</span></div>
+  <p class="part-intro">Since 1A, the first screen says what the site is about and even names the end point ("… bis zur Frage, welche Botschaft diesen Schöpfer beschreibt"). But a visitor who already believes in God still has only one way forward: five examples that prove what they already accept, and then a button back to Station I. This part shows <b>where</b> such a visitor can be caught and <b>how</b>.</p>
+
+  <div class="finding"><b>Finding that makes this easier:</b> Station V already starts with a recap in the Reise's own words: <q>Durch Logik sind wir zu einer unwiderlegbaren Schlussfolgerung gelangt …</q>, followed by the question of which religion describes God this way. A believer can start reading there and follow along. Only two sentences assume the earlier stations were read: "Wenn du bis hierher gekommen bist …" and the reference to the monkey. So instead of the recap box I proposed earlier (2C), a <b>one-line arrival note</b> is enough (option B5).</div>
+
+  <h3>Where: the places a believer passes</h3>
+  <ol class="tp">
+    <li class="head"><span></span><span>Place</span><span>Today</span><span>Proposal</span></li>
+    <li><span class="pin">1</span><span><b>Title card</b><small>under "Mit Beispiel 1 beginnen", first screen</small></span><span class="now">Nothing for believers. The premise mentions the message, but there is no way to get there.</span><span class="fix"><b>B1</b> quiet link, or <b>B2</b> second card</span></li>
+    <li><span class="pin">2</span><span><b>End of examples 1–4</b><small>"Direkt die ganze Reise beginnen"</small></span><span class="now">Goes to Station I, back to the start</span><span class="fix"><b>B3</b> a "Schon überzeugt?" line in the "Bisher" card (part 2)</span></li>
+    <li><span class="pin">3</span><span><b>End of example 5</b><small>after "Das kann nur ein … Schöpfer"</small></span><span class="now">Main button "Die ganze Reise beginnen" → Station I</span><span class="fix"><b>Fork 2D:</b> "Das überzeugt mich. Welche Botschaft …?" → Station V</span></li>
+    <li><span class="pin">4</span><span><b>Journey map</b><small>Station V card</small></span><span class="now">No hint that you can start here</span><span class="fix">Marker "Einstieg, wenn du an Gott glaubst" (from 2C)</span></li>
+    <li><span class="pin">5</span><span><b>End of the Beweiskette</b><small>"Die Frage: Welche Botschaft beschreibt genau diese Ursache?"</small></span><span class="now">"Mit Station I beginnen"</span><span class="fix"><b>Fork 2D:</b> second button "Direkt zur Botschaft (Station V)"</span></li>
+    <li><span class="pin">6</span><span><b>Menu / top bar</b></span><span class="now">Only the numbers I–VI, "Fragen", "Ressourcen"</span><span class="fix">A text link "Die Botschaft" → Station V, or <b>B4</b> page</span></li>
+    <li><span class="pin">7</span><span><b>Search &amp; questions hub</b><small>e.g. "Welche Religion ist die wahre?"</small></span><span class="now">No page for this question</span><span class="fix"><b>B4</b> landing page</span></li>
+    <li><span class="pin">8</span><span><b>Arriving on Station V</b><small>without having read I–IV</small></span><span class="now ok">The opening recap works; two sentences assume earlier reading</span><span class="fix"><b>B5</b> one-line arrival note</span></li>
+  </ol>
+
+  <h3>How: the options</h3>
+  <div class="options" style="margin-top:1rem">
+    <!-- B1 -->
+    <article class="opt is-rec">
+      <div class="opt-top"><span class="opt-id">Option B1 · Quiet link on the title card</span><span class="tag done">✓ Built (German)</span></div>
+      <h3>One line under the start button</h3>
+      <p class="sum">The line that was left out of 1A comes back, now with a real destination: <span class="copy-de">"Du glaubst schon an Gott? Welche Botschaft beschreibt ihn? →"</span> It goes to Station V (with the B5 note). The button for doubters stays the only gold element.</p>
+      <div class="phone short">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <p class="m-kick">✦ Die Erste Ursache · Die Reise zum Anfang von allem</p>
+          <p class="m-h1">Gibt es einen Schöpfer?</p>
+          <p class="m-premise">Eine Reise in kleinen, logischen Schritten: vom Nichts über den Anfang des Universums bis zur Frage, welche Botschaft diesen Schöpfer beschreibt.</p>
+          <div class="m-chips"><span class="m-chip"><b>5 Beispiele</b> · ca. 5 Min.</span><span class="m-chip"><b>6 Stationen</b> · ca. 48 Min.</span></div>
+          <span class="m-btn">Mit Beispiel 1 beginnen ↓</span>
+          <span class="m-link" style="color:var(--gold-hi)">Du glaubst schon an Gott? Welche Botschaft beschreibt ihn? →</span>
+        </div>
+        <span class="callout ok" style="top:372px">new</span>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>Uses the space 1A left free</li><li>One line, no layout change; the first example tab stays visible</li><li>Doubters are not distracted</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>Small; some believers will miss it</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> very small. One link in <code>index.html</code>, a few lines of CSS.</p>
+    </article>
+
+    <!-- B2 -->
+    <article class="opt">
+      <div class="opt-top"><span class="opt-id">Option B2 · Second path card</span><span class="tag alt">More visible</span></div>
+      <h3>A bordered card under the button</h3>
+      <p class="sum">Instead of a line, a card with its own time: <span class="copy-de">"Ich glaube bereits an Gott. Welche Botschaft ist wahr?" · Station V &amp; VI · ca. 25 Min.</span></p>
+      <div class="phone short">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <p class="m-kick">✦ Die Erste Ursache · Die Reise zum Anfang von allem</p>
+          <p class="m-h1">Gibt es einen Schöpfer?</p>
+          <p class="m-premise">Eine Reise in kleinen, logischen Schritten: vom Nichts über den Anfang des Universums bis zur Frage, welche Botschaft diesen Schöpfer beschreibt.</p>
+          <div class="m-chips"><span class="m-chip"><b>5 Beispiele</b> · ca. 5 Min.</span><span class="m-chip"><b>6 Stationen</b> · ca. 48 Min.</span></div>
+          <span class="m-btn">Mit Beispiel 1 beginnen ↓</span>
+          <div class="m-alt-card"><span>🙏</span><div><b>Ich glaube bereits an Gott. Welche Botschaft ist wahr?</b><small>Station V &amp; VI · ca. 25 Min.</small></div><span class="go">→</span></div>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>Hard to miss; shows the time, like the chips</li><li>Feels like a real second way in, not a footnote</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>Pushes the first example tab below the fold on phones</li><li>Competes with the main button for doubters</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> small.</p>
+    </article>
+
+    <!-- B3 -->
+    <article class="opt is-rec">
+      <div class="opt-top"><span class="opt-id">Option B3 · Exits in the examples</span><span class="tag rec">Recommended</span></div>
+      <h3>"Schon überzeugt?" in the Bisher card, and the forks</h3>
+      <p class="sum">From example 2 on, the "Bisher" card (part 2) ends with <span class="copy-de">"Schon überzeugt, dass es einen Schöpfer gibt? Weiter zur Botschaft →"</span>. After example 5 and after the Beweiskette, the single button becomes the fork from 2D. The believer who started the examples anyway can leave at the moment they agree.</p>
+      <div class="phone short">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <div class="m-bam"><small>Ein zweiter Hinweis:</small><p>Das Universum hatte einen Anfang – und etwas hat es in Gang gesetzt.</p></div>
+          <div class="m-sofar"><small>Bisher</small><ul><li>Kaffee: das Universum kann nicht ewig sein</li><li>Uhr: etwas hat es in Gang gesetzt</li></ul>
+            <span class="exit">Schon überzeugt, dass es einen Schöpfer gibt? Weiter zur Botschaft →</span></div>
+          <span class="m-btn">Weiter zu Beispiel 3: Das geliehene Buch →</span>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>Catches the believer who didn't see B1</li><li>Replaces the "back to Station I" button that sends convinced readers backwards</li><li>Builds on E1, so little extra work</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>Doubters may leave the examples too early. Showing it only from example 2 or 3 on limits that</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> small, if E1 is built.</p>
+    </article>
+
+    <!-- B5 -->
+    <article class="opt is-rec">
+      <div class="opt-top"><span class="opt-id">Option B5 · Arrival note on Station V</span><span class="tag done">✓ Built (German)</span></div>
+      <h3>One line for readers who skipped I–IV</h3>
+      <p class="sum">When a reader opens Station V and the journey progress shows none of Stations I–IV, a thin note appears above the text. Everyone else never sees it. The verbatim text starts below it unchanged.</p>
+      <div class="phone short">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <p class="m-kick">Station V</p>
+          <p class="m-h1 sm">Die Botschaft</p>
+          <div class="m-note">Du steigst bei Station V ein. Warum es einen Schöpfer geben muss, zeigen <a>die fünf Beispiele (5 Min.)</a> und <a>Station I–IV (23 Min.)</a>. Du kannst aber auch direkt hier weiterlesen.</div>
+          <p class="m-p" style="color:var(--ink)">Durch Logik sind wir zu einer unwiderlegbaren Schlussfolgerung gelangt: Es muss einen ewigen, selbst existierenden, allmächtigen und notwendigen Schöpfer geben …</p>
+          <div class="m-line"></div><div class="m-line w85"></div>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>Makes Station V a proper entry point for every route (B1, B3, 2D, B4, search)</li><li>Very light, because Station V recaps itself</li><li>Injected by <code>main.js</code> like the TTS player, so the chapter files are not edited</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>Must look clearly like site navigation, not part of the Reise</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> small. ~20 lines in <code>main.js</code> + CSS; one sentence × 10 languages.</p>
+    </article>
+
+    <!-- B4 -->
+    <article class="opt">
+      <div class="opt-top"><span class="opt-id">Option B4 · Landing page "Welche Botschaft ist wahr?"</span><span class="tag alt">Later / for search</span></div>
+      <h3>A page made for believers, built like the question pages</h3>
+      <p class="sum">A page in the style of the <code>frage-*.html</code> pages: a short orientation note in your du-voice, the four properties from the Beweiskette (ewig · allmächtig · allwissend · einzig), then the opening of Station V word for word as an excerpt, and a button into Station V. It gives the menu link and search a proper target.</p>
+      <div class="phone">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <p class="m-kick">Fragen · Die Botschaft</p>
+          <p class="m-h1 sm">Ich glaube an Gott. Welche Botschaft ist wahr?</p>
+          <div class="m-qnote"><small>Zur Einordnung</small><p>Wenn du schon an einen Schöpfer glaubst, beginnt deine Reise bei der nächsten Frage: Welche Botschaft beschreibt ihn so, wie die Logik ihn zeigt?</p></div>
+          <div class="m-props"><span>ewig</span><span>allmächtig</span><span>allwissend</span><span>einzig</span></div>
+          <div class="m-excerpt"><small>Wort für Wort aus Station V</small><p>Wenn wir uns alle Religionen ansehen, gibt es eine unter ihnen, deren religiöser Text Gott so beschreibt? Was denkst du?</p></div>
+          <span class="m-btn">Station V lesen · 12 Min. →</span>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>An entry point from search for exactly this question</li><li>A good target for a menu link "Die Botschaft"</li><li>Follows the question-page pattern you already have</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>A new page × 10 languages, with new copy</li><li>The excerpt falls under the lockstep rule (if Station V changes, the excerpt must too)</li><li>One more click than going straight to Station V</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> medium. Best after B1, B3 and B5 are live.</p>
+    </article>
+  </div>
+
+  <div class="rec-box" style="margin-top:2rem">
+    <h3>Recommended for the believer</h3>
+    <ol>
+      <li><b>B5 arrival note + B1 quiet link.</b> Together they make a complete route on their own: title card → Station V, with a note that the earlier stations exist. Small and German-first.</li>
+      <li><b>B3 exits</b> together with the "Bisher" card from part 2, and the <b>forks (2D)</b> after example 5 and after the Beweiskette.</li>
+      <li><b>Marker on the journey map</b> at Station V.</li>
+      <li>Later, <b>B4</b>, if you want a page for search and a "Die Botschaft" menu link.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================================================= PART 4 -->
+<section class="part" id="p4">
+  <div class="part-head"><span class="part-num">4</span><h2>Routing by starting point</h2></div>
+  <p class="part-intro">Today there is one route. Two places on the homepage even send a visitor who is already convinced <i>back</i> to the beginning: after example 5 ("Das kann nur ein allmächtiger und allwissender Schöpfer") the main button is <span class="copy-de">"Die ganze Reise beginnen →"</span> (Station I), and the Beweiskette ends with <span class="copy-de">"Welche Botschaft beschreibt genau diese Ursache?"</span> and then again points to Station I. A visitor who already accepts a Creator then has to read 23 more minutes of proofs for a Creator before Station V.</p>
+
+  <div class="problem" style="grid-template-columns:1fr">
+    <div>
+      <span class="tag today">Who arrives</span>
+      <ul style="columns:2; column-gap:2.4rem">
+        <li><b>The doubter / atheist:</b> needs the whole argument, I → VI. Today's route fits.</li>
+        <li><b>The believer in God</b> (Christian, Jewish, "spiritual"): agrees with I–IV already. Needs a short recap and then <b>Station V + VI</b>.</li>
+        <li><b>The quick reader:</b> wants short, direct answers, not a 48-minute read, but should still reach the question of which message is true.</li>
+        <li><b>Quick first, then thorough:</b> starts with short answers, gets curious, then reads the whole Reise. Should not have to start from zero.</li>
+        <li><b>The one with a specific objection</b> ("Wer hat Gott erschaffen?"): comes from search, lands on a frage page, and should be led onward from there.</li>
+        <li><b>The returning reader:</b> already handled by the resume banner; keep it.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="options">
+    <!-- 2A -->
+    <article class="opt is-rec">
+      <div class="opt-top"><span class="opt-id">Option 2A · "Wo stehst du?" chooser</span><span class="tag rec">Recommended</span></div>
+      <h3>Four ways in, chosen by the visitor</h3>
+      <p class="sum">A block of four cards, each with a destination and a time. On the homepage it sits right under the title card (1A) as the small link line, and again after example 5 as full cards. The choice is saved in <code>localStorage</code> (like the journey progress), so the nav can show "Dein Weg" and the end cards can suggest the right next step.</p>
+      <div class="phone">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <p class="m-kick">Wo stehst du gerade?</p>
+          <p class="m-h1 sm">Wähle deinen Weg</p>
+          <div class="m-choose">
+            <div class="m-card"><span class="ic">🤔</span><div><b>Ich bin nicht sicher, ob es einen Schöpfer gibt</b><small>Starte mit 5 Beispielen · ca. 5 Min.</small></div><span class="go">→</span></div>
+            <div class="m-card hl"><span class="ic">🙏</span><div><b>Ich glaube an einen Schöpfer. Aber welche Botschaft ist wahr?</b><small>Direkt zu Station V &amp; VI · ca. 25 Min.</small></div><span class="go">→</span></div>
+            <div class="m-card"><span class="ic">⚡</span><div><b>Ich will kurze, direkte Antworten</b><small>Der Schnellweg · 5 Antworten · ca. 15 Min.</small></div><span class="go">→</span></div>
+            <div class="m-card"><span class="ic">🧭</span><div><b>Ich will alles gründlich, von Anfang an</b><small>Die ganze Reise · 6 Stationen · ca. 48 Min.</small></div><span class="go">→</span></div>
+          </div>
+          <p class="m-link" style="margin-top:.7rem">Ich habe eine bestimmte Frage →</p>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>Covers every type of visitor in one place</li><li>Honest about time, which builds trust</li><li>The believer reaches Station V in one click</li><li>Easy to measure later, if you ever add analytics</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>Four labels must be worded carefully (no visitor should feel put in a box)</li><li>Card 2 needs the bridge recap (2C), otherwise Station V starts without context</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> medium. Card component + 4 labels × 10 languages + ~30 lines JS to save the choice. Depends on 2B (Schnellweg) and 2C (bridge).</p>
+    </article>
+
+    <!-- 2B -->
+    <article class="opt is-rec">
+      <div class="opt-top"><span class="opt-id">Option 2B · The "Schnellweg"</span><span class="tag rec">Recommended</span></div>
+      <h3>A short, fixed route through the existing quick answers</h3>
+      <p class="sum">A curated sequence of 5 frage pages that already exist, from "Gibt es einen Schöpfer?" to "Wie wird man Muslim?". On those pages, a small path bar shows <i>Schnellweg 2 / 5</i>, and the end card says <span class="copy-de">"Weiter auf dem Schnellweg →"</span> instead of only pointing to a station. The last step offers the whole Reise, which covers "quick first, then thorough".</p>
+      <div class="phone">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="m-pathbar">⚡ Schnellweg · 3 / 5<span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></div>
+        <div class="scr">
+          <div class="m-switch">
+            <div><b>Gründlich</b><small>6 Stationen · 48 Min.</small></div>
+            <div class="on"><b>⚡ Schnellweg</b><small>5 Antworten · 15 Min.</small></div>
+          </div>
+          <ol class="m-path">
+            <li>Gibt es einen Schöpfer? <em>3 Min. ✓</em></li>
+            <li>Könnte es mehrere Götter geben? <em>4 Min. ✓</em></li>
+            <li style="color:var(--ink)">Was ist die Herausforderung des Korans? <em>3 Min. · hier</em></li>
+            <li>Wurde der Koran verändert? <em>2 Min.</em></li>
+            <li class="islam">Wie wird man Muslim? <em>3 Min.</em></li>
+          </ol>
+          <span class="m-btn" style="margin-top:.8rem">Weiter auf dem Schnellweg →</span>
+          <span class="m-link">Lieber gründlich: Station V lesen</span>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>Uses only pages that already exist (excerpts stay verbatim)</li><li>Leads the quick reader to Islam instead of leaving them at "Station X"</li><li>The path bar makes 15 minutes feel short and finishable</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>The quick answers skip steps of the argument, so it is less rigorous by design</li><li>You need to choose the 5 pages (my draft is only a proposal)</li><li>Needs the same 5-page list in each of the 10 languages (all of them already have the 21 question pages)</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> medium. A route list in <code>main.js</code> (per language), path bar + end card injected by JS, so no hand edits on the frage pages.</p>
+    </article>
+
+    <!-- 2C -->
+    <article class="opt is-rec">
+      <div class="opt-top"><span class="opt-id">Option 2C · Entry markers + bridge</span><span class="tag alt">Partly replaced</span></div>
+      <h3>Two marked entry points on the map, and a 1-minute recap at Station V</h3>
+      <p class="sum">The journey map gets two labels: at I <span class="copy-de">"Start, wenn du zweifelst"</span>, at V <span class="copy-de">"Einstieg, wenn du an Gott glaubst"</span>. A visitor who enters at V without having read I–IV sees a bridge box above the text: what Stations I–IV showed, in 5 lines (reusing the Beweiskette copy from the homepage), with links back. The verbatim text of Station V starts below it, untouched.</p>
+      <div class="phone tall">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <div class="m-map">
+            <div class="m-st" data-n="I"><b>Kann etwas aus dem Nichts entstehen?</b>Station 1 · 2 Min.<br><span class="m-entry alt">Start, wenn du zweifelst</span></div>
+            <div class="m-st" data-n="II"><b>Könnte das Universum sich selbst …</b>6 Min.</div>
+            <div class="m-st" data-n="IV"><b>Die Eigenschaften der Ersten Ursache</b>6 Min.</div>
+            <div class="m-st" data-n="V"><b>Die Botschaft</b>Station 5 · 12 Min.<br><span class="m-entry">Einstieg, wenn du an Gott glaubst</span></div>
+          </div>
+          <p class="m-kick" style="margin:.9rem 0 .45rem; color:var(--muted)">↓ Auf kapitel-5.html, nur ohne I–IV gelesen</p>
+          <div class="m-bridge">
+            <small>In einer Minute: was bisher geschah</small>
+            <ol>
+              <li>Aus dem Nichts entsteht nichts.</li>
+              <li>Das Universum begann zu existieren.</li>
+              <li>Es hat sich nicht selbst verursacht, ist nicht ewig und nicht durch Zufall entstanden.</li>
+              <li class="c">Also: eine Erste Ursache, ewig · allmächtig · allwissend · einzig.</li>
+            </ol>
+            <a>Die Begründung lesen: Station I–IV →</a>
+          </div>
+          <div class="m-line"></div><div class="m-line w85"></div>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>The believer gets context in 60 seconds instead of 23 minutes</li><li>Reuses copy that is already on the site (Beweiskette)</li><li>The bridge only shows when it's needed (no progress on I–IV in localStorage)</li><li>Also helps visitors who land on Station V from search</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>A box above the text of the Reise, so it must look clearly like site navigation, not part of the chapter</li><li>The label "wenn du an Gott glaubst" must work for every faith</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> small to medium. Two labels on the map, and the bridge injected by <code>main.js</code> on chapter 5 in every language (no per-page edits, like the TTS player).<br><b>Update:</b> Station V already opens with its own recap, so part 3 proposes a one-line arrival note (B5) instead of this box. The map marker stays.</p>
+    </article>
+
+    <!-- 2D -->
+    <article class="opt is-rec">
+      <div class="opt-top"><span class="opt-id">Option 2D · Forks at decision points</span><span class="tag rec">Recommended</span></div>
+      <h3>Replace the single "next" button with a fork where readers decide</h3>
+      <p class="sum">At three points the reader has just reached a conclusion: <b>after example 5</b>, <b>at the end of the Beweiskette</b>, and <b>at the end of Station IV</b>. There, one button becomes three choices, so a convinced reader moves forward to the message instead of back to the start.</p>
+      <div class="phone">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="scr">
+          <div class="m-bam"><small>Alle Hinweise zusammen zeigen:</small><p>… Das kann nur ein allmächtiger und allwissender Schöpfer.</p></div>
+          <p class="m-q">Und jetzt?</p>
+          <div class="m-choose">
+            <div class="m-card hl"><span class="ic">✦</span><div><b>Das überzeugt mich. Welche Botschaft beschreibt diesen Schöpfer?</b><small>Station V · Die Botschaft · 12 Min.</small></div><span class="go">→</span></div>
+            <div class="m-card"><span class="ic">🧭</span><div><b>Ich will jeden Schritt genau prüfen</b><small>Die ganze Reise ab Station I · 48 Min.</small></div><span class="go">→</span></div>
+            <div class="m-card"><span class="ic">?</span><div><b>Ich habe noch einen Einwand</b><small>Alle Fragen</small></div><span class="go">→</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="pc">
+        <div class="pro"><h4>Pros</h4><ul><li>Fixes the "sent back to the beginning" problem at its source</li><li>Works even if a visitor skipped every chooser</li><li>The reader decides at the moment they actually have an opinion</li></ul></div>
+        <div class="con"><h4>Cons</h4><ul><li>Three buttons instead of one is a bit more to read</li><li>Fewer doubters may read I–IV (the 2nd card has to stay attractive)</li></ul></div>
+      </div>
+      <p class="effort"><b>Effort:</b> small. Markup change in 3 places (homepage ×2 in <code>index.html</code>, <code>next-card</code> of chapter 4) × 10 languages.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ======================================================= PART 5 -->
+<section class="part" id="p5">
+  <div class="part-head"><span class="part-num">5</span><h2>Route explorer</h2></div>
+  <p class="part-intro">Pick a visitor. Left: the site as it was before 1A. Right: their route with 1A (live) plus the recommended options from parts 2–4.</p>
+
+  <div class="personas" role="group" aria-label="Visitor types">
+    <button type="button" class="persona" data-p="doubter" aria-pressed="true"><span class="pe">🤔</span><b>The doubter</b><small>Not sure there is a Creator</small></button>
+    <button type="button" class="persona" data-p="believer" aria-pressed="false"><span class="pe">🙏</span><b>The believer</b><small>Believes in God, other faith</small></button>
+    <button type="button" class="persona" data-p="quick" aria-pressed="false"><span class="pe">⚡</span><b>The quick reader</b><small>Wants short answers</small></button>
+    <button type="button" class="persona" data-p="quickthen" aria-pressed="false"><span class="pe">⚡→🧭</span><b>Quick, then thorough</b><small>Gets curious along the way</small></button>
+    <button type="button" class="persona" data-p="search" aria-pressed="false"><span class="pe">🔎</span><b>From search</b><small>Lands on "Wer hat Gott erschaffen?"</small></button>
+  </div>
+
+  <div class="routes">
+    <div class="route"><h3><span class="tag today">Before 1A</span></h3><ol class="flow" id="flowToday"></ol><p class="time" id="timeToday"></p></div>
+    <div class="route"><h3><span class="tag rec">Proposed</span></h3><ol class="flow" id="flowNew"></ol><p class="time" id="timeNew"></p></div>
+  </div>
+</section>
+
+<!-- ======================================================= PART 6 -->
+<section class="part" id="p6">
+  <div class="part-head"><span class="part-num">6</span><h2>Recommendation</h2></div>
+  <p class="part-intro">1A is done. The next steps, in order. Each step is German first, and the other 9 languages follow once you approve the German version.</p>
+
+  <div class="rec-box">
+    <h3>Suggested order of work</h3>
+    <ol>
+      <li><b>✓ 1A: Title card.</b> Built in the German working copy (not committed or uploaded yet).</li>
+      <li><b>Example conclusions:</b> E1 "Bisher" card + ✓ on the tabs + E4 ladder at example 5 (part 2).</li>
+      <li><b>✓ Believer, first step:</b> B1 quiet link on the title card + B5 arrival note on Station V (part 3). Built in German, not committed yet.</li>
+      <li><b>Forks (2D)</b> after example 5, after the Beweiskette and at the end of Station IV, plus the B3 "Schon überzeugt?" line in the Bisher card.</li>
+      <li><b>Marker on the journey map</b> at Station V.</li>
+      <li><b>2B Schnellweg</b> (route list, path bar, end cards, injected by JS).</li>
+      <li><b>2A "Wo stehst du?" chooser.</b> Last, because it points to everything above.</li>
+      <li>Optional: <b>B4</b> landing page "Welche Botschaft ist wahr?".</li>
+    </ol>
+  </div>
+
+  <table class="impl">
+    <thead><tr><th>Piece</th><th>Files</th><th>New copy (× 10 languages)</th><th>Verbatim text</th></tr></thead>
+    <tbody>
+      <tr><td>✓ 1A Title card</td><td><code>index.html</code>, <code>css/home.css</code></td><td>Done for German</td><td>Untouched</td></tr>
+      <tr><td>E1 + E2 ticks + E4</td><td><code>index.html</code>, <code>home.css</code>, <code>home.js</code></td><td>"Bisher" + 5 short lines</td><td>Untouched</td></tr>
+      <tr><td>B1 Quiet link</td><td><code>index.html</code>, <code>home.css</code></td><td>1 line</td><td>Untouched</td></tr>
+      <tr><td>B5 Arrival note</td><td><code>js/main.js</code>, <code>css/style.css</code></td><td>1 sentence</td><td>Untouched; the note sits above <code>.prose</code></td></tr>
+      <tr><td>2D Forks + B3</td><td><code>index.html</code>, <code>kapitel-4.html</code></td><td>"Und jetzt?" + 3 choices, 1 exit line</td><td>Untouched</td></tr>
+      <tr><td>2B Schnellweg</td><td><code>js/main.js</code>, <code>css/style.css</code></td><td>Path bar + end card labels</td><td>Untouched</td></tr>
+      <tr><td>2A Chooser</td><td><code>index.html</code>, <code>home.css</code>, <code>home.js</code></td><td>4 card labels + 4 sub-lines</td><td>Untouched</td></tr>
+      <tr><td>B4 Landing page</td><td>new page + sitemap</td><td>Orientation note, title</td><td>Excerpt from Station V (lockstep rule)</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Copy check for all new lines: no frequency or popularity claims, and the work is always "die Reise", never "Buch". Times use the same rate as the station labels (≈200 words/min): examples ≈5 min, Stations I–IV = 23 min, V+VI = 25 min, I–VI = 48 min, Schnellweg ≈15 min.</p>
+
+  <h3 style="margin-top:2.4rem">What I need from you</h3>
+  <div class="decide">
+    <div><b>1 · The short conclusion lines</b>Are the five drafts in part 2 right, or should the card show the full conclusion box text instead?</div>
+    <div><b>2 · E1 placement</b>After the conclusion box (my pick), or at the top of the next example?</div>
+    <div><b>3 · B1 or B2 on the title card?</b>A quiet line (my pick, keeps the first example visible) or a bordered card with its own time.</div>
+    <div><b>4 · Where should believers land?</b>Straight on Station V with the arrival note (my pick), or on a B4 landing page first?</div>
+    <div><b>5 · The Schnellweg pages</b>My draft: Gibt es einen Schöpfer? → Mehrere Götter? → Herausforderung des Korans → Wurde der Koran verändert? → Wie wird man Muslim?</div>
+  </div>
+</section>
+
+<!-- ======================================================= PART 7 (v3) -->
+<section class="part" id="p7" lang="de">
+  <div class="part-head"><span class="part-num">7</span><h2>Ende der Beispiele &amp; der untere Teil der Startseite</h2><span class="tag done">✓ Variante 1 gebaut</span></div>
+  <p class="part-intro">Zwei Fragen aus deinem letzten Feedback: <b>(A)</b> In welcher Reihenfolge stehen die Dinge am Ende jedes Beispiels? <b>(B)</b> Was passiert mit allem, was unter den Beispielen kommt: „Der Weg · Sechs Stationen“, „Vorwort“ und „Die Beweiskette“? Alle Handys in diesem Teil kannst du <b>mit der Maus oder dem Finger scrollen</b>, wie eine echte Seite.</p>
+
+  <!-- ===== A ===== -->
+  <h3>A · Das Ende jedes Beispiels, in deiner Reihenfolge</h3>
+  <div class="split" style="margin-top:1rem">
+    <div>
+      <div class="phone scroll">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="r">
+          <p class="r-line q">Würdest du ernsthaft behaupten, dass das Buch trotzdem bei dir ankommt, nur weil die Kette unendlich lang ist?</p>
+          <p class="r-line" style="color:var(--gold-hi)">Selbstverständlich nicht. Eine unendliche Kette macht es nicht leichter, sondern unmöglich.</p>
+          <p class="r-line">Doch du hältst das Buch in den Händen: Du existierst, die Welt existiert. …</p>
+          <span class="ann info">① goldener Hinweis (wie heute)</span>
+          <div class="r-bam"><small>Ein dritter Hinweis:</small><p>Am Anfang steht eine Ursache, die selbst keine Ursache braucht.</p></div>
+          <span class="ann ok">② neu: die kurzen Zusammenfassungen</span>
+          <div class="m-sofar"><small>Bisher</small><ul>
+            <li>Kaffee: das Universum kann nicht ewig sein</li>
+            <li>Uhr: etwas hat es in Gang gesetzt</li>
+            <li class="new" style="color:var(--gold-hi)">Geliehenes Buch: am Anfang steht eine Ursache ohne Ursache</li>
+          </ul></div>
+          <span class="ann info">③ Knopf zum nächsten Beispiel</span>
+          <span class="r-next">Weiter zu Beispiel 4: Das Haus →</span>
+          <span class="ann info">④ Knopf für die ganze Reise</span>
+          <span class="r-alt">Direkt die ganze Reise beginnen</span>
+          <span class="ann ok">⑤ optional (B3): für Gläubige</span>
+          <span class="r-textlink">Schon überzeugt? Weiter zur Botschaft →</span>
+          <div style="height:40px"></div>
+          <p class="r-kick">Der Weg</p>
+          <p class="r-title">Sechs Stationen. Eine Schlussfolgerung.</p>
+          <div class="m-line"></div><div class="m-line w85"></div>
+          <div style="height:60px"></div>
+        </div>
+      </div>
+      <p class="scroll-tip">↕ im Handy scrollen</p>
+    </div>
+    <div>
+      <h4 style="margin-top:0">So wäre die Reihenfolge</h4>
+      <ol class="order">
+        <li><b>Goldener Hinweis</b> bleibt, wie er ist.</li>
+        <li><b>„Bisher“-Karte</b> direkt darunter. Die neue Zeile blendet golden ein, die älteren stehen darüber. Bei Beispiel 1 steht dort nur eine Zeile.</li>
+        <li><b>„Weiter zu Beispiel N“</b> als heller Hauptknopf, wie heute.</li>
+        <li><b>„Direkt die ganze Reise beginnen“</b> als umrandeter zweiter Knopf, wie heute.</li>
+        <li><b>Optional:</b> eine kleine Textzeile „Schon überzeugt? Weiter zur Botschaft →“ (Option B3). Ich würde sie erst ab Beispiel 3 zeigen, damit niemand nach dem Kaffee schon aussteigt.</li>
+      </ol>
+      <p class="note" style="margin-top:1rem"><b>Bei Beispiel 5</b> ist es anders, weil danach kein Beispiel mehr kommt: Die „Bisher“-Karte wird zur Leiter mit allen fünf Zeilen, und statt „Weiter zu Beispiel …“ kommt die Weggabelung „Und jetzt?“. Das siehst du in den drei Varianten unten, jeweils ganz oben im Handy.</p>
+    </div>
+  </div>
+
+  <!-- ===== B ===== -->
+  <h3 style="margin-top:3rem">B · Was kommt unter den Beispielen?</h3>
+  <p class="part-intro" style="margin-bottom:1rem">Heute folgen nach Beispiel 5 drei Blöcke: die Karte „Der Weg“, das „Vorwort“ und „Die Beweiskette“. Das Problem: <b>Die Schlussfolgerung steht dreimal da</b> (Beispiel 5, Vorwort, Beweiskette), <b>„Bevor die Reise beginnt“ kommt erst, nachdem man schon fünf Beispiele gelesen hat</b>, und es gibt <b>drei Knöpfe zu Station I</b>. Das sind etwa vier Handy-Bildschirme ohne neuen Gedanken. Wichtig: <b>Das Vorwort ist Originaltext der Reise</b> und steht sonst nirgends auf der Seite. Es darf also umziehen, aber nicht verschwinden und nicht verändert werden.</p>
+
+  <div class="vgrid">
+    <!-- TODAY -->
+    <div class="vcol">
+      <span class="tag today">Heute</span>
+      <h3 style="margin-top:.4rem">So ist es jetzt</h3>
+      <p class="vsub">Nach Beispiel 5: Karte, Vorwort, Beweiskette, Ende.</p>
+      <div class="phone scroll">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="r">
+          <div class="r-bam"><small>Alle Hinweise zusammen zeigen:</small><p>Weder der Zufall noch eine geistlose Kraft … Das kann nur ein allmächtiger und allwissender Schöpfer.</p></div>
+          <span class="ann bad">Schlussfolgerung ①</span>
+          <span class="r-next">Die ganze Reise beginnen →</span>
+          <span class="ann bad">Knopf zu Station I ①</span>
+          <span class="r-alt">Ich habe eine bestimmte Frage</span>
+        </div>
+        <div class="r-sec">
+          <p class="r-kick">Der Weg</p>
+          <p class="r-title">Sechs Stationen. Eine Schlussfolgerung.</p>
+          <div class="r-path">
+            <div class="r-st" data-n="I"><small>Station 1 · 2 Min.</small><b>Kann etwas aus dem Nichts entstehen?</b><p>Ein leerer Raum, ein Stuhl …</p></div>
+            <div class="r-st" data-n="II"><small>Station 2 · 6 Min.</small><b>Könnte das Universum sich selbst verursacht haben?</b><p>Oder existiert es ewig? …</p></div>
+            <div class="r-st" data-n="III"><small>Station 3 · 9 Min.</small><b>Kraft, Zufall — oder Schöpfer?</b><p>Wer hat den ersten Dominostein umgeworfen? …</p></div>
+            <div class="r-st" data-n="IV"><small>Station 4 · 6 Min.</small><b>Die Eigenschaften der Ersten Ursache</b><p>Welche Eigenschaften muss der Schöpfer besitzen …</p></div>
+            <div class="r-st" data-n="V"><small>Station 5 · 12 Min.</small><b>Die Botschaft</b><p>Gibt es einen religiösen Text …</p></div>
+            <div class="r-st" data-n="VI"><small>Station 6 · 13 Min.</small><b>Der neue Anfang</b><p>Was diese Botschaft lehrt …</p></div>
+          </div>
+          <span class="r-gold">Mit Station I beginnen →</span>
+          <span class="ann bad">Knopf zu Station I ②</span>
+        </div>
+        <div class="r-sec">
+          <p class="r-kick">Vorwort</p>
+          <p class="r-title">Bevor die Reise beginnt</p>
+          <span class="ann bad">„Bevor“, aber nach 5 Beispielen</span>
+          <p class="r-line" style="color:var(--ink)">Was wäre, wenn du unwiderlegbare Beweise in den Händen hältst, dass das Universum einen Schöpfer haben muss? …</p>
+          <p class="r-line">Diese Webseite führt dich Schritt für Schritt durch eine logische Argumentationskette, die zeigt: …</p>
+          <p class="r-line">Die einzig logische Schlussfolgerung für das Universum und den Ursprung des Lebens ist ein allmächtiger Schöpfer. …</p>
+          <span class="ann bad">Schlussfolgerung ②</span>
+          <p class="r-line">Die Argumentationskette gründet auf notwendigen Wahrheiten der Logik. …</p>
+        </div>
+        <div class="r-sec">
+          <p class="r-kick">Die Beweiskette</p>
+          <p class="r-title">Vom Nichts zur Ersten Ursache</p>
+          <ul class="r-chain">
+            <li><small>Prämisse 1</small>Aus dem Nichts entsteht nichts.</li>
+            <li><small>Prämisse 2</small>Das Universum begann zu existieren.</li>
+            <li><small>Prämisse 3</small>Es kann sich nicht selbst verursacht haben, nicht ewig sein und nicht durch Zufall entstanden sein.</li>
+            <li class="c"><small>Schlussfolgerung</small>Es gibt eine notwendige, willentlich handelnde Erste Ursache.</li>
+            <li><small>Ihre Eigenschaften</small>Ewig · allmächtig · allwissend · einzig.</li>
+            <li><small>Die Frage</small>Welche Botschaft beschreibt genau diese Ursache?</li>
+          </ul>
+          <span class="ann bad">Schlussfolgerung ③</span>
+          <div class="r-end"><p class="r-kick" style="margin:0">Finde es heraus</p><p>Die Antwort steht am Ende der Reise.</p><span class="r-gold">Mit Station I beginnen →</span><span class="ann bad">Knopf zu Station I ③</span></div>
+        </div>
+        <div class="r-foot"><b>✦ Die Erste Ursache</b>Station I · II · III · IV · V · VI · Fragen · Ressourcen</div>
+      </div>
+      <p class="scroll-tip">↕ im Handy scrollen</p>
+      <ul class="vlist"><li class="m">Schlussfolgerung 3× auf einer Seite</li><li class="m">Vorwort an der falschen Stelle</li><li class="m">3 Knöpfe zu Station I, keiner zu Station V</li></ul>
+    </div>
+
+    <!-- V1 -->
+    <div class="vcol">
+      <span class="tag done">✓ Variante 1 · gebaut</span>
+      <h3 style="margin-top:.4rem">Gabelung + eine Karte</h3>
+      <p class="vsub">Leiter und Gabelung nach Beispiel 5, dann nur noch die Karte. Jede Station zeigt ihren Schritt der Beweiskette. Das Vorwort zieht an den Anfang von Station I.</p>
+      <div class="phone scroll">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="r">
+          <div class="r-bam"><small>Alle Hinweise zusammen zeigen:</small><p>Weder der Zufall noch eine geistlose Kraft … Das kann nur ein allmächtiger und allwissender Schöpfer.</p></div>
+          <span class="ann ok">Leiter statt „Bisher“-Karte</span>
+          <ol class="r-ladder">
+            <li>Kaffee: das Universum kann nicht ewig sein</li>
+            <li>Uhr: etwas hat es in Gang gesetzt</li>
+            <li>Geliehenes Buch: eine Ursache ohne Ursache</li>
+            <li>Haus: das Universum braucht einen Schöpfer</li>
+            <li style="margin-bottom:.3rem">Affe &amp; DNA: Zufall erklärt das Leben nicht</li>
+          </ol>
+          <p class="r-fork-q">Und jetzt?</p>
+          <span class="ann ok">Gabelung statt eines Knopfs</span>
+          <div class="m-choose">
+            <div class="m-card hl"><span class="ic">✦</span><div><b>Das überzeugt mich. Welche Botschaft beschreibt diesen Schöpfer?</b><small>Station V · 12 Min.</small></div><span class="go">→</span></div>
+            <div class="m-card"><span class="ic">🧭</span><div><b>Ich will jeden Schritt genau prüfen</b><small>Die ganze Reise ab Station I · 48 Min.</small></div><span class="go">→</span></div>
+            <div class="m-card"><span class="ic">?</span><div><b>Ich habe noch einen Einwand</b><small>Alle Fragen</small></div><span class="go">→</span></div>
+          </div>
+        </div>
+        <div class="r-sec" style="margin-top:1rem">
+          <p class="r-kick">Der Weg</p>
+          <p class="r-title">Sechs Stationen. Eine Schlussfolgerung.</p>
+          <span class="ann ok">Beweiskette steckt jetzt in den Karten</span>
+          <div class="r-path">
+            <div class="r-st" data-n="I"><small>Station 1 · 2 Min. · inkl. Vorwort</small><b>Kann etwas aus dem Nichts entstehen?</b><span class="prem">Aus dem Nichts entsteht nichts.</span></div>
+            <div class="r-st" data-n="II"><small>Station 2 · 6 Min.</small><b>Könnte das Universum sich selbst verursacht haben?</b><span class="prem">Das Universum begann zu existieren.</span></div>
+            <div class="r-st" data-n="III"><small>Station 3 · 9 Min.</small><b>Kraft, Zufall — oder Schöpfer?</b><span class="prem">Weder eine geistlose Kraft noch der Zufall.</span></div>
+            <div class="r-st" data-n="IV"><small>Station 4 · 6 Min.</small><b>Die Eigenschaften der Ersten Ursache</b><span class="prem">Ewig · allmächtig · allwissend · einzig.</span></div>
+            <div class="r-st entry" data-n="V"><small>Station 5 · 12 Min.</small><b>Die Botschaft</b><span class="prem">Welche Botschaft beschreibt genau diese Ursache?</span><span class="m-entry" style="margin-top:.4rem">Einstieg, wenn du an Gott glaubst</span></div>
+            <div class="r-st" data-n="VI"><small>Station 6 · 13 Min.</small><b>Der neue Anfang</b><span class="prem">Was diese Botschaft lehrt – und wie es weitergeht.</span></div>
+          </div>
+          <span class="r-gold">Mit Station I beginnen →</span>
+          <span class="r-textlink">Ich habe eine bestimmte Frage</span>
+        </div>
+        <div class="r-foot"><b>✦ Die Erste Ursache</b>Station I · II · III · IV · V · VI · Fragen · Ressourcen</div>
+      </div>
+      <p class="scroll-tip">↕ im Handy scrollen</p>
+      <ul class="vlist"><li class="p">Etwa halb so lang wie heute</li><li class="p">Schlussfolgerung 1×, dann eine echte Wahl</li><li class="p">Vorwort steht dort, wo es hingehört: vor Station I</li><li class="m">Die Beweiskette als eigener Block fällt weg (ihr Inhalt lebt in den Karten)</li></ul>
+    </div>
+
+    <!-- V2 -->
+    <div class="vcol">
+      <span class="tag alt">Variante 2 · wenig Umbau</span>
+      <h3 style="margin-top:.4rem">Nur die Reihenfolge reparieren</h3>
+      <p class="vsub">Alle Texte bleiben auf der Startseite. Das Vorwort rückt vor die Karte, die Beweiskette fällt weg, weil die Leiter ihre Aufgabe übernimmt.</p>
+      <div class="phone scroll">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="r">
+          <div class="r-bam"><small>Alle Hinweise zusammen zeigen:</small><p>Weder der Zufall noch eine geistlose Kraft … Das kann nur ein allmächtiger und allwissender Schöpfer.</p></div>
+          <ol class="r-ladder">
+            <li>Kaffee: das Universum kann nicht ewig sein</li>
+            <li>Uhr: etwas hat es in Gang gesetzt</li>
+            <li>Geliehenes Buch: eine Ursache ohne Ursache</li>
+            <li>Haus: das Universum braucht einen Schöpfer</li>
+            <li style="margin-bottom:.3rem">Affe &amp; DNA: Zufall erklärt das Leben nicht</li>
+          </ol>
+          <span class="r-next" style="margin-top:.6rem">Das überzeugt mich: weiter zur Botschaft →</span>
+          <span class="r-alt">Jeden Schritt prüfen: die ganze Reise</span>
+        </div>
+        <div class="r-sec" style="margin-top:1rem">
+          <p class="r-kick">Vorwort</p>
+          <p class="r-title">Bevor die Reise beginnt</p>
+          <span class="ann ok">jetzt vor der Karte, als Überleitung</span>
+          <p class="r-line" style="color:var(--ink)">Was wäre, wenn du unwiderlegbare Beweise in den Händen hältst, dass das Universum einen Schöpfer haben muss? …</p>
+          <p class="r-line">Diese Webseite führt dich Schritt für Schritt durch eine logische Argumentationskette, die zeigt: …</p>
+          <p class="r-line">Die Argumentationskette gründet auf notwendigen Wahrheiten der Logik. …</p>
+        </div>
+        <div class="r-sec">
+          <p class="r-kick">Der Weg</p>
+          <p class="r-title">Sechs Stationen. Eine Schlussfolgerung.</p>
+          <div class="r-path">
+            <div class="r-st" data-n="I"><small>Station 1 · 2 Min.</small><b>Kann etwas aus dem Nichts entstehen?</b></div>
+            <div class="r-st" data-n="II"><small>Station 2 · 6 Min.</small><b>Könnte das Universum sich selbst verursacht haben?</b></div>
+            <div class="r-st" data-n="III"><small>Station 3 · 9 Min.</small><b>Kraft, Zufall — oder Schöpfer?</b></div>
+            <div class="r-st" data-n="IV"><small>Station 4 · 6 Min.</small><b>Die Eigenschaften der Ersten Ursache</b></div>
+            <div class="r-st entry" data-n="V"><small>Station 5 · 12 Min.</small><b>Die Botschaft</b><span class="m-entry" style="margin-top:.3rem">Einstieg, wenn du an Gott glaubst</span></div>
+            <div class="r-st" data-n="VI"><small>Station 6 · 13 Min.</small><b>Der neue Anfang</b></div>
+          </div>
+          <span class="r-gold">Mit Station I beginnen →</span>
+        </div>
+        <div class="r-foot"><b>✦ Die Erste Ursache</b>Station I · II · III · IV · V · VI · Fragen · Ressourcen</div>
+      </div>
+      <p class="scroll-tip">↕ im Handy scrollen</p>
+      <ul class="vlist"><li class="p">Kleinste Änderung, Vorwort bleibt auf der Startseite</li><li class="p">Logische Reihenfolge: Vorwort → Weg → Start</li><li class="m">Das Vorwort wiederholt die Schlussfolgerung direkt nach Beispiel 5</li><li class="m">Seite bleibt recht lang</li></ul>
+    </div>
+
+    <!-- V3 -->
+    <div class="vcol">
+      <span class="tag alt">Variante 3 · am kürzesten</span>
+      <h3 style="margin-top:.4rem">Die Gabelung ist das Ende</h3>
+      <p class="vsub">Nach der Gabelung kommt fast nichts mehr: Karte und Vorwort sind zum Aufklappen da, für alle, die sie suchen.</p>
+      <div class="phone scroll">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="r">
+          <div class="r-bam"><small>Alle Hinweise zusammen zeigen:</small><p>Weder der Zufall noch eine geistlose Kraft … Das kann nur ein allmächtiger und allwissender Schöpfer.</p></div>
+          <ol class="r-ladder">
+            <li>Kaffee: das Universum kann nicht ewig sein</li>
+            <li>Uhr: etwas hat es in Gang gesetzt</li>
+            <li>Geliehenes Buch: eine Ursache ohne Ursache</li>
+            <li>Haus: das Universum braucht einen Schöpfer</li>
+            <li style="margin-bottom:.3rem">Affe &amp; DNA: Zufall erklärt das Leben nicht</li>
+          </ol>
+          <p class="r-fork-q">Und jetzt?</p>
+          <div class="m-choose">
+            <div class="m-card hl"><span class="ic">✦</span><div><b>Das überzeugt mich. Welche Botschaft beschreibt diesen Schöpfer?</b><small>Station V · 12 Min.</small></div><span class="go">→</span></div>
+            <div class="m-card"><span class="ic">🧭</span><div><b>Ich will jeden Schritt genau prüfen</b><small>Die ganze Reise ab Station I · 48 Min.</small></div><span class="go">→</span></div>
+            <div class="m-card"><span class="ic">?</span><div><b>Ich habe noch einen Einwand</b><small>Alle Fragen</small></div><span class="go">→</span></div>
+          </div>
+          <div style="height:1.2rem"></div>
+          <span class="ann info">zum Aufklappen</span>
+          <div class="r-fold"><div><b>Alle sechs Stationen</b><br>Der Weg im Überblick · 48 Min.</div><span>▾</span></div>
+          <div class="r-fold"><div><b>Vorwort</b><br>Bevor die Reise beginnt</div><span>▾</span></div>
+        </div>
+        <div class="r-foot"><b>✦ Die Erste Ursache</b>Station I · II · III · IV · V · VI · Fragen · Ressourcen</div>
+      </div>
+      <p class="scroll-tip">↕ im Handy scrollen</p>
+      <ul class="vlist"><li class="p">Die Seite endet mit einer klaren Entscheidung</li><li class="p">Am kürzesten, nichts wird doppelt gesagt</li><li class="m">Die Karte ist ein starkes Bild und wäre versteckt</li><li class="m">Aufgeklappte Inhalte werden selten gelesen</li></ul>
+    </div>
+  </div>
+
+  <h3 style="margin-top:3rem">Wohin mit dem Vorwort?</h3>
+  <p class="note" style="margin:.3rem 0 0">Gilt für Variante 1 und 3. Der Text bleibt in jedem Fall Wort für Wort gleich.</p>
+  <div class="vorwort-opts">
+    <div class="is-rec"><b>An den Anfang von Station I (empfohlen)</b>„Vorwort · Bevor die Reise beginnt“ steht über dem ersten Gedankenexperiment von Station I. Wer die Reise startet, liest es genau dann. Station I ist mit 2 Min. die kürzeste, das Vorwort passt gut dazu. Die Zeitangabe würde dann auf ca. 3 Min. steigen.</div>
+    <div><b>Als eigene Seite</b><code>vorwort.html</code>, verlinkt im Fußbereich und auf der Karte. Sauber getrennt, aber kaum jemand öffnet eine Seite, die „Vorwort“ heißt.</div>
+    <div><b>Aufklappbar auf der Startseite</b>Wie in Variante 3. Bleibt auf der Startseite, aber verschwindet hinter einem Klick.</div>
+  </div>
+
+  <div class="rec-box" style="margin-top:2rem">
+    <h3>Meine Empfehlung</h3>
+    <ol>
+      <li><b>A:</b> deine Reihenfolge, genau so: goldener Hinweis → „Bisher“ → „Weiter zu Beispiel N“ → „Direkt die ganze Reise beginnen“. Die Zeile „Schon überzeugt?“ erst ab Beispiel 3.</li>
+      <li><b>B: Variante 1.</b> Nach Beispiel 5 Leiter und Gabelung, darunter nur noch die Karte mit den Schritten der Beweiskette in den Karten und der Markierung bei Station V. Der Block „Beweiskette“ entfällt als eigener Block.</li>
+      <li><b>Vorwort:</b> an den Anfang von Station I.</li>
+    </ol>
+    <p class="note" style="margin-top:.8rem">Die Zeilen auf den Karten in Variante 1 stammen zum größten Teil aus der heutigen Beweiskette (Prämisse 1, Prämisse 2, Eigenschaften, Frage). Die Zeilen für Station III und VI sind neu formuliert und brauchen dein OK.</p>
+  </div>
+</section>
+
+<!-- ======================================================= PART 8 (v4) -->
+<section class="part" id="p8" lang="de">
+  <div class="part-head"><span class="part-num">8</span><h2>Neuer Kopfbereich: These + „Wähle deinen Weg“</h2><span class="tag done">✓ Gebaut: B mit den Karten aus A</span></div>
+  <p class="part-intro">Dein Vorschlag: oben zuerst Titel und Frage, dann die Argumentationskette aus dem Vorwort (Liste + Schlussfolgerung), dann eine Wahl zwischen den <b>5 kurzen Beispielen</b> und den <b>6 Stationen</b>. Unten siehst du das heute Gebaute zum Vergleich und drei Arten, das darzustellen. Alle Handys lassen sich scrollen. Die rote Linie zeigt ungefähr, wo auf einem normalen Handy (375×812) der erste Bildschirm endet; die Entwürfe sind etwa 80 % so groß wie ein echtes Handy.</p>
+
+  <div class="finding"><b>Gut zu wissen:</b> Der Text der Liste und der Schlussfolgerung ist <b>Originaltext aus dem Vorwort</b>. Er steht seit Variante 1 am Anfang von Station I. Auf der Startseite würde er Wort für Wort zitiert, mit derselben Schreibweise. Neu formuliert sind nur „Wähle deinen Weg“ und die kurzen Texte in den Karten. Dein Satz zu den 6 Stationen endete bei „wenn du in …“. Ich habe ihn als <b>„Wenn du in die Tiefe gehen willst“</b> ergänzt; das kannst du ändern.</div>
+
+  <div class="vgrid">
+    <!-- TODAY -->
+    <div class="vcol">
+      <span class="tag today">Heute (gebaut)</span>
+      <h3 style="margin-top:.4rem">Titelkarte 1A</h3>
+      <p class="vsub">Frage, ein Satz Prämisse, Zeiten, ein Knopf. Das erste Beispiel ist noch auf dem ersten Bildschirm.</p>
+      <div class="phone scroll">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="h-head">
+          <p class="h-kick">✦ Die Erste Ursache · Die Reise zum Anfang von allem</p>
+          <p class="h-h1">Gibt es einen Schöpfer?</p>
+          <p class="h-p">Eine Reise in kleinen, logischen Schritten: vom Nichts über den Anfang des Universums bis zur Frage, welche Botschaft diesen Schöpfer beschreibt.</p>
+          <div class="m-chips"><span class="m-chip"><b>5 Beispiele</b> · ca. 5 Min.</span><span class="m-chip"><b>6 Stationen</b> · ca. 48 Min.</span></div>
+          <span class="r-gold">Mit Beispiel 1 beginnen ↓</span>
+          <span class="h-believer">Du glaubst schon an Gott? Welche Botschaft beschreibt ihn? →</span>
+        </div>
+        <div class="h-ex">
+          <p class="h-p" style="font-size:.78rem;color:rgba(244,241,231,.7)">Fünf Beispiele, Schritt für Schritt. Am Ende ergibt sich ein klares Bild.</p>
+          <div class="m-tabs"><span class="m-tab on">1 ☕ Der Kaffee</span><span class="m-tab">2 🔋 Die Uhr</span><span class="m-tab">3 📖</span></div>
+          <div class="m-hook" style="margin-top:.8rem"><small>Eine Frage an dich</small><p>Hältst du es für möglich, dass ein Kaffee nach einer Ewigkeit auf dem Tisch noch heiß ist?</p></div>
+          <div class="m-line"></div><div class="m-line w85"></div><div class="m-line w70"></div>
+        </div>
+      </div>
+      <p class="scroll-tip">↕ im Handy scrollen</p>
+      <ul class="vlist"><li class="p">Schnell bei den Beispielen</li><li class="m">Sagt nicht, <i>was</i> gezeigt wird</li><li class="m">Die Wahl zwischen den Wegen ist nur als Zeiten-Chips da</li></ul>
+    </div>
+
+    <!-- A -->
+    <div class="vcol">
+      <span class="tag rec">Variante A · wie dein Text</span>
+      <h3 style="margin-top:.4rem">These, dann zwei Wege untereinander</h3>
+      <p class="vsub">Genau deine Reihenfolge. Zwei große Karten, die kurze Variante als goldene Hauptwahl, darunter der Link für Gläubige.</p>
+      <div class="phone scroll">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="h-head">
+          <p class="h-kick">✦ Die Erste Ursache · Die Reise zum Anfang von allem</p>
+          <p class="h-h1">Gibt es einen Schöpfer?</p>
+          <p class="h-p">Diese Webseite führt dich Schritt für Schritt durch eine logische Argumentationskette, die zeigt:</p>
+          <ul class="h-list">
+            <li>Das Universum kann sich nicht selbst erschaffen haben.</li>
+            <li>Es kann nicht ewig existieren.</li>
+            <li>Und es kann nicht aus dem Nichts entstanden sein.</li>
+          </ul>
+          <p class="h-concl">Die einzig logische Schlussfolgerung für das Universum und den Ursprung des Lebens ist ein allmächtiger Schöpfer. Weder Zufall noch eine geistlose Kraft können dafür verantwortlich sein.</p>
+          <p class="h-choose-t">Wähle deinen Weg</p>
+          <div class="h-card main"><div class="t"><b>5 kurze Beispiele</b><span class="min">ca. 5 Min.</span></div><p>Wenn du wenig Zeit hast: die wichtigsten Schlussfolgerungen, an Beispielen aus dem Alltag.</p><span class="go">Mit Beispiel 1 beginnen ↓</span></div>
+          <div class="h-card"><div class="t"><b>6 Stationen</b><span class="min">ca. 48 Min.</span></div><p>Wenn du in die Tiefe gehen willst: die ganze Reise, jeder Schritt einzeln begründet.</p><span class="go">Mit Station I beginnen →</span></div>
+          <span class="h-believer">Du glaubst schon an Gott? Welche Botschaft beschreibt ihn? →</span>
+        </div>
+        <div class="h-ex">
+          <div class="m-tabs"><span class="m-tab on">1 ☕ Der Kaffee</span><span class="m-tab">2 🔋 Die Uhr</span><span class="m-tab">3 📖</span></div>
+          <div class="m-hook"><small>Eine Frage an dich</small><p>Hältst du es für möglich, dass ein Kaffee …?</p></div>
+          <div class="m-line"></div><div class="m-line w85"></div>
+        </div>
+      </div>
+      <p class="scroll-tip">↕ im Handy scrollen</p>
+      <ul class="vlist"><li class="p">Sagt sofort, was die Seite zeigt und wohin sie führt</li><li class="p">Echte Wahl mit Zeit und Grund</li><li class="m">Nur die erste Karte passt auf den ersten Bildschirm, die zweite liegt darunter</li><li class="m">Das erste Beispiel rutscht auf den 2.–3. Bildschirm</li></ul>
+    </div>
+
+    <!-- B -->
+    <div class="vcol">
+      <span class="tag done">✓ Gebaut (mit den Karten aus A)</span>
+      <h3 style="margin-top:.4rem">Kompakt: Liste als Ausschluss, Wege nebeneinander</h3>
+      <p class="vsub">Derselbe Text, aber die drei Sätze als „✕“-Zeilen, die Schlussfolgerung im goldenen Rahmen und die zwei Wege als Kacheln nebeneinander. So passen beide Wege auf den ersten Bildschirm.</p>
+      <div class="phone scroll">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="h-head compact">
+          <p class="h-kick">✦ Die Erste Ursache · Die Reise zum Anfang von allem</p>
+          <p class="h-h1">Gibt es einen Schöpfer?</p>
+          <p class="h-p">Diese Webseite führt dich Schritt für Schritt durch eine logische Argumentationskette, die zeigt:</p>
+          <ul class="h-list x">
+            <li>Das Universum kann sich nicht selbst erschaffen haben.</li>
+            <li>Es kann nicht ewig existieren.</li>
+            <li>Und es kann nicht aus dem Nichts entstanden sein.</li>
+          </ul>
+          <p class="h-concl box">Die einzig logische Schlussfolgerung für das Universum und den Ursprung des Lebens ist <b>ein allmächtiger Schöpfer</b>. Weder Zufall noch eine geistlose Kraft können dafür verantwortlich sein.</p>
+          <p class="h-choose-k">Wähle deinen Weg</p>
+          <div class="h-row" style="margin-top:.45rem">
+            <div class="h-card main"><b>5 kurze Beispiele</b><span class="min">ca. 5 Min. · wenig Zeit</span><p>Wenig Zeit? Die wichtigsten Schlussfolgerungen.</p></div>
+            <div class="h-card"><b>6 Stationen</b><span class="min">ca. 48 Min. · in die Tiefe</span><p>In die Tiefe: jeder Schritt einzeln begründet.</p></div>
+          </div>
+          <span class="h-believer">Du glaubst schon an Gott? Welche Botschaft beschreibt ihn? →</span>
+        </div>
+        <div class="h-ex">
+          <div class="m-tabs"><span class="m-tab on">1 ☕ Der Kaffee</span><span class="m-tab">2 🔋 Die Uhr</span><span class="m-tab">3 📖</span></div>
+          <div class="m-hook"><small>Eine Frage an dich</small><p>Hältst du es für möglich, dass ein Kaffee …?</p></div>
+          <div class="m-line"></div><div class="m-line w85"></div>
+        </div>
+      </div>
+      <p class="scroll-tip">↕ im Handy scrollen</p>
+      <ul class="vlist"><li class="p">Der Text wird auf einen Blick erfassbar</li><li class="p">Beide Wege passen auf den ersten Bildschirm</li><li class="m">In den Kacheln ist nur Platz für Titel, Zeit und ein Stichwort</li><li class="m">Das „✕“ ist eine Gestaltung des Originaltexts, der Wortlaut bleibt aber gleich</li></ul>
+    </div>
+
+    <!-- C -->
+    <div class="vcol">
+      <span class="tag alt">Variante C · drei Wege</span>
+      <h3 style="margin-top:.4rem">Drei Wege, Gläubige als eigene Karte</h3>
+      <p class="vsub">Wie A, aber der Link für Gläubige wird zur dritten Wahl mit eigener Zeit. Jeder Besucher sieht sich in einer Karte wieder.</p>
+      <div class="phone scroll">
+        <div class="bar"><div class="brand">✦ <span>Die Erste Ursache</span></div><div class="burger"><i></i></div></div>
+        <div class="h-head">
+          <p class="h-kick">✦ Die Erste Ursache · Die Reise zum Anfang von allem</p>
+          <p class="h-h1">Gibt es einen Schöpfer?</p>
+          <p class="h-p">Diese Webseite führt dich Schritt für Schritt durch eine logische Argumentationskette, die zeigt:</p>
+          <ul class="h-list">
+            <li>Das Universum kann sich nicht selbst erschaffen haben.</li>
+            <li>Es kann nicht ewig existieren.</li>
+            <li>Und es kann nicht aus dem Nichts entstanden sein.</li>
+          </ul>
+          <p class="h-concl">Die einzig logische Schlussfolgerung für das Universum und den Ursprung des Lebens ist ein allmächtiger Schöpfer. Weder Zufall noch eine geistlose Kraft können dafür verantwortlich sein.</p>
+          <p class="h-choose-t">Wähle deinen Weg</p>
+          <div class="m-choose">
+            <div class="m-card hl"><span class="ic">⏱</span><div><b>5 kurze Beispiele</b><small>Wenig Zeit? Die wichtigsten Schlussfolgerungen · ca. 5 Min.</small></div><span class="go">↓</span></div>
+            <div class="m-card"><span class="ic">🧭</span><div><b>6 Stationen</b><small>In die Tiefe: die ganze Reise · ca. 48 Min.</small></div><span class="go">→</span></div>
+            <div class="m-card"><span class="ic">✦</span><div><b>Ich glaube schon an Gott</b><small>Welche Botschaft beschreibt ihn? · Station V &amp; VI · ca. 25 Min.</small></div><span class="go">→</span></div>
+          </div>
+        </div>
+        <div class="h-ex" style="padding-top:1rem">
+          <div class="m-tabs"><span class="m-tab on">1 ☕ Der Kaffee</span><span class="m-tab">2 🔋 Die Uhr</span><span class="m-tab">3 📖</span></div>
+          <div class="m-hook"><small>Eine Frage an dich</small><p>Hältst du es für möglich, dass ein Kaffee …?</p></div>
+          <div class="m-line"></div><div class="m-line w85"></div>
+        </div>
+      </div>
+      <p class="scroll-tip">↕ im Handy scrollen</p>
+      <ul class="vlist"><li class="p">Gläubige werden genauso ernst genommen wie die anderen</li><li class="p">Ersetzt später den „Wo stehst du?“-Wähler (2A)</li><li class="m">Die dritte Karte liegt schon unter dem ersten Bildschirm</li><li class="m">Drei Wahlmöglichkeiten brauchen mehr Lesezeit</li></ul>
+    </div>
+  </div>
+
+  <div class="rec-box" style="margin-top:2rem">
+    <h3>Meine Empfehlung: Variante B</h3>
+    <ol>
+      <li><b>Dein Text kommt nach oben</b>, Wort für Wort aus dem Vorwort. Er ersetzt den heutigen Prämissen-Satz der Titelkarte.</li>
+      <li><b>Die drei Sätze als „✕“-Zeilen</b> und die Schlussfolgerung im goldenen Rahmen. So erfasst man die Argumentation in Sekunden, ohne dass ein Wort geändert wird.</li>
+      <li><b>Zwei Kacheln nebeneinander</b>: „5 kurze Beispiele · ca. 5 Min. · wenig Zeit“ (golden, scrollt zu den Beispielen) und „6 Stationen · ca. 48 Min. · in die Tiefe“ (führt zu Station I). Darunter bleibt der Link für Gläubige. Nur in dieser Variante passen beide Wege auf den ersten Bildschirm.</li>
+      <li>Wenn dir Gläubige als gleichwertiger Weg wichtig sind, nimm stattdessen <b>Variante C</b>.</li>
+    </ol>
+    <p class="note" style="margin-top:.8rem">Folge für die Seite: Das erste Beispiel ist nicht mehr auf dem ersten Bildschirm. Das ist bei allen drei Varianten so und der Preis dafür, dass oben die These und die Wahl stehen. Die Zeiten-Chips der Titelkarte fallen weg, weil die Zeiten jetzt in den Karten stehen.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="doc">Draft only. Nothing on the live site or in <code>website/</code> was changed. · entwuerfe/startseite-wegfuehrung-optionen.html</footer>
+
+<script>
+(function () {
+  var R = {
+    doubter: {
+      today: [
+        ["warn", "Lands on the coffee example", "No title, no premise, no time: does not know what they started"],
+        ["ok", "Reads 5 examples", "Mid-argument, but the hooks work"],
+        ["ok", "\"Die ganze Reise beginnen\" → Station I", ""],
+        ["ok", "Stations I–VI", "Journey map shows times, but only further down"],
+        ["goal", "Station VI: Der neue Anfang", ""]
+      ],
+      todayT: "Route works, but the visitor starts without knowing it's ≈ 53 min",
+      next: [
+        ["ok", "Title card: \"Gibt es einen Schöpfer?\"", "Premise + 5 min / 48 min chips: knows what they're in"],
+        ["ok", "Mit Beispiel 1 beginnen → 5 examples", "The \"Bisher\" card collects each conclusion; the ladder at example 5"],
+        ["ok", "Fork: \"Ich will jeden Schritt genau prüfen\"", "Or the 1st card, if already convinced"],
+        ["ok", "Stations I–VI", ""],
+        ["goal", "Station VI: Der neue Anfang", ""]
+      ],
+      nextT: "Same route, <b>≈ 53 min</b>, but chosen knowingly"
+    },
+    believer: {
+      today: [
+        ["bad", "Lands on 5 examples that prove a Creator", "Already agrees, and nothing says the site goes further"],
+        ["bad", "After example 5: \"Die ganze Reise beginnen\" → Station I", "Sent back to the start"],
+        ["warn", "Stations I–IV: 23 min of arguments they already accept", "Many will leave here"],
+        ["goal", "Station V: Die Botschaft (if still here)", ""],
+        ["goal", "Station VI", ""]
+      ],
+      todayT: "Reaches the message only after <b>≈ 28 min</b> of known ground, or never",
+      next: [
+        ["ok", "Title card (live) → link \"Du glaubst schon an Gott? Welche Botschaft beschreibt ihn?\"", "Option B1"],
+        ["ok", "Arrival note on Station V", "Option B5: links to the examples and I–IV, if they want the reasons"],
+        ["goal", "Station V: Die Botschaft", "12 min"],
+        ["goal", "Station VI: Der neue Anfang", "13 min"]
+      ],
+      nextT: "Reaches the message in <b>≈ 1 min</b>, whole route ≈ 26 min"
+    },
+    quick: {
+      today: [
+        ["warn", "Lands on the coffee example", "Has to read 5 examples to find the 2nd button"],
+        ["warn", "\"Ich habe eine bestimmte Frage\" (end of example 5) or nav \"Fragen\"", ""],
+        ["warn", "Hub with 21 questions, no suggested order", ""],
+        ["bad", "Each answer ends with \"Setze die Reise fort · Station X\"", "No route that leads on to the Koran and Islam"]
+      ],
+      todayT: "No guided way to the message: <b>it depends on luck</b>",
+      next: [
+        ["ok", "Title card → link: \"Ich will kurze Antworten\"", ""],
+        ["ok", "Schnellweg 1/5: Gibt es einen Schöpfer?", "3 min"],
+        ["ok", "2/5: Könnte es mehrere Götter geben?", "4 min"],
+        ["ok", "3/5 + 4/5: Herausforderung des Korans · Wurde der Koran verändert?", "5 min"],
+        ["goal", "5/5: Wie wird man Muslim?", "3 min, then an offer: the whole Reise"]
+      ],
+      nextT: "Guided to Islam in <b>≈ 15 min</b>"
+    },
+    quickthen: {
+      today: [
+        ["warn", "Reads a few answers in the hub", "No route"],
+        ["warn", "Clicks \"Station X\" at the end of one answer", "Enters the journey somewhere in the middle"],
+        ["bad", "Has no overview of what was read and what is missing", "Progress only counts stations, not answers"]
+      ],
+      todayT: "Possible, but <b>unguided</b>",
+      next: [
+        ["ok", "Schnellweg, 5 answers", "≈ 15 min"],
+        ["ok", "End card: \"Jetzt gründlich: die ganze Reise ab Station I\"", "Shows which topics they already know"],
+        ["ok", "Stations I–VI", "Journey progress as today"],
+        ["goal", "Station VI: Der neue Anfang", ""]
+      ],
+      nextT: "Quick first (<b>15 min</b>), then thorough (48 min), with a clear handover"
+    },
+    search: {
+      today: [
+        ["ok", "Lands on frage-wer-hat-gott-erschaffen.html", "Short answer + excerpt work well"],
+        ["warn", "End card: \"Setze die Reise fort · Station IV\"", "Jumps into the middle of the argument"],
+        ["bad", "Station IV without I–III, and no hint of the message after it", ""]
+      ],
+      todayT: "Good answer, <b>weak next step</b>",
+      next: [
+        ["ok", "Lands on frage-wer-hat-gott-erschaffen.html", ""],
+        ["ok", "End card fork: Schnellweg · Station IV · whole Reise", "Times on every choice"],
+        ["ok", "e.g. Station IV → fork at its end", "\"Überzeugt? Welche Botschaft …\" → Station V"],
+        ["goal", "Station V + VI", ""]
+      ],
+      nextT: "One answer becomes a route to the message"
+    }
+  };
+  function render(list, el) {
+    el.innerHTML = list.map(function (r) {
+      return '<li class="' + r[0] + '">' + r[1] + (r[2] ? '<small>' + r[2] + '</small>' : '') + '</li>';
+    }).join('');
+  }
+  function show(p) {
+    var d = R[p];
+    render(d.today, document.getElementById('flowToday'));
+    render(d.next, document.getElementById('flowNew'));
+    document.getElementById('timeToday').innerHTML = d.todayT;
+    document.getElementById('timeNew').innerHTML = d.nextT;
+    document.querySelectorAll('.persona').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.p === p ? 'true' : 'false'); });
+  }
+  document.querySelectorAll('.persona').forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.p); }); });
+  show('doubter');
+})();
+</script>
+<script>
+(function () {
+  var EX = [
+    ["☕", "Kaffee", "das Universum kann nicht ewig sein", "Ein erster Hinweis:", "Das Universum kann nicht seit Ewigkeit existieren.", "Weiter zu Beispiel 2: Die Uhr →"],
+    ["🔋", "Uhr", "etwas hat es in Gang gesetzt", "Ein zweiter Hinweis:", "Das Universum hatte einen Anfang – und etwas hat es in Gang gesetzt.", "Weiter zu Beispiel 3: Das geliehene Buch →"],
+    ["📖", "Geliehenes Buch", "am Anfang steht eine Ursache ohne Ursache", "Ein dritter Hinweis:", "Am Anfang steht eine Ursache, die selbst keine Ursache braucht.", "Weiter zu Beispiel 4: Das Haus →"],
+    ["🏠", "Haus", "das Universum braucht einen Schöpfer", "Alles zeigt in dieselbe Richtung:", "Das Universum braucht einen Schöpfer.", "Weiter zu Beispiel 5: Affe & DNA →"],
+    ["🧬", "Affe & DNA", "Zufall erklärt das Leben nicht", "Alle Hinweise zusammen zeigen:", "Weder der Zufall noch eine geistlose Kraft … Das kann nur ein allmächtiger und allwissender Schöpfer.", "Die ganze Reise beginnen →"]
+  ];
+  var i = 0;
+  var $ = function (id) { return document.getElementById(id); };
+  if (!$("sofarDemo")) return;
+  function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
+  function draw(animate) {
+    var e = EX[i];
+    $("sdStep").textContent = "Ende von Beispiel " + (i + 1) + " / 5";
+    $("sdTabs").innerHTML = EX.map(function (x, k) {
+      return '<span class="m-tab' + (k < i ? " done" : "") + (k === i ? " on" : "") + '">' + (k <= i ? "" : (k + 1) + " ") + x[0] + " " + esc(x[1]) + "</span>";
+    }).join("");
+    $("sdBamS").textContent = e[3];
+    $("sdBamB").textContent = e[4];
+    $("sdList").innerHTML = EX.slice(0, i + 1).map(function (x, k) {
+      return '<li' + (k === i && animate ? ' class="new"' : "") + '>' + esc(x[1]) + ": " + esc(x[2]) + "</li>";
+    }).join("");
+    $("sdNext").textContent = e[5];
+    $("sdAlt").style.visibility = i < 4 ? "visible" : "hidden";
+  }
+  $("sdNext").addEventListener("click", function () { if (i < 4) { i++; draw(true); } });
+  $("sdReset").addEventListener("click", function () { i = 0; draw(true); });
+  draw(false);
+})();
+</script>
+<script>
+/* Fold line: the mock phones are ~80% of a 375x812 phone, so the first screen ends ~650px down */
+document.querySelectorAll('#p8 .phone.scroll').forEach(function (ph) {
+  var f = document.createElement('div');
+  f.className = 'h-fold';
+  f.style.top = '650px';
+  f.innerHTML = '<span>≈ Ende 1. Bildschirm</span>';
+  ph.appendChild(f);
+});
+</script>
+</body>
+</html>

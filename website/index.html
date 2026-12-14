@@ -50,9 +50,9 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="css/fonts.css?v=20261214f">
-  <link rel="stylesheet" href="css/style.css?v=20261214f">
-  <link rel="stylesheet" href="css/home.css?v=20261214f">
+  <link rel="stylesheet" href="css/fonts.css?v=20261214n">
+  <link rel="stylesheet" href="css/style.css?v=20261214n">
+  <link rel="stylesheet" href="css/home.css?v=20261214n">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body class="home">
@@ -90,14 +90,37 @@
 
   <!-- ============ KOPF ============ -->
   <header class="home-head">
-    <p class="home-kicker">Gibt es einen Schöpfer?</p>
-    <h1>Fünf Beispiele, Schritt für Schritt. Am Ende ergibt sich ein klares Bild.</h1>
+    <p class="home-kicker"><span aria-hidden="true">✦</span> Die Erste Ursache · Die Reise zum Anfang von allem</p>
+    <h1>Gibt es einen Schöpfer?</h1>
+    <p class="home-intro">Diese Webseite führt dich Schritt für Schritt durch eine logische Argumentationskette, die zeigt:</p>
+    <ul class="home-thesis">
+      <li>Das Universum kann sich nicht selbst erschaffen haben.</li>
+      <li>Es kann nicht ewig existieren.</li>
+      <li>Und es kann nicht aus dem Nichts entstanden sein.</li>
+    </ul>
+    <p class="home-conclusion">Die einzig logische Schlussfolgerung für das Universum und den Ursprung des Lebens ist <strong>ein allmächtiger Schöpfer</strong>. Weder Zufall noch eine geistlose Kraft können dafür verantwortlich sein.</p>
+
+    <h2 class="home-choose">Wähle deinen Weg</h2>
+    <div class="home-paths">
+      <a class="home-path is-main" href="#beispiele">
+        <span class="home-path-top"><b>5 kurze Beispiele</b><span class="home-path-min">ca. 5 Min.</span></span>
+        <span class="home-path-text">Wenn du wenig Zeit hast: die wichtigsten Schlussfolgerungen, an Beispielen aus dem Alltag.</span>
+        <span class="home-path-go">Mit Beispiel 1 beginnen <span class="arrow" aria-hidden="true">↓</span></span>
+      </a>
+      <a class="home-path" href="kapitel-1.html">
+        <span class="home-path-top"><b>6 Stationen</b><span class="home-path-min">ca. 48 Min.</span></span>
+        <span class="home-path-text">Wenn du in die Tiefe gehen willst: die ganze Reise, jeder Schritt einzeln begründet.</span>
+        <span class="home-path-go">Mit Station I beginnen <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
+    </div>
+    <p class="home-believer"><a href="kapitel-5.html">Du glaubst schon an Gott? Welche Botschaft beschreibt ihn? <span class="arrow" aria-hidden="true">→</span></a></p>
     <div class="resume-banner" id="resumeBanner" hidden></div>
   </header>
 
   <main>
     <!-- ============ BEISPIELE ============ -->
     <section class="examples" id="beispiele" aria-label="Beispiele">
+      <p class="ex-intro">Fünf Beispiele, Schritt für Schritt. Am Ende ergibt sich ein klares Bild.</p>
       <div class="ex-tabs" role="tablist" aria-label="Beispiele">
         <button type="button" class="ex-tab" role="tab" id="tab-kaffee" aria-controls="ex-kaffee" aria-selected="true" tabindex="0"><span class="ex-n" aria-hidden="true">1</span><span aria-hidden="true">☕</span> Der Kaffee</button>
         <button type="button" class="ex-tab" role="tab" id="tab-uhr" aria-controls="ex-uhr" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">2</span><span aria-hidden="true">🔋</span> Die Uhr</button>
@@ -120,6 +143,7 @@
         <p class="ex-line no rv">Selbstverständlich nicht.</p>
         <p class="ex-line t rv">Die Wissenschaft bestätigt es: Das Universum begann heiß und kühlt seitdem ab. Die Reststrahlung dieses Anfangs misst man heute bei nur noch etwa 2,7 Grad über dem absoluten Nullpunkt. <b>Ein Anfang, den man messen kann.</b></p>
         <div class="ex-bam rv"><p class="s">Ein erster Hinweis:</p><p class="b">Das Universum kann nicht seit Ewigkeit existieren.</p></div>
+        <div class="ex-sofar rv"><p class="ex-sofar-label">Bisher</p><ul><li class="is-new">Kaffee — das Universum kann nicht ewig sein</li></ul></div>
         <div class="ex-after rv">
           <button type="button" class="ex-btn ex-btn-main ex-next">Weiter zu Beispiel 2: Die Uhr →</button>
           <a class="ex-btn ex-btn-alt" href="kapitel-1.html">Direkt die ganze Reise beginnen</a>
@@ -139,6 +163,7 @@
         <p class="ex-line no rv">Selbstverständlich nicht.</p>
         <p class="ex-line t rv">Und genauso wenig das Universum. Dass die Sterne heute noch leuchten, zeigt: Die Uhr des Universums wurde irgendwann gestartet. <b>Und wer sie gestartet hat, kann nicht selbst ein Teil von ihr sein.</b></p>
         <div class="ex-bam rv"><p class="s">Ein zweiter Hinweis:</p><p class="b">Das Universum hatte einen Anfang – und etwas hat es in Gang gesetzt.</p></div>
+        <div class="ex-sofar rv"><p class="ex-sofar-label">Bisher</p><ul><li>Kaffee — das Universum kann nicht ewig sein</li><li class="is-new">Uhr — etwas hat es in Gang gesetzt</li></ul></div>
         <div class="ex-after rv">
           <button type="button" class="ex-btn ex-btn-main ex-next">Weiter zu Beispiel 3: Das geliehene Buch →</button>
           <a class="ex-btn ex-btn-alt" href="kapitel-1.html">Direkt die ganze Reise beginnen</a>
@@ -158,9 +183,11 @@
         <p class="ex-line no rv">Selbstverständlich nicht. Eine unendliche Kette macht es nicht leichter, sondern unmöglich.</p>
         <p class="ex-line t rv">Doch du hältst das Buch in den Händen: Du existierst, die Welt existiert. <b>Also muss es am Anfang jemanden geben, der es nicht geliehen hat – eine Ursache, die selbst keine Ursache braucht.</b></p>
         <div class="ex-bam rv"><p class="s">Ein dritter Hinweis:</p><p class="b">Am Anfang steht eine Ursache, die selbst keine Ursache braucht.</p></div>
+        <div class="ex-sofar rv"><p class="ex-sofar-label">Bisher</p><ul><li>Kaffee — das Universum kann nicht ewig sein</li><li>Uhr — etwas hat es in Gang gesetzt</li><li class="is-new">Geliehenes Buch — am Anfang steht eine Ursache ohne Ursache</li></ul></div>
         <div class="ex-after rv">
           <button type="button" class="ex-btn ex-btn-main ex-next">Weiter zu Beispiel 4: Das Haus →</button>
           <a class="ex-btn ex-btn-alt" href="kapitel-1.html">Direkt die ganze Reise beginnen</a>
+          <a class="ex-believer" href="kapitel-5.html">Schon überzeugt? Weiter zur Botschaft <span class="arrow" aria-hidden="true">→</span></a>
         </div>
       </article>
       <article class="ex-panel is-hidden" id="ex-haus" role="tabpanel" aria-labelledby="tab-haus" data-scene="house">
@@ -177,9 +204,11 @@
         <p class="ex-line no rv">Selbstverständlich nicht.</p>
         <p class="ex-line t rv">Und doch behaupten manche genau das vom Universum. Dabei sind die Sterne, die Planeten und die Naturgesetze, nach denen alles funktioniert, so genau aufeinander abgestimmt, wie es kein Baumeister der Welt je könnte.</p>
         <div class="ex-bam rv"><p class="s">Alles zeigt in dieselbe Richtung:</p><p class="b">Das Universum braucht einen Schöpfer.</p></div>
+        <div class="ex-sofar rv"><p class="ex-sofar-label">Bisher</p><ul><li>Kaffee — das Universum kann nicht ewig sein</li><li>Uhr — etwas hat es in Gang gesetzt</li><li>Geliehenes Buch — am Anfang steht eine Ursache ohne Ursache</li><li class="is-new">Haus — das Universum braucht einen Schöpfer</li></ul></div>
         <div class="ex-after rv">
           <button type="button" class="ex-btn ex-btn-main ex-next">Weiter zu Beispiel 5: Affe &amp; DNA →</button>
           <a class="ex-btn ex-btn-alt" href="kapitel-1.html">Direkt die ganze Reise beginnen</a>
+          <a class="ex-believer" href="kapitel-5.html">Schon überzeugt? Weiter zur Botschaft <span class="arrow" aria-hidden="true">→</span></a>
         </div>
       </article>
       <article class="ex-panel is-hidden" id="ex-affe" role="tabpanel" aria-labelledby="tab-affe" data-scene="typer">
@@ -198,9 +227,12 @@
         <p class="ex-line t rv">Und genauso wenig der Zufall. Wenn der Affe nicht einmal zwei Wörter schafft, wie sollte dieses Buch von selbst entstanden sein?</p>
         <p class="ex-line t rv">Und es spielt keine Rolle, wie viele Universen es gäbe oder wie viele Milliarden Jahre vergehen würden: <b>Der Zufall hätte niemals die DNA, das Leben und alles, was existiert, hervorbringen können.</b></p>
         <div class="ex-bam ex-bam-long rv"><p class="s">Alle Hinweise zusammen zeigen:</p><p class="b">Weder der Zufall noch eine geistlose Kraft können das Universum, das Leben und den Menschen erschaffen haben. Das kann nur ein allmächtiger und allwissender Schöpfer.</p></div>
-        <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="kapitel-1.html">Die ganze Reise beginnen →</a>
-          <a class="ex-btn ex-btn-alt" href="fragen.html">Ich habe eine bestimmte Frage</a>
+        <div class="ex-ladder rv"><p class="ex-sofar-label">Deine fünf Hinweise</p><ol><li>Kaffee — das Universum kann nicht ewig sein</li><li>Uhr — etwas hat es in Gang gesetzt</li><li>Geliehenes Buch — am Anfang steht eine Ursache ohne Ursache</li><li>Haus — das Universum braucht einen Schöpfer</li><li>Affe &amp; DNA — Zufall erklärt das Leben nicht</li></ol></div>
+        <div class="ex-after ex-fork rv">
+          <p class="ex-fork-q">Und jetzt?</p>
+          <a class="ex-fork-card is-main" href="kapitel-5.html"><span class="ic" aria-hidden="true">✦</span><span class="tx"><b>Das überzeugt mich. Welche Botschaft beschreibt diesen Schöpfer?</b><small>Station V · Die Botschaft · ca. 12 Min.</small></span><span class="go" aria-hidden="true">→</span></a>
+          <a class="ex-fork-card" href="kapitel-1.html"><span class="ic" aria-hidden="true">🧭</span><span class="tx"><b>Ich will jeden Schritt genau prüfen</b><small>Die ganze Reise ab Station I · ca. 48 Min.</small></span><span class="go" aria-hidden="true">→</span></a>
+          <a class="ex-fork-card" href="fragen.html"><span class="ic" aria-hidden="true">?</span><span class="tx"><b>Ich habe noch einen Einwand</b><small>Alle Fragen</small></span><span class="go" aria-hidden="true">→</span></a>
         </div>
       </article>
       </div>
@@ -218,7 +250,7 @@
           <a class="station-card" href="kapitel-1.html">
             <span class="station-eyebrow">Station 1 · 2 Min.</span>
             <h3>Kann etwas aus dem Nichts entstehen?</h3>
-            <p>Ein leerer Raum, ein Stuhl — und eine der grundlegendsten Fragen der Existenz. Hier beginnt alles.</p>
+            <p class="station-prem">Aus dem Nichts entsteht nichts.</p>
             <span class="station-go">Station betreten <span class="arrow">→</span></span>
           </a>
         </div>
@@ -228,7 +260,7 @@
           <a class="station-card" href="kapitel-2.html">
             <span class="station-eyebrow">Station 2 · 6 Min.</span>
             <h3>Könnte das Universum sich selbst verursacht haben?</h3>
-            <p>Oder existiert es ewig? Was Thermodynamik, Urknall und Logik über den Anfang verraten.</p>
+            <p class="station-prem">Das Universum begann zu existieren.</p>
             <span class="station-go">Station betreten <span class="arrow">→</span></span>
           </a>
         </div>
@@ -238,7 +270,7 @@
           <a class="station-card" href="kapitel-3.html">
             <span class="station-eyebrow">Station 3 · 9 Min.</span>
             <h3>Kraft, Zufall — oder Schöpfer?</h3>
-            <p>Wer hat den ersten Dominostein umgeworfen? Von der Feinabstimmung des Universums bis zur Bibliothek in deiner DNA.</p>
+            <p class="station-prem">Weder eine geistlose Kraft noch der Zufall.</p>
             <span class="station-go">Station betreten <span class="arrow">→</span></span>
           </a>
         </div>
@@ -248,7 +280,7 @@
           <a class="station-card" href="kapitel-4.html">
             <span class="station-eyebrow">Station 4 · 6 Min.</span>
             <h3>Die Eigenschaften der Ersten Ursache</h3>
-            <p>Welche Eigenschaften muss der Schöpfer besitzen, um ein ganzes Universum aus dem Nichts zu erschaffen? Und warum kann es nur einen geben?</p>
+            <p class="station-prem">Ewig · allmächtig · allwissend · einzig.</p>
             <span class="station-go">Station betreten <span class="arrow">→</span></span>
           </a>
         </div>
@@ -258,7 +290,8 @@
           <a class="station-card" href="kapitel-5.html">
             <span class="station-eyebrow">Station 5 · 12 Min.</span>
             <h3>Die Botschaft</h3>
-            <p>Gibt es einen religiösen Text, der genau diesen Schöpfer beschreibt? Die Verse, die Geschichte des Propheten — und Wissen, das niemand kennen konnte.</p>
+            <p class="station-prem">Welche Botschaft beschreibt genau diese Ursache?</p>
+            <span class="station-entry">Einstieg, wenn du an Gott glaubst</span>
             <span class="station-go">Station betreten <span class="arrow">→</span></span>
           </a>
         </div>
@@ -268,55 +301,13 @@
           <a class="station-card" href="kapitel-6.html">
             <span class="station-eyebrow">Station 6 · 13 Min.</span>
             <h3>Der neue Anfang</h3>
-            <p>Was diese Botschaft lehrt, das Ende der Reise — und wie es für dich weitergehen kann.</p>
+            <p class="station-prem">Was diese Botschaft lehrt – und wie es weitergeht.</p>
             <span class="station-go">Station betreten <span class="arrow">→</span></span>
           </a>
         </div>
       </div>
 
-      <div style="text-align:center; margin-top: 3.5rem;" class="reveal">
-        <a class="btn" href="kapitel-1.html">Mit Station I beginnen <span class="arrow">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ VORWORT ============ -->
-  <section class="section" id="vorwort">
-    <div class="section-inner">
-      <p class="section-kicker reveal">Vorwort</p>
-      <h2 class="section-title reveal">Bevor die Reise beginnt</h2>
-      <div class="ornament reveal"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
-
-      <div class="prose">
-        <p class="lead reveal">Was wäre, wenn du unwiderlegbare Beweise in den Händen hältst, dass das Universum einen Schöpfer haben muss? Kein Bauchgefühl, keine Vermutungen und keine Zweifel. Eine logisch zwingende Schlussfolgerung.</p>
-        <p class="reveal">Diese Webseite führt dich Schritt für Schritt durch eine logische Argumentationskette, die zeigt:</p>
-        <ul class="reveal">
-          <li>Das Universum kann sich nicht selbst erschaffen haben.</li>
-          <li>Es kann nicht ewig existieren.</li>
-          <li>Und es kann nicht aus dem Nichts entstanden sein.</li>
-        </ul>
-        <p class="reveal">Die einzig logische Schlussfolgerung für das Universum und den Ursprung des Lebens ist ein allmächtiger Schöpfer. Weder Zufall noch eine geistlose Kraft können dafür verantwortlich sein.</p>
-        <p class="reveal">Die Argumentationskette gründet auf notwendigen Wahrheiten der Logik. Diese gelten unabhängig von menschlichem oder maschinellem Fortschritt. Denn eine logische Unmöglichkeit bleibt für immer unmöglich, so wie 2&nbsp;+&nbsp;2 niemals 5 ergeben wird.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ BEWEISKETTE ============ -->
-  <section class="section" id="beweiskette" aria-label="Die logische Argumentationskette">
-    <div class="section-inner">
-      <p class="section-kicker reveal">Die Beweiskette</p>
-      <h2 class="section-title reveal">Vom Nichts zur Ersten Ursache — Schritt für Schritt</h2>
-      <ol class="logic-chain">
-        <li class="reveal"><span class="lc-tag">Prämisse 1</span><span class="lc-text">Aus dem Nichts entsteht nichts.</span></li>
-        <li class="reveal"><span class="lc-tag">Prämisse 2</span><span class="lc-text">Das Universum begann zu existieren.</span></li>
-        <li class="reveal"><span class="lc-tag">Prämisse 3</span><span class="lc-text">Es kann sich nicht selbst verursacht haben, nicht ewig sein und nicht durch Zufall entstanden sein.</span></li>
-        <li class="reveal lc-conclusion"><span class="lc-tag">Schlussfolgerung</span><span class="lc-text">Es gibt eine notwendige, willentlich handelnde Erste Ursache.</span></li>
-        <li class="reveal"><span class="lc-tag">Ihre Eigenschaften</span><span class="lc-text">Ewig · allmächtig · allwissend · einzig.</span></li>
-        <li class="reveal lc-question"><span class="lc-tag">Die Frage</span><span class="lc-text">Welche Botschaft beschreibt genau diese Ursache?</span></li>
-      </ol>
-      <div class="home-end reveal">
-        <p class="home-end-kicker">Finde es heraus</p>
-        <p class="home-end-text">Die Antwort steht am Ende der Reise. Sechs Stationen, Schritt für Schritt.</p>
+      <div class="home-end home-end-plain reveal">
         <a class="btn" href="kapitel-1.html">Mit Station I beginnen <span class="arrow">→</span></a>
         <a class="home-end-link" href="fragen.html">Ich habe eine bestimmte Frage</a>
       </div>
@@ -347,7 +338,7 @@
     <p class="footer-ai">Die Reise wurde im Original auf Deutsch verfasst. Alle Übersetzungen wurden mit KI erstellt, ebenso Teile der deutschen Website.</p>
   </footer>
 
-  <script src="js/main.js?v=20261214f"></script>
-  <script src="js/home.js?v=20261214f"></script>
+  <script src="js/main.js?v=20261214n"></script>
+  <script src="js/home.js?v=20261214n"></script>
 </body>
 </html>

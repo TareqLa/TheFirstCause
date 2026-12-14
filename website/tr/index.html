@@ -50,9 +50,9 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="../css/fonts.css?v=20261214f">
-  <link rel="stylesheet" href="../css/style.css?v=20261214f">
-  <link rel="stylesheet" href="../css/home.css?v=20261214f">
+  <link rel="stylesheet" href="../css/fonts.css?v=20261214n">
+  <link rel="stylesheet" href="../css/style.css?v=20261214n">
+  <link rel="stylesheet" href="../css/home.css?v=20261214n">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 </head>
 <body class="home">
@@ -90,14 +90,37 @@
 
   <!-- ============ BAŞLIK ============ -->
   <header class="home-head">
-    <p class="home-kicker">Bir Yaratıcı var mı?</p>
-    <h1>Beş örnek, adım adım. Sonunda net bir tablo ortaya çıkıyor.</h1>
+    <p class="home-kicker"><span aria-hidden="true">✦</span> İlk Sebep · Her şeyin başlangıcına yolculuk</p>
+    <h1>Bir Yaratıcı var mı?</h1>
+    <p class="home-intro">Bu web sitesi seni adım adım, şunu gösteren mantıksal bir akıl yürütme zincirinden geçiriyor:</p>
+    <ul class="home-thesis">
+      <li>Evren kendi kendini yaratmış olamaz.</li>
+      <li>Sonsuzdan beri var olamaz.</li>
+      <li>Ve yoktan var olmuş olamaz.</li>
+    </ul>
+    <p class="home-conclusion">Evren ve hayatın kökeni için tek mantıklı sonuç, <strong>her şeye gücü yeten bir Yaratıcıdır</strong>. Ne tesadüf ne de akılsız bir güç bundan sorumlu olabilir.</p>
+
+    <h2 class="home-choose">Yolunu seç</h2>
+    <div class="home-paths">
+      <a class="home-path is-main" href="#ornekler">
+        <span class="home-path-top"><b>5 kısa örnek</b><span class="home-path-min">yakl. 5 dk.</span></span>
+        <span class="home-path-text">Az vaktin varsa: en önemli sonuçlar, gündelik hayattan örneklerle.</span>
+        <span class="home-path-go">1. örnekle başla <span class="arrow" aria-hidden="true">↓</span></span>
+      </a>
+      <a class="home-path" href="bolum-1.html">
+        <span class="home-path-top"><b>6 durak</b><span class="home-path-min">yakl. 48 dk.</span></span>
+        <span class="home-path-text">Derinlemesine incelemek istiyorsan: tüm yolculuk, her adım ayrı ayrı gerekçelendirilmiş.</span>
+        <span class="home-path-go">I. Durak ile başla <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
+    </div>
+    <p class="home-believer"><a href="bolum-5.html">Zaten Tanrı’ya inanıyor musun? O’nu hangi mesaj tarif ediyor? <span class="arrow" aria-hidden="true">→</span></a></p>
     <div class="resume-banner" id="resumeBanner" hidden></div>
   </header>
 
   <main>
     <!-- ============ ÖRNEKLER ============ -->
     <section class="examples" id="ornekler" aria-label="Örnekler">
+      <p class="ex-intro">Beş örnek, adım adım. Sonunda net bir tablo ortaya çıkıyor.</p>
       <div class="ex-tabs" role="tablist" aria-label="Örnekler">
         <button type="button" class="ex-tab" role="tab" id="tab-kaffee" aria-controls="ex-kaffee" aria-selected="true" tabindex="0"><span class="ex-n" aria-hidden="true">1</span><span aria-hidden="true">☕</span> Kahve</button>
         <button type="button" class="ex-tab" role="tab" id="tab-uhr" aria-controls="ex-uhr" aria-selected="false" tabindex="-1"><span class="ex-n" aria-hidden="true">2</span><span aria-hidden="true">🔋</span> Saat</button>
@@ -120,6 +143,7 @@
         <p class="ex-line no rv">Elbette hayır.</p>
         <p class="ex-line t rv">Bilim bunu doğruluyor: Evren sıcak başladı ve o zamandan beri soğuyor. Bu başlangıçtan kalan artık ışınım bugün mutlak sıfırın yalnızca yaklaşık 2,7 derece üzerinde ölçülüyor. <b>Ölçülebilen bir başlangıç.</b></p>
         <div class="ex-bam rv"><p class="s">İlk ipucu:</p><p class="b">Evren sonsuzdan beri var olamaz.</p></div>
+        <div class="ex-sofar rv"><p class="ex-sofar-label">Şimdiye kadar</p><ul><li class="is-new">Kahve — evren sonsuz olamaz</li></ul></div>
         <div class="ex-after rv">
           <button type="button" class="ex-btn ex-btn-main ex-next">2. örneğe geç: Saat →</button>
           <a class="ex-btn ex-btn-alt" href="bolum-1.html">Doğrudan tüm yolculuğa başla</a>
@@ -139,6 +163,7 @@
         <p class="ex-line no rv">Elbette hayır.</p>
         <p class="ex-line t rv">Evren de öyle. Yıldızların bugün hâlâ parlıyor olması şunu gösteriyor: Evrenin saati bir zaman çalıştırıldı. <b>Ve onu çalıştıran, kendisi onun bir parçası olamaz.</b></p>
         <div class="ex-bam rv"><p class="s">İkinci ipucu:</p><p class="b">Evrenin bir başlangıcı vardı – ve onu bir şey harekete geçirdi.</p></div>
+        <div class="ex-sofar rv"><p class="ex-sofar-label">Şimdiye kadar</p><ul><li>Kahve — evren sonsuz olamaz</li><li class="is-new">Saat — onu bir şey harekete geçirdi</li></ul></div>
         <div class="ex-after rv">
           <button type="button" class="ex-btn ex-btn-main ex-next">3. örneğe geç: Ödünç Kitap →</button>
           <a class="ex-btn ex-btn-alt" href="bolum-1.html">Doğrudan tüm yolculuğa başla</a>
@@ -158,9 +183,11 @@
         <p class="ex-line no rv">Elbette hayır. Sonsuz bir zincir bunu kolaylaştırmaz, imkânsız kılar.</p>
         <p class="ex-line t rv">Ama kitap senin elinde: Sen varsın, dünya var. <b>O hâlde başlangıçta kitabı ödünç almamış biri olmalı – kendisi bir sebebe ihtiyaç duymayan bir sebep.</b></p>
         <div class="ex-bam rv"><p class="s">Üçüncü ipucu:</p><p class="b">Başlangıçta, kendisi bir sebebe ihtiyaç duymayan bir sebep vardır.</p></div>
+        <div class="ex-sofar rv"><p class="ex-sofar-label">Şimdiye kadar</p><ul><li>Kahve — evren sonsuz olamaz</li><li>Saat — onu bir şey harekete geçirdi</li><li class="is-new">Ödünç kitap — başlangıçta sebebi olmayan bir sebep var</li></ul></div>
         <div class="ex-after rv">
           <button type="button" class="ex-btn ex-btn-main ex-next">4. örneğe geç: Ev →</button>
           <a class="ex-btn ex-btn-alt" href="bolum-1.html">Doğrudan tüm yolculuğa başla</a>
+          <a class="ex-believer" href="bolum-5.html">Zaten ikna oldun mu? Mesaja geç <span class="arrow" aria-hidden="true">→</span></a>
         </div>
       </article>
       <article class="ex-panel is-hidden" id="ex-haus" role="tabpanel" aria-labelledby="tab-haus" data-scene="house">
@@ -177,9 +204,11 @@
         <p class="ex-line no rv">Elbette hayır.</p>
         <p class="ex-line t rv">Yine de bazıları evren hakkında tam olarak bunu iddia ediyor. Oysa yıldızlar, gezegenler ve her şeyin işleyişini belirleyen doğa yasaları, dünyadaki hiçbir yapı ustasının asla başaramayacağı kadar hassas bir şekilde birbirine göre ayarlanmıştır.</p>
         <div class="ex-bam rv"><p class="s">Her şey aynı yönü gösteriyor:</p><p class="b">Evrenin bir Yaratıcıya ihtiyacı var.</p></div>
+        <div class="ex-sofar rv"><p class="ex-sofar-label">Şimdiye kadar</p><ul><li>Kahve — evren sonsuz olamaz</li><li>Saat — onu bir şey harekete geçirdi</li><li>Ödünç kitap — başlangıçta sebebi olmayan bir sebep var</li><li class="is-new">Ev — evrenin bir Yaratıcıya ihtiyacı var</li></ul></div>
         <div class="ex-after rv">
           <button type="button" class="ex-btn ex-btn-main ex-next">5. örneğe geç: Maymun &amp; DNA →</button>
           <a class="ex-btn ex-btn-alt" href="bolum-1.html">Doğrudan tüm yolculuğa başla</a>
+          <a class="ex-believer" href="bolum-5.html">Zaten ikna oldun mu? Mesaja geç <span class="arrow" aria-hidden="true">→</span></a>
         </div>
       </article>
       <article class="ex-panel is-hidden" id="ex-affe" role="tabpanel" aria-labelledby="tab-affe" data-scene="typer">
@@ -198,9 +227,12 @@
         <p class="ex-line t rv">Tesadüf de yazamaz. Maymun iki kelimeyi bile beceremiyorsa, bu kitap kendi kendine nasıl ortaya çıkmış olabilir?</p>
         <p class="ex-line t rv">Ve kaç evren olursa olsun ya da kaç milyar yıl geçerse geçsin, fark etmez: <b>Tesadüf asla DNA’yı, hayatı ve var olan her şeyi ortaya çıkaramazdı.</b></p>
         <div class="ex-bam ex-bam-long rv"><p class="s">Tüm ipuçları birlikte şunu gösteriyor:</p><p class="b">Ne tesadüf ne de akılsız bir güç evreni, hayatı ve insanı yaratmış olabilir. Bunu ancak her şeye gücü yeten ve her şeyi bilen bir Yaratıcı yapabilir.</p></div>
-        <div class="ex-after rv">
-          <a class="ex-btn ex-btn-main" href="bolum-1.html">Tüm yolculuğa başla →</a>
-          <a class="ex-btn ex-btn-alt" href="sorular.html">Belirli bir sorum var</a>
+        <div class="ex-ladder rv"><p class="ex-sofar-label">Beş ipucun</p><ol><li>Kahve — evren sonsuz olamaz</li><li>Saat — onu bir şey harekete geçirdi</li><li>Ödünç kitap — başlangıçta sebebi olmayan bir sebep var</li><li>Ev — evrenin bir Yaratıcıya ihtiyacı var</li><li>Maymun &amp; DNA — tesadüf hayatı açıklamaz</li></ol></div>
+        <div class="ex-after ex-fork rv">
+          <p class="ex-fork-q">Peki şimdi?</p>
+          <a class="ex-fork-card is-main" href="bolum-5.html"><span class="ic" aria-hidden="true">✦</span><span class="tx"><b>Bu beni ikna ediyor. Bu Yaratıcıyı hangi mesaj tarif ediyor?</b><small>V. Durak · Mesaj · yakl. 12 dk.</small></span><span class="go" aria-hidden="true">→</span></a>
+          <a class="ex-fork-card" href="bolum-1.html"><span class="ic" aria-hidden="true">🧭</span><span class="tx"><b>Her adımı dikkatle incelemek istiyorum</b><small>I. Duraktan itibaren tüm yolculuk · yakl. 48 dk.</small></span><span class="go" aria-hidden="true">→</span></a>
+          <a class="ex-fork-card" href="sorular.html"><span class="ic" aria-hidden="true">?</span><span class="tx"><b>Hâlâ bir itirazım var</b><small>Tüm sorular</small></span><span class="go" aria-hidden="true">→</span></a>
         </div>
       </article>
       </div>
@@ -218,7 +250,7 @@
           <a class="station-card" href="bolum-1.html">
             <span class="station-eyebrow">Durak 1 · 2 dk.</span>
             <h3>Yoktan bir şey var olabilir mi?</h3>
-            <p>Boş bir oda, bir sandalye — ve varoluşun en temel sorularından biri. Her şey burada başlıyor.</p>
+            <p class="station-prem">Yoktan hiçbir şey var olmaz.</p>
             <span class="station-go">Durağa gir <span class="arrow">→</span></span>
           </a>
         </div>
@@ -228,7 +260,7 @@
           <a class="station-card" href="bolum-2.html">
             <span class="station-eyebrow">Durak 2 · 6 dk.</span>
             <h3>Evren kendi kendisinin sebebi olabilir mi?</h3>
-            <p>Yoksa sonsuzdan beri mi var? Termodinamik, Büyük Patlama ve mantığın başlangıç hakkında ortaya koydukları.</p>
+            <p class="station-prem">Evren var olmaya başladı.</p>
             <span class="station-go">Durağa gir <span class="arrow">→</span></span>
           </a>
         </div>
@@ -238,7 +270,7 @@
           <a class="station-card" href="bolum-3.html">
             <span class="station-eyebrow">Durak 3 · 9 dk.</span>
             <h3>Güç, tesadüf — yoksa Yaratıcı mı?</h3>
-            <p>İlk domino taşını kim devirdi? Evrenin ince ayarından DNA’ndaki kütüphaneye kadar.</p>
+            <p class="station-prem">Ne akılsız bir güç ne de tesadüf.</p>
             <span class="station-go">Durağa gir <span class="arrow">→</span></span>
           </a>
         </div>
@@ -248,7 +280,7 @@
           <a class="station-card" href="bolum-4.html">
             <span class="station-eyebrow">Durak 4 · 6 dk.</span>
             <h3>İlk Sebep’in sıfatları</h3>
-            <p>Koca bir evreni yoktan yaratabilmek için Yaratıcı hangi sıfatlara sahip olmalıdır? Ve neden yalnızca bir tane olabilir?</p>
+            <p class="station-prem">Ezelî · her şeye gücü yeten · her şeyi bilen · tek.</p>
             <span class="station-go">Durağa gir <span class="arrow">→</span></span>
           </a>
         </div>
@@ -258,7 +290,8 @@
           <a class="station-card" href="bolum-5.html">
             <span class="station-eyebrow">Durak 5 · 12 dk.</span>
             <h3>Mesaj</h3>
-            <p>Tam olarak bu Yaratıcıyı tarif eden dinî bir metin var mı? Ayetler, Peygamber’in hikâyesi — ve hiç kimsenin bilemeyeceği bilgiler.</p>
+            <p class="station-prem">Tam olarak bu Sebebi hangi mesaj tarif ediyor?</p>
+            <span class="station-entry">Tanrı’ya inanıyorsan buradan başla</span>
             <span class="station-go">Durağa gir <span class="arrow">→</span></span>
           </a>
         </div>
@@ -268,55 +301,13 @@
           <a class="station-card" href="bolum-6.html">
             <span class="station-eyebrow">Durak 6 · 13 dk.</span>
             <h3>Yeni başlangıç</h3>
-            <p>Bu mesajın öğrettikleri, yolculuğun sonu — ve senin için nasıl devam edebileceği.</p>
+            <p class="station-prem">Bu mesajın öğrettikleri – ve sonrası.</p>
             <span class="station-go">Durağa gir <span class="arrow">→</span></span>
           </a>
         </div>
       </div>
 
-      <div style="text-align:center; margin-top: 3.5rem;" class="reveal">
-        <a class="btn" href="bolum-1.html">I. Durak ile başla <span class="arrow">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ ÖNSÖZ ============ -->
-  <section class="section" id="onsoz">
-    <div class="section-inner">
-      <p class="section-kicker reveal">Önsöz</p>
-      <h2 class="section-title reveal">Yolculuk başlamadan önce</h2>
-      <div class="ornament reveal"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
-
-      <div class="prose">
-        <p class="lead reveal">Evrenin bir Yaratıcısı olması gerektiğine dair çürütülemez kanıtları elinde tutsaydın ne olurdu? İç ses yok, tahmin yok, şüphe yok. Mantıksal olarak zorunlu bir sonuç.</p>
-        <p class="reveal">Bu web sitesi seni adım adım, şunu gösteren mantıksal bir akıl yürütme zincirinden geçiriyor:</p>
-        <ul class="reveal">
-          <li>Evren kendi kendini yaratmış olamaz.</li>
-          <li>Sonsuzdan beri var olamaz.</li>
-          <li>Ve yoktan var olmuş olamaz.</li>
-        </ul>
-        <p class="reveal">Evren ve hayatın kökeni için tek mantıklı sonuç, her şeye gücü yeten bir Yaratıcıdır. Ne tesadüf ne de akılsız bir güç bundan sorumlu olabilir.</p>
-        <p class="reveal">Akıl yürütme zinciri, mantığın zorunlu doğrularına dayanır. Bunlar insanın ya da makinelerin ilerlemesinden bağımsız olarak geçerlidir. Çünkü mantıksal bir imkânsızlık, tıpkı 2&nbsp;+&nbsp;2’nin asla 5 etmeyeceği gibi, sonsuza dek imkânsız kalır.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ AKIL YÜRÜTME ZİNCİRİ ============ -->
-  <section class="section" id="akil-yurutme" aria-label="Mantıksal akıl yürütme zinciri">
-    <div class="section-inner">
-      <p class="section-kicker reveal">Akıl Yürütme Zinciri</p>
-      <h2 class="section-title reveal">Hiçlikten İlk Sebep’e — Adım Adım</h2>
-      <ol class="logic-chain">
-        <li class="reveal"><span class="lc-tag">Öncül 1</span><span class="lc-text">Yoktan hiçbir şey var olmaz.</span></li>
-        <li class="reveal"><span class="lc-tag">Öncül 2</span><span class="lc-text">Evren var olmaya başladı.</span></li>
-        <li class="reveal"><span class="lc-tag">Öncül 3</span><span class="lc-text">Evren kendi kendisinin sebebi olamaz, sonsuz olamaz ve tesadüfen ortaya çıkmış olamaz.</span></li>
-        <li class="reveal lc-conclusion"><span class="lc-tag">Sonuç</span><span class="lc-text">İradesiyle hareket eden, zorunlu bir İlk Sebep vardır.</span></li>
-        <li class="reveal"><span class="lc-tag">Sıfatları</span><span class="lc-text">Ezelî · her şeye gücü yeten · her şeyi bilen · tek.</span></li>
-        <li class="reveal lc-question"><span class="lc-tag">Soru</span><span class="lc-text">Tam olarak bu Sebebi hangi mesaj tarif ediyor?</span></li>
-      </ol>
-      <div class="home-end reveal">
-        <p class="home-end-kicker">Kendin keşfet</p>
-        <p class="home-end-text">Cevap yolculuğun sonunda. Altı durak, adım adım.</p>
+      <div class="home-end home-end-plain reveal">
         <a class="btn" href="bolum-1.html">I. Durak ile başla <span class="arrow">→</span></a>
         <a class="home-end-link" href="sorular.html">Belirli bir sorum var</a>
       </div>
@@ -347,7 +338,7 @@
     <p class="footer-ai">Yolculuk aslen Almanca yazılmıştır. Tüm çeviriler yapay zekâ ile yapılmıştır; Almanca web sitesinin bazı bölümleri de öyle.</p>
   </footer>
 
-  <script src="../js/main.js?v=20261214f"></script>
-  <script src="../js/home.js?v=20261214f"></script>
+  <script src="../js/main.js?v=20261214n"></script>
+  <script src="../js/home.js?v=20261214n"></script>
 </body>
 </html>

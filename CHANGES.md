@@ -196,6 +196,20 @@ Check: in the browser at 375, 768 and 1280 px (homepage, a station, a question p
 - **Note on the German original and AI.** At the very bottom of every page (243 pages, all 8 languages) a small line now says that the journey was originally written in German, that all translations were made with AI, and that parts of the German website were made with AI too. File: the footer of each page, `css/style.css` (`.footer-ai`).
 - **Borrowed-book example:** the chain of smileys (🙂 ← 🙂 ← …) on the 8 homepages is now a chain of books (📖 ← 📖 ← …).
 
+## New homepage guidance in all 10 languages (14 Dec 2026)
+
+The homepage change you approved in German is now in all 10 languages (de, en, es, pt, fr, it, hi, da, tr, sv). Drafts and reasoning: `entwuerfe/startseite-wegfuehrung-optionen.html` (repo root, not uploaded).
+
+- **Homepage head** (`index.html` in each language): "✦ The First Cause · The Journey to the Beginning of Everything", the question "Is there a Creator?" as the title, then your Vorwort thesis word for word (intro line, the three points, the conclusion with "an almighty Creator" in bold). Below: "Choose your path" with two cards and identical gold buttons: 5 short examples (approx. 5 min) and 6 stations (approx. 48 min), plus a quiet link for readers who already believe in God, to Station V. The old title line now sits above the example tabs.
+- **Examples:** a "So far" card after examples 1–4 that grows by one clue each time; after examples 3 and 4 a small link "Already convinced? On to the Message →". After example 5: "Your five clues" and "And now?" with three choices (Station V, the whole journey from Station I, all questions).
+- **Journey map:** each station card now shows its premise in one line; Station V says it is a starting point if you believe in God. The Vorwort and chain-of-reasoning sections at the bottom of the homepage are gone (nothing linked to them); the end block keeps the start button and "I have a specific question".
+- **Station I** (`kapitel-1.html`, `en/chapter-1.html`, `es/capitulo-1.html`, `pt/capitulo-1.html`, `fr/chapitre-1.html`, `it/capitolo-1.html`, `hi/adhyay-1.html`, `da/kapitel-1.html`, `tr/bolum-1.html`, `sv/kapitel-1.html`): your Vorwort, word for word as it was on each homepage, now opens the chapter. Nothing else in the chapters changed.
+- **Station V** (the 10 `…-5.html` files): a short note for readers who start there without having read Stations I–IV, linking to the five examples and Station I. It is shown only if none of Stations I–V was read before. The text lives in `js/main.js` (`ARRIVAL`), one entry per language.
+- **Small fixes:** on the Swedish homepage the "Skip to content" and "Resan ↓" links now point to the right places.
+- **Shared files:** `css/home.css`, `css/style.css`, `js/home.js` (the "keep scrolling" hint appears only once the examples are on screen), `js/main.js`. The 30 changed pages load them with `?v=20261214n`. `sitemap.xml`: date 2026-12-14 for these 30 pages.
+
+Check: all 10 homepages at 375 and 1280 px (both buttons, no sideways scrolling, So far / five clues / And now? present, no script errors); Station I shows the Vorwort and Station V the note with an empty browser memory; all 30 changed HTML files have balanced tags.
+
 ---
 
 ## What you still have to do yourself

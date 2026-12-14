@@ -113,7 +113,9 @@
     if (!hint) return;
     var after = panels[cur].querySelector(".ex-after");
     var atEnd = after && after.getBoundingClientRect().top < window.innerHeight;
-    hint.classList.toggle("is-off", hintExpired || window.scrollY > hintBase + 60 || atEnd);
+    /* Only once the examples are on screen; above them, the head has its own way down */
+    var notYet = root.getBoundingClientRect().top > window.innerHeight * 0.6;
+    hint.classList.toggle("is-off", hintExpired || window.scrollY > hintBase + 60 || atEnd || notYet);
   }
 
   /* ---------- Tabs ---------- */

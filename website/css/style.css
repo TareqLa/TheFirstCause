@@ -1612,6 +1612,43 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
 }
 
 /* ---------- Chapter mini table of contents ---------- */
+/* Foreword at the start of Station I */
+.vorwort-kicker {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-align: center;
+  margin: 0 0 0.4rem;
+}
+.prose h2.vorwort-title { text-align: center; margin-top: 0; }
+
+/* Arrival note on Station V (injected by main.js) */
+.arrival-note {
+  max-width: var(--max-prose);
+  margin: 0 auto 2rem;
+  padding: 0.9rem 1.15rem;
+  border: 1px dashed rgba(212, 175, 95, 0.4);
+  border-radius: 12px;
+  background: rgba(14, 22, 40, 0.75);
+}
+.arrival-note p {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.arrival-note a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-decoration-color: rgba(212, 175, 95, 0.4);
+  text-underline-offset: 3px;
+}
+.arrival-note a:hover { text-decoration-color: var(--gold); }
+
 .chapter-toc {
   margin: 0 0 2.4rem;
   border: 1px solid var(--line-soft);
