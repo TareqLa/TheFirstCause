@@ -107,6 +107,18 @@ A full Danish version of the site, translated directly from your German text (no
 
 Check: 240 pages with language links, all pointing at each other correctly; all links inside `da/` work; all Google data (JSON-LD) on the Danish pages is valid and repeats the visible "Kort svar" exactly; tested in the browser (Danish labels, menu, verse credit, hadith sources, top bar at 1130–1280 px in all languages).
 
+## Turkish edition (`tr/`) (not committed yet)
+
+A full Turkish version, translated directly from your German text, with the same 30 pages as the other languages.
+
+- **New, `tr/`:** `index.html` (the new homepage with the 5 numbered examples), `bolum-1.html` … `bolum-6.html`, `sorular.html` (FAQ with all 21 questions), `kaynaklar.html` and 21 question pages `soru-….html`. The German → Turkish file names are listed in the shared notes file `tr-slugs.txt`.
+- **Name and wording:** the site is called "İlk Sebep", the journey "yolculuk" (never "kitap"), a station "Durak". The reader is addressed with "sen", like "du". "Gott" is "Tanrı" and "Allah" is "Allah", exactly as in your German text, sentence by sentence (also in titles and file names: `soru-kuran-tanridan-mi.html`, `soru-tanrinin-ibadetimize-ihtiyaci-var-mi.html`). Exception: Quran verses stay word for word in the Diyanet translation, which says "Allah" where the German translation says "Gott".
+- **Typing monkey:** the Turkish phrase is "İLK SEBEP" (9 characters, 30 keys: the 29 letters of the Turkish alphabet and the space bar). Same maths as Danish: over 19.6 trillion ("19,6 trilyon") possibilities, over 5 million years.
+- **Quran verses:** the Diyanet İşleri translation, word for word as published on quran.com, with a credit line under the verses. Hadith "Ey âdemoğlu …" (Tirmidhī 3540) word for word from the Turkish translation on HadeethEnc.com; Bukhārī 3470 word for word from the published Turkish Sahîh-i Buhârî translation as shown on islamidelil.com (the same translation is on islamiokul.com; neither names the translator), credited "Türkçe çeviri: islamidelil.com". Only two typing slips fixed ("kabulolur" → "kabul olur", "Saıd el-Hudrı" → "Said el-Hudri").
+- **Font:** Inter only had the basic Latin letters, so ş, ğ and İ appeared in a stand-in font. Added the matching "latin-ext" files (`fonts/inter-400/500/600/700-latin-ext.woff2`, Inter 4.001 from the official @fontsource/inter package, SIL Open Font License, text in `fonts/OFL-Inter.txt`) with `unicode-range` in `css/fonts.css`. The browser only loads them when a page needs those letters. Still self-hosted, no outside requests. `fonts.css?v=` raised to `20261214d` on all pages.
+- **All other pages** (243 files, incl. `impressum.html`, `datenschutz.html`, `404.html`): a "TR" link in the language switcher and a Turkish line in the language links in the page head. `en/signs.html` left alone.
+- **`js/main.js`:** Turkish labels for everything the script adds. **`sitemap.xml`:** 271 addresses, every page names its Turkish version. **`img/og/tr/`:** 30 share pictures.
+
 ---
 
 ## UI/UX review: your picks 4–9 (not committed yet)
