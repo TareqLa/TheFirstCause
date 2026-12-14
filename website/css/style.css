@@ -2077,3 +2077,14 @@ html[lang="hi"] .logic-chain li.lc-conclusion .lc-text { font-weight: 400; }
   border-bottom: 1px dotted rgba(212, 175, 95, 0.55);
 }
 .src-note a:hover { color: var(--gold); border-bottom-style: solid; }
+
+/* ---------- Footer note: German original, AI translations ---------- */
+footer .footer-ai {
+  max-width: 34rem;
+  margin: 1.2rem auto 0;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--muted);
+  opacity: 0.75;
+}

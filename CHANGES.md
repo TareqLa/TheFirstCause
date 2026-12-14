@@ -138,7 +138,7 @@ Check: in the browser at 375, 768 and 1280 px (homepage, a station, a question p
 
 ## Before the upload (14 Dec 2026)
 
-- **Fresh CSS and JS for returning visitors.** Every page now loads `css/…` and `js/…` with `?v=20261214` at the end. Browsers that still have the old files saved then fetch the new ones, so the new menu never shows with an old `style.css`. After a later change to a CSS or JS file, raise the number in all pages (search and replace `v=20261214b`, the current number).
+- **Fresh CSS and JS for returning visitors.** Every page now loads `css/…` and `js/…` with `?v=20261214` at the end. Browsers that still have the old files saved then fetch the new ones, so the new menu never shows with an old `style.css`. After a later change to a CSS or JS file, raise the number in all pages (search and replace `v=20261214c`, the current number).
 - **"Deine Reise" chip no longer covers the Listen button.** On station pages the progress chip now also fades out while the read-aloud bar is on screen (before: only near the footer). File: `js/main.js`.
 - **No more "Book" for Google.** The hidden Google block on the 8 homepages now says `"@type": "CreativeWork"` instead of `"Book"`.
 - **Old Italian address.** `website/.htaccess` now sends the old misspelled address `it/domanda-una-forza-potrebbe-aver-creato-lumiverso.html` to the new one (permanent redirect, 301). You don't need to delete the old file on the server; it simply is never shown again.
@@ -149,6 +149,9 @@ Check: in the browser at 375, 768 and 1280 px (homepage, a station, a question p
   Files: the 16 question pages, `css/style.css` (`.src-note`).
 - **Datenschutz:** the broken IONOS terms link now points to `https://www.ionos.de/terms-gtc/terms/` (the IONOS AGB). A new section "Vorlesefunktion" says that the browser may send the read-aloud text to its maker (Google in Chrome, Microsoft in Edge), and the date now reads "Stand: 14. Dezember 2026".
 - **Browser cache rules** in `.htaccess`: pages, sitemap and text files are always checked for a newer version; CSS, JS and pictures are kept 30 days, fonts 1 year. This makes return visits faster. CSS and JS still change safely because of the `?v=` number.
+
+- **Note on the German original and AI.** At the very bottom of every page (243 pages, all 8 languages) a small line now says that the journey was originally written in German, that all translations were made with AI, and that parts of the German website were made with AI too. File: the footer of each page, `css/style.css` (`.footer-ai`).
+- **Borrowed-book example:** the chain of smileys (🙂 ← 🙂 ← …) on the 8 homepages is now a chain of books (📖 ← 📖 ← …).
 
 ---
 
