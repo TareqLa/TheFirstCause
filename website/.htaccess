@@ -1,3 +1,16 @@
+# ------------------------------------------------------------------
+# Safety note: every block below that depends on an optional Apache
+# module (mod_deflate, mod_filter, mod_expires, mod_headers, mod_mime)
+# is wrapped in <IfModule ...>. If the host ever lacks one of these
+# modules, Apache simply skips that block instead of answering every
+# request with "500 Internal Server Error".
+# (mod_rewrite is used unwrapped on purpose: the HTTPS/non-www redirect
+# must never be silently skipped, and it already works on this host.)
+#
+# No X-Robots-Tag header is set anywhere in this file: indexing is
+# controlled only by robots.txt and the pages' own meta tags.
+# ------------------------------------------------------------------
+
 # Custom error page
 ErrorDocument 404 /404.html
 
@@ -13,26 +26,67 @@ RewriteRule ^ https://whygodexists.org%{REQUEST_URI} [R=301,L]
 # Old Italian file name (typo "lumiverso") -> new name
 RewriteRule ^it/domanda-una-forza-potrebbe-aver-creato-lumiverso\.html$ https://whygodexists.org/it/domanda-una-forza-potrebbe-aver-creato-luniverso.html [R=301,L]
 
-# Browser cache: pages are always checked for a newer version; CSS/JS
-# (loaded with ?v=...) and pictures are kept 30 days, fonts 1 year.
+# File types (so every file gets the right Content-Type; needed for
+# compression by type and for "nosniff" below)
+<IfModule mod_mime.c>
+  AddType font/woff2 .woff2
+  AddType image/webp .webp
+  AddType image/svg+xml .svg
+  AddType application/json .json
+  AddType application/manifest+json .webmanifest
+  AddType text/javascript .js
+</IfModule>
+
+# Compression (gzip) for text files: pages, styles, scripts, SVG, XML,
+# plain text (robots.txt, llms.txt) and JSON. Pictures and woff2 fonts
+# are already compressed and are left alone.
+<IfModule mod_deflate.c>
+  <IfModule mod_filter.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml
+    AddOutputFilterByType DEFLATE text/javascript application/javascript application/x-javascript
+    AddOutputFilterByType DEFLATE application/xml application/rss+xml application/atom+xml
+    AddOutputFilterByType DEFLATE image/svg+xml
+    AddOutputFilterByType DEFLATE application/json application/ld+json application/manifest+json
+  </IfModule>
+</IfModule>
+
+# Browser cache: pages, XML and text files are always checked for a newer
+# version; CSS/JS (loaded with ?v=...) and pictures are kept 30 days,
+# fonts 1 year.
 <IfModule mod_expires.c>
   ExpiresActive On
   ExpiresDefault "access plus 1 hour"
   ExpiresByType text/html "access plus 0 seconds"
   ExpiresByType application/xml "access plus 0 seconds"
+  ExpiresByType text/xml "access plus 0 seconds"
   ExpiresByType text/plain "access plus 0 seconds"
+  ExpiresByType application/json "access plus 0 seconds"
+  ExpiresByType application/manifest+json "access plus 1 week"
   ExpiresByType text/css "access plus 30 days"
   ExpiresByType application/javascript "access plus 30 days"
   ExpiresByType text/javascript "access plus 30 days"
   ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/gif "access plus 30 days"
   ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType image/x-icon "access plus 30 days"
+  ExpiresByType image/vnd.microsoft.icon "access plus 30 days"
   ExpiresByType font/woff2 "access plus 1 year"
 </IfModule>
+
 <IfModule mod_headers.c>
-  <FilesMatch "\.(html|xml|txt)$">
+  # Always revalidate pages, XML, text and JSON files
+  <FilesMatch "\.(html|xml|txt|json)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
-</IfModule>
-<IfModule mod_mime.c>
-  AddType font/woff2 .woff2
+
+  # Caches must keep compressed and uncompressed copies apart
+  <FilesMatch "\.(html|css|js|svg|xml|txt|json|webmanifest)$">
+    Header merge Vary "Accept-Encoding"
+  </FilesMatch>
+
+  # Safe security headers (no CSP / HSTS here on purpose)
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
 </IfModule>

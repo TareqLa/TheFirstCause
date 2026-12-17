@@ -1,4 +1,91 @@
+# robots.txt for https://whygodexists.org/
+#
+# Policy: every page of this site may be crawled, indexed, quoted and used,
+# by classic search engines, by AI search/answer services and by AI training.
+# Nothing is blocked. CSS, JavaScript, fonts and images stay crawlable so that
+# pages can be rendered as visitors see them.
+#
+# Pages that should not appear in search results (Impressum, Datenschutz)
+# carry a "noindex" robots meta tag instead of a Disallow rule here, so that
+# crawlers can still read that tag.
+#
+# A crawler that matches a named group below follows only that group and
+# ignores the "*" group, so every named group repeats "Allow: /".
+#
+# Full text of the journey for language models: /llms.txt and /llms-full.txt
+
+# --- All crawlers --------------------------------------------------------
 User-agent: *
 Allow: /
 
+# --- Classic search engines ----------------------------------------------
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# --- AI search and answer services (fetch pages to answer questions) -----
+# OpenAI: ChatGPT search index / pages opened for a ChatGPT user
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic: Claude search index / pages opened for a Claude user
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Perplexity: search index / pages opened for a Perplexity user
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# DuckDuckGo AI answers
+User-agent: DuckAssistBot
+Allow: /
+
+# Mistral: pages opened for a Le Chat user
+User-agent: MistralAI-User
+Allow: /
+
+# Amazon (Alexa and other Amazon services)
+User-agent: Amazonbot
+Allow: /
+
+# --- AI model training ---------------------------------------------------
+# OpenAI model training
+User-agent: GPTBot
+Allow: /
+
+# Anthropic model training
+User-agent: ClaudeBot
+Allow: /
+
+# Google Gemini / Vertex AI training and grounding (control token, no own crawler)
+User-agent: Google-Extended
+Allow: /
+
+# Apple Intelligence training (control token, no own crawler)
+User-agent: Applebot-Extended
+Allow: /
+
+# Common Crawl (open web archive used by many AI models)
+User-agent: CCBot
+Allow: /
+
+# Meta AI training
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# --- Sitemap -------------------------------------------------------------
 Sitemap: https://whygodexists.org/sitemap.xml

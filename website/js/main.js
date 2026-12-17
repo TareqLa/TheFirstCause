@@ -56,9 +56,22 @@
       }
     }
 
+    /* Only animate while the starfield can be seen: stop when the tab is
+       in the background or the hero has scrolled out of view, so long
+       chapter pages don't redraw an invisible canvas while being read. */
     var last = 0;
+    var running = false;
+    var inView = true;
+    function canRun() { return inView && !document.hidden; }
+    function start() {
+      if (running || !canRun()) return;
+      running = true;
+      last = performance.now();
+      requestAnimationFrame(frame);
+    }
     function frame(t) {
-      var dt = Math.min(t - last, 50);
+      if (!canRun()) { running = false; return; }
+      var dt = Math.min(Math.max(t - last, 0), 50);
       last = t;
       ctx.clearRect(0, 0, w, h);
 
@@ -100,7 +113,14 @@
 
     resize();
     window.addEventListener("resize", resize);
-    requestAnimationFrame(frame);
+    document.addEventListener("visibilitychange", start);
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        inView = entries[entries.length - 1].isIntersecting;
+        start();
+      }).observe(canvas);
+    }
+    start();
   }
 
   /* ---------- Reading progress ---------- */

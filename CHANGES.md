@@ -236,3 +236,15 @@ Check: all 10 homepages at 375 and 1280 px (both buttons, no sideways scrolling,
 
 - **Cormorant accents.** In Cormorant Garamond the circumflex sits a little off-centre on some letters ("ê" to the right, "â" to the left). This is how the font is drawn: the current Google Fonts file (version 4.001) is the same as ours and looks the same, so a newer font file would not fix it. Only a different heading font would.
 - **Danish Quran verses.** They are still the Ahmadiyya edition (alislam.org). The alternative, "Den Klare Koran" (Tronen.dk, shown on adan.dk), may only be copied with Tronen's permission. Your decision (14 Dec 2026): the Ahmadiyya verses stay for now; you ask Tronen, and once they say yes, the 8 verses in the 4 files are swapped.
+
+---
+
+## AI search optimization (2026-12-17, not yet committed)
+
+Technical only; your chapters and all visible text are byte-for-byte unchanged (checked for all 304 pages). Full details and the recommendations that need your OK: `AI-SEO-REPORT.md` in the repo root.
+
+- **All `.html` files** (changed, inside `<head>` only): structured data (JSON-LD) linking the six stations, the journey, the author and the translations; question pages switched from QAPage to FAQPage; font preload; `?v=20261217a`.
+- **`robots.txt`**, **`llms.txt`** (changed), **`llms-full.txt`** in every language folder (new): explicit crawler policy and the full journey text for AI tools.
+- **`.htaccess`**, **`css/style.css`**, **`js/main.js`** (changed): compression, caching and safe headers; text visible without JavaScript; the starfield pauses when off-screen.
+- **`tools/build-jsonld.py`**, **`tools/build-llms-full.py`** (new): re-run both after any text change.
+- **To do for you:** upload these files with FileZilla (with hidden files shown, for `.htaccess`), then submit the sitemap in Google Search Console and Bing Webmaster Tools.

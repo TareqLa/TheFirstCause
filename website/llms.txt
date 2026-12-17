@@ -9,6 +9,21 @@ Notes:
 - Each question page starts with a short answer, followed by the full answer.
 - Sitemap with all pages: https://whygodexists.org/sitemap.xml
 
+## Full text
+
+The complete text of the six stations of the journey in one Markdown file per language, copied unchanged from the station pages.
+
+- [Die Erste Ursache — full text (German, original)](https://whygodexists.org/llms-full.txt)
+- [The First Cause — full text (English)](https://whygodexists.org/en/llms-full.txt)
+- [La Primera Causa — full text (Spanish)](https://whygodexists.org/es/llms-full.txt)
+- [A Primeira Causa — full text (Portuguese)](https://whygodexists.org/pt/llms-full.txt)
+- [La Cause Première — full text (French)](https://whygodexists.org/fr/llms-full.txt)
+- [La Causa Prima — full text (Italian)](https://whygodexists.org/it/llms-full.txt)
+- [प्रथम कारण — full text (Hindi)](https://whygodexists.org/hi/llms-full.txt)
+- [Den Første Årsag — full text (Danish)](https://whygodexists.org/da/llms-full.txt)
+- [İlk Sebep — full text (Turkish)](https://whygodexists.org/tr/llms-full.txt)
+- [Den Första Orsaken — full text (Swedish)](https://whygodexists.org/sv/llms-full.txt)
+
 ## German (original) — Deutsch
 
 - [Die Erste Ursache — Gibt es einen Schöpfer? Die Reise zum Anfang von allem](https://whygodexists.org/): Gibt es einen Schöpfer? Fünf Beispiele, eine Antwort – und eine logische Reise in sechs Stationen zur Ersten Ursache des Universums.

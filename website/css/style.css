@@ -1759,6 +1759,23 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
   .chapter-num, .chapter-eyebrow, .chapter-hero h1 { opacity: 1; }
 }
 
+/* ---------- Without JavaScript: all text visible ----------
+   The scroll reveal (.reveal -> .is-visible) needs main.js. When scripting
+   is off (reader modes, text browsers, crawlers that render without JS),
+   show every block right away. The hero/chapter-title "rise" animation is
+   pure CSS and still plays: fill-mode "both" keeps its start state during
+   the delay, and opacity 1 is the resting state if animations never run.
+   Browsers with JavaScript on never match this query, so nothing changes
+   for them. */
+@media (scripting: none) {
+  .reveal { opacity: 1; transform: none; transition: none; will-change: auto; }
+  .hero-kicker, .hero h1, .hero-sub, .hero-cta, .resume-banner,
+  .chapter-num, .chapter-eyebrow, .chapter-hero h1, .chapter-meta {
+    opacity: 1;
+    animation-fill-mode: both;
+  }
+}
+
 /* ---------- Question pages (direct answers from the journey) ---------- */
 .q-note {
   position: relative;

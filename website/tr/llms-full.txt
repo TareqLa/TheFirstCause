@@ -1,0 +1,657 @@
+# İlk Sebep — full text of the journey (Turkish)
+
+> The complete text of the six stations of the journey "İlk Sebep" on whygodexists.org, in one file.
+
+Notes:
+
+- Language: Turkish — Türkçe (`tr`).
+- This is an unchanged copy of the reading text of the six station pages of the website. Navigation, buttons and links to question pages are left out.
+- The journey was originally written in German; this is an AI translation of it. German original: https://whygodexists.org/llms-full.txt
+- Overview of all pages in all 10 languages: https://whygodexists.org/llms.txt
+
+Stations:
+
+1. [Yoktan bir şey var olabilir mi?](https://whygodexists.org/tr/bolum-1.html)
+2. [Evren kendi kendisinin sebebi olabilir mi?](https://whygodexists.org/tr/bolum-2.html)
+3. [Güç, tesadüf — yoksa Yaratıcı mı?](https://whygodexists.org/tr/bolum-3.html)
+4. [İlk Sebep’in sıfatları](https://whygodexists.org/tr/bolum-4.html)
+5. [Mesaj](https://whygodexists.org/tr/bolum-5.html)
+6. [Yeni başlangıç](https://whygodexists.org/tr/bolum-6.html)
+
+---
+
+# Yoktan bir şey var olabilir mi?
+
+Durak I · Birinci Bölüm
+
+https://whygodexists.org/tr/bolum-1.html
+
+**Önsöz**
+
+## Yolculuk başlamadan önce
+
+Evrenin bir Yaratıcısı olması gerektiğine dair çürütülemez kanıtları elinde tutsaydın ne olurdu? İç ses yok, tahmin yok, şüphe yok. Mantıksal olarak zorunlu bir sonuç.
+
+Bu web sitesi seni adım adım, şunu gösteren mantıksal bir akıl yürütme zincirinden geçiriyor:
+
+- Evren kendi kendini yaratmış olamaz.
+- Sonsuzdan beri var olamaz.
+- Ve yoktan var olmuş olamaz.
+
+Evren ve hayatın kökeni için tek mantıklı sonuç, her şeye gücü yeten bir Yaratıcıdır. Ne tesadüf ne de akılsız bir güç bundan sorumlu olabilir.
+
+Akıl yürütme zinciri, mantığın zorunlu doğrularına dayanır. Bunlar insanın ya da makinelerin ilerlemesinden bağımsız olarak geçerlidir. Çünkü mantıksal bir imkânsızlık, tıpkı 2 + 2’nin asla 5 etmeyeceği gibi, sonsuza dek imkânsız kalır.
+
+**Düşünce deneyi**
+
+Tamamen boş bir odada bir sandalyede oturduğunu hayal et. Birden, yoktan, önünde çiçek açmış bir Japon kiraz ağacı beliriyor.
+
+Sence bu mümkün mü?
+
+Elbette hayır. Bu bizi varoluşun en temel sorularından birine götürüyor:
+
+Yoktan bir şey var olabilir mi?
+
+Cevap elbette hayır. Madde yoksa, enerji yoksa, uzay yoksa ve hiçbir sebep yoksa, kesinlikle hiçbir şey olamaz. Çünkü yoktan hiçbir şey çıkmaz. Şeyler öylece ortaya çıkıvermez. O hâlde etrafımızda gördüğümüz her şey, örneğin yıldızlar, gezegenler, ağaçlar ve insanlar varsa, onların var olmasına bir şeyin sebep olmuş olması gerekir.
+
+Peki ya evrenimiz? Burada da onun başka bir şey tarafından yaratıldığı sonucunu çıkarabilir miyiz? Yoksa belki de hep var mıydı? Ya da belki sonu olmayan bir sebepler zincirinin parçası mı? Bunu bir sonraki bölümde öğreneceğiz.
+
+---
+
+# Evren kendi kendisinin sebebi olabilir mi?
+
+Durak II · İkinci Bölüm
+
+https://whygodexists.org/tr/bolum-2.html
+
+**Düşünce deneyi**
+
+Evrenimizin nasıl ortaya çıkmış olabileceğine dair ilk soruyu cevaplamak için tuğlalardan, pencerelerden, kapılardan ve bir çatıdan oluşan bir ev hayal et. Bu parçaların hiçbiri kendiliğinden ortaya çıkmadı. Hepsinin temin edilmesi ve bir araya getirilmesi gerekiyordu. Dolayısıyla bir eve baktığımızda, onun kendiliğinden ortaya çıkmadığını, aksine dışarıdan birinin onun var olmasını sağladığını biliriz.
+
+Şimdi galaksilerle, yıldızlarla, gezegenlerle, uzay ve zamanla ve çeşitli doğa yasalarıyla dolu evrenimizi düşün. Evrenin kendi kendini yarattığını iddia etmek, bir kitabın yazarı olmadan kendi kendini yazdığını ya da bir evin bir yapı ustası olmadan kendi kendini inşa edebileceğini söylemek gibi olurdu. Bunun elbette hiçbir anlamı yok.
+
+Tıpkı bir evin bir yapı ustasına ve bir hikâyenin bir yazara ihtiyacı olduğu gibi, evrenin de bir ilk sebebi olmalıdır. Evreni yaratan, onun dışında bir şeye ihtiyaç vardır. Aksi takdirde evrenin kendini yaratabilmesi için önceden var olmuş olması gerekirdi ki bu mantıken imkânsızdır.
+
+Ancak biri şöyle diyebilir: “Belki evrenin bir başlangıcı ve bir sonu yoktur. Belki hep var olmuştur ve bir ilk sebebe ihtiyacı yoktur.”
+
+İlk bakışta bu oldukça makul görünebilir. Ancak daha yakından bakıldığında bunun bilimden ve mantıktan bildiklerimizle bağdaşmadığı görülür.
+
+### Birinci nokta: Evrenin toplam enerjisi sınırlıdır
+
+Termodinamiğin birinci yasası, yalıtılmış bir sistemde enerjinin ne yoktan var edilebileceğini ne de yok edilebileceğini söyler. Enerji yalnızca biçim değiştirebilir. Bu da evrendeki toplam enerji miktarının, evren ortaya çıktığından beri hep aynı kaldığı anlamına gelir.
+
+Evrenin bir başlangıcı olmasaydı, bugüne kadar sonsuz bir zaman geçmiş olurdu. Bu süre içinde kullanılabilir enerji sürekli azalırdı; örneğin ısı giderek daha eşit dağılır. Bu yüzden evren sonsuzdan beri var olsaydı, enerjinin tamamı çoktan tükenmiş olurdu.
+
+Basit bir ifadeyle: Evreni pillerle çalışan bir saat gibi düşün. Termodinamiğin birinci yasası, pillerin şarj edilemeyeceğini ya da değiştirilemeyeceğini söyler. Piller ancak zamanla, saat çalıştıkça güç kaybedebilir. Saatin hep çalışmış olduğunu varsayalım. O zaman piller bugün bitmiş olurdu.
+
+Oysa hâlâ parlayan yıldızlar görüyoruz, gezegenler güneşlerinin etrafında dönüyor, galaksiler evrende yol alıyor. Bu, evrenin hâlâ kullanılabilir enerjiyle dolu olduğu anlamına gelir. Bu da evrenin sonsuzdan beri var olamayacağını açıkça kanıtlıyor. Dolayısıyla evrenin bir başlangıcı ve bir sebebi olmalıdır.
+
+### İkinci nokta: Termodinamiğin ikinci yasası bunu doğruluyor
+
+Termodinamiğin ikinci yasası, kapalı bir sistemdeki şeylerin zamanla daha az düzenli hâle geldiğini ve kullanabildiğimiz enerjinin yavaş yavaş kaybolduğunu söyler.
+
+Daha basit bir ifadeyle: Isı her zaman sıcak cisimlerden soğuk cisimlere doğru akar; öyle ki sonunda her şey aynı sıcaklığa ulaşır. Örneğin sıcak bir fincan kahveyi masada bırakırsan, çevresine ısı verir. Böylece zamanla soğur ve sonunda oda sıcaklığına ulaşır.
+
+Evren hep var olsaydı, şimdiye kadar her şeyin aynı sıcaklıkta olması gerekirdi. Oysa tüm evrende muazzam sıcaklık farkları gözlemliyoruz. Örneğin yıldızlar yanarken uzay soğuk kalıyor ve tüm evrende hâlâ hareket ve yapı var.
+
+Bu, evrenin hâlâ enerji ve düzenle dolu olduğunu ve bu nedenle sonsuzdan beri var olamayacağını kanıtlıyor.
+
+### Üçüncü nokta: Büyük Patlama, enerjinin bir çıkış noktası olduğunu gösteriyor
+
+Evrenin kökenine dair önde gelen bilimsel açıklama, evrenin yaklaşık 13,8 milyar yıl önce son derece sıcak ve yoğun bir durumdan ortaya çıktığını söyler. O zamandan beri evren genişliyor ve soğuyor. Başlangıçtaki enerji zaman içinde madde ve ışınım gibi farklı biçimlere dönüştü.
+
+Bu da evrenin bir başlangıcı olması gerektiğini bir kez daha doğruluyor.
+
+### Dördüncü nokta: Kozmik mikrodalga arka plan ışınımı bir başlangıcı doğruluyor
+
+Büyük Patlama’nın en güçlü kanıtlarından biri, erken evrenden kalan artık ışınım olan kozmik mikrodalga arka plan ışınımıdır (KMA, İng. CMB). Bilim insanları bugün KMA’nın sıcaklığını mutlak sıfırın yaklaşık 2,7 derece üzerinde (Kelvin) ölçüyor. Ancak evren genişledikçe KMA soğuyor.
+
+Bu önemlidir, çünkü sonsuz yaşta bir evrende gözlemlenen özelliklere sahip bir KMA ve sistemli bir soğuma olmazdı. Bunun yerine geçmişten kalan, zamanla soğumuş ve yayılmış sınırlı bir enerji miktarı görüyoruz. Bu da evrenin sonsuz yaşta olamayacağını doğruluyor.
+
+Böylece hiç şüphe olmadan, evrenimizin bir başlangıcı olması gerektiği ve dolayısıyla bir şeyin evreni yoktan yarattığı sonucuna varabiliriz.
+
+Bu noktada yapay zekâya ya da bazı insanlara sorarsan, sana aşağıdaki karşı argümanlardan birini söylemeleri çok olasıdır.
+
+## 1. Sonu olmayan bir sebepler zinciri
+
+Bir karşı argümana göre, evrenimiz başka bir evren tarafından, o evren de bir başka evren tarafından ve bu böyle sonsuza kadar geriye doğru sebeplendiyse, bir ilk sebebe ya da bir Yaratıcıya gerek yoktur.
+
+**Düşünce deneyi**
+
+Bu olabilir mi? Diyelim ki bir kitap ödünç alıyorsun. Bir arkadaşından Afrika filleri hakkında bir kitap istiyorsun, ama onun da önce kitabı başka birinden ödünç alması gerekiyor. O kişi de bir başkasına soruyor ve bu sonsuza dek böyle sürüp gidiyor. Zincir hiç bitmiyorsa ve kitap aslında hiç kimseye ait değilse, kitap hiç eline geçer mi?
+
+Elbette hayır; kitap var olduğu hâlde sana asla ulaşmazdı.
+
+Evren sonu olmayan bir sebepler zincirinin parçası olsaydı ve bu sebeplerin hiçbirinin gerçek bir başlangıcı olmasaydı, şu anki ana asla ulaşamazdık. Bu durumda hiçbir evren olamazdı. Ama evren var olduğuna göre, bir başlangıcı olması gerektiğini biliyoruz.
+
+Ayrıca sonsuz bir sebepler zinciri, zincirin neden var olduğunu açıklamaz. Her halka bir öncekine bağlıdır, ama hiçbiri neden bir şeyin var olduğunu açıklayamaz.
+
+## 2. “Hiçlikten” ortaya çıkan parçacıklar
+
+Biri sana kuantum fiziğinde minicik parçacıkların görünüşte “boş uzaydan” ortaya çıkabildiğini söyleyebilir. Bu, bir evrenin yine de yoktan var olabileceği anlamına mı geliyor?
+
+Hayır. Parçacıkların görünüşte ortaya çıkıp kaybolduğu kuantum dalgalanmaları; uzay, zaman, enerji ve fizik yasaları içinde gerçekleşir. Yani var olan bir temele dayanırlar.
+
+Başka bir deyişle: Bu dalgalanmalar mutlak hiçlikte değil, evrenin içinde gerçekleşir. Dolayısıyla evrenin kendisinin yoktan var olmuş olabileceğini göstermezler.
+
+**Sonuç**
+
+Mantık ve bilim, evrenin belirli bir zamanda ortaya çıktığını ve dolayısıyla bir şey tarafından yaratıldığını açıkça gösteriyor. O hâlde kendisi sebeplenmemiş ve zorunlu olarak uzay ve zamanın dışında var olan bir şey olmalıdır.
+
+---
+
+# Güç, tesadüf — yoksa Yaratıcı mı?
+
+Durak III · Üçüncü Bölüm
+
+https://whygodexists.org/tr/bolum-3.html
+
+**Düşünce deneyi**
+
+Bir sıra domino taşı hayal et. İlk domino taşı, evrenin yaklaşık 13,8 milyar yıl önce ortaya çıktığı Büyük Patlama’dır. Sonraki taş ilk yıldızların oluşumunu temsil eder; onu Güneş’in, sonra Dünya’nın, hayatın ve nihayet insanın ortaya çıkışı izler. İlk domino taşını bir şey devirmiş, yani varoluş zincirini başlatmış olmalı.
+
+Böylece belirleyici soru ortaya çıkıyor:
+
+Böylesine muazzam ve karmaşık bir gerçekliği ne ortaya çıkarmış olabilir?
+
+Kör, kişiliksiz bir güç müydü? Saf tesadüf mü? Yoksa her şeye gücü yeten, bilinçli hareket eden bir Yaratıcı mı? Gelin bunu birlikte bulalım.
+
+## Doğal bir güç müydü?
+
+İlk domino taşını deviren, yani evreni yoktan yaratan şeyin doğal bir güç ya da bir tür enerji olduğu düşüncesiyle başlıyoruz.
+
+Bu düşüncenin şöyle bir sorunu var:
+
+Güçler yoktan nesneler yaratmaz; yalnızca zaten var olan nesneler üzerinde etki ederler. Bu nedenle bir güç, evrenin kendisinin varlığına bağlıdır ve etki edebilmek için uzaya, zamana ve maddeye ihtiyaç duyar. Örneğin yerçekimi nesneleri çekebilir, ama bunun için bu nesnelerin önce var olması gerekir. O hâlde zaman, uzay ya da madde var olmadan önceki en başa geri gidersek, bir güç her şeyi var etmek için hiçliğe nasıl etki edebilirdi? Bu kesinlikle imkânsızdır.
+
+Bunun ötesinde doğa güçleri karar veremez; evren var olduktan sonra yalnızca öngörülebilir biçimde hareket ederler. Evren belirli bir zamanda ortaya çıktığına göre, onun ortaya çıkmasına yol açan bir karar olmuş olmalıdır. Yani ilk sebep, evreni var etmeye karar vermiştir. Böyle bir karar bir irade ve bir akıl gerektirir. Bu nedenle ilk sebep akılsız bir güç olamaz.
+
+## Saf tesadüf müydü?
+
+Şimdi trilyonlarca yıldız ve gezegene sahip sonsuz sayıda evren olduğunu hayal et. Ve evrenimizde Büyük Patlama’dan sonra, Dünya’da hayatın gelişebileceği bir sistemi oluşturmak için mükemmel koşulların bulunması sadece bir tesadüf olsun. Makul bir hikâyeye benziyor, değil mi?
+
+### Birinci nokta:
+
+Evrenimizin pek çok evrenden yalnızca biri olduğunu varsaysak bile asıl sorun yerinde duruyor: Bu evrenler sisteminin tamamının nihai kaynağı nedir? Evrenimizin bir başka evrenden çıkmış olması ya da daha büyük bir çerçevede öylece ortaya çıkmış olması (bazı modellerde varsayıldığı gibi) bir şey değiştirmez.
+
+Yeni evrenler üreten üst bir sistem varsa, o zaman bu sistem nereden geliyor?
+
+Yani başlangıç sorusu ortadan kalkmıyor. Sadece bir seviye geriye itiliyor ve böylece cevapsız kalıyor.
+
+### İkinci nokta:
+
+Tesadüf gerçekte hiçbir şeye yol açmaz. Şeylere sebep olan bir şey değildir; yalnızca bir şeyin olma ihtimalinden söz etmek için kullandığımız bir kelimedir; örneğin bir madeni parayı atıp yazı mı tura mı geleceğini tahmin ederken olduğu gibi.
+
+Biri hayatın saf tesadüf olduğunu düşünüyorsa, aslında şunu söylüyordur: “Nasıl ortaya çıktığını bilmiyorum ama bir şekilde olmuş olmalı.” Oysa bu bir açıklama değil, bir kaçamaktır. Hiçbir şey sebepsiz ortaya çıkamaz ve her şey bir kökene dayanır. Anlaşılması gereken de tam olarak budur.
+
+Bu yüzden evrenimizin ince ayarını açıklamak için sonsuz sayıda evren varsaymak, eksiksiz bir sözlüğün sonsuz sayıda maymunu daktiloların başına oturtarak ortaya çıktığını söylemek gibidir.
+
+Belki trilyonlarca yıl içinde bir gün bir maymun tesadüfen hatasız bir sözlük oluşturur, ama o zaman bile belirleyici soru yerinde durur: Dil, dil bilgisi, maymunlar ve daktilolar nereden geliyor? Daha fazla deneme bunu değiştirmez. Köken sorusu böylece cevaplanmaz, görmezden gelinir.
+
+Birinci ve ikinci noktayı bir anlığına bir kenara bırakalım ve bunun yerine kendimize soralım: Evrenimizin ve Dünya’daki hayatın ince ayarının tesadüfi olayların sonucu olabileceğine inanmak akılcı mı? Bu soruyu cevaplamak için şunu hayal et:
+
+**Düşünce deneyi**
+
+Dünyanın en hızlı arabasının nasıl yapılacağını adım adım anlatan 500 sayfalık bir kitap bulduğunu hayal et. Kitap, gerekli malzemeler, tam ölçüler ve tek tek parçaların birbirine nasıl bağlanması gerektiği hakkında kesin bilgiler içeriyor.
+
+Bu kitabın hiçbir zekâ olmadan ve tesadüfen ortaya çıktığını iddia eden birine inanır mıydın? Birinin sana, milyonlarca maymunun milyarlarca yıl boyunca daktilolarda rastgele tuşlara bastığını ve bir gün tamamen tesadüfen bir maymunun bu kitabı ortaya çıkardığını anlattığını hayal et. Cümle cümle, bölüm bölüm, düşünce düşünce, mantıklı biçimde birbiri üzerine kurulmuş, çelişkisiz, fizik ve mühendisliğe dair derin bir anlayışla.
+
+Buna asla inanmazdın, değil mi?
+
+Böyle bir şey asla tesadüfen ortaya çıkamaz. Böyle bir eser, akıllı bir tasarımcının açık bir işaretidir. Bu kitaptaki bilgiler, zekâ olmadan ortaya çıkamayacak kadar belirli, karmaşık ve iyi yapılandırılmıştır.
+
+Şimdi her biri 500 sayfa uzunluğunda olan ve hepsi çeşitli arabalar ve makineler için teknik çizimler ve şifreli talimatlar içeren 1000 kitaplık bir kütüphane hayal et.
+
+Saf tesadüf ya da zekâdan yoksun bir şey bu 1000 şifreli kitabın kaynağı olabilir mi?
+
+Açıkça hayır. Peki böyle bir kütüphaneyi kendi içinde taşıdığını biliyor muydun?
+
+## İçindeki kütüphane: DNA’n
+
+Bu senin DNA’n. O devasa bir talimat kitabı, 3,2 milyardan fazla “harf” (baz çifti) şifreli bilgi içeren biyolojik bir kütüphane gibidir. Bunlar basılsaydı, her biri 500 sayfalık 1000 kitabı doldururdu.
+
+Bu kod bedenimize şunları söyler:
+
+- Gözlerimizin ışığı nasıl algılayıp tanıdığını
+- Beynimizdeki nöronların anıları saklamak için nasıl bağlantılar kurduğunu
+- T hücrelerinin bağışıklık sistemimizdeki istilacıları nasıl bulduğunu
+- Kalbimizin nasıl kusursuz bir ritimle attığını
+- İç kulağımızın bedenimizi nasıl dengede tuttuğunu
+- İnsülinin kan şekerini nasıl düzenlediğini
+- Bedenimizin iç sıcaklığını nasıl koruduğunu
+- Karaciğerimizin zararlı kimyasalları nasıl zararsız hâle getirdiğini
+- Midemizin, kendini sindirmeden besinleri sindirmek için nasıl asit ve enzim ürettiğini
+- Derimizin yaraları nasıl iyileştirdiğini
+- Gelişim sırasında her hücrenin bedendeki yerini nasıl bulduğunu; örneğin bir karaciğer hücresinin gözümüze ya da beynimize gitmemesi gerektiğini nasıl bildiğini
+- DNA’mızın farklı dokularda nasıl farklı okunabildiğini; öyle ki aynı kodun gen düzenlemesi sayesinde deriyi, kemikleri ve organları inşa ettiğini
+- İnsanın üreme süreci bile bu kod tarafından yönetilir: Bir sperm hücresi bir yumurta hücresini bulur ve onun içine girer girmez yumurta hücresi diğer tüm sperm hücrelerini engellemek için kimyasal bir sinyal gönderir; böylece yumurtayı yalnızca biri döller
+- Ve çok daha fazlası
+
+Bütün bu şaşırtıcı şeyler, DNA harflerinin kusursuz biçimde düzenlenmiş dizilimi tarafından yönetilir. O hâlde şu soru ortaya çıkıyor:
+
+Şifrelenmiş ve hayat veren bilgilerden oluşan bu devasa kütüphane öylece tesadüfen ortaya çıkmış olabilir mi?
+
+Asla. DNA’mızdaki 3,2 milyar harf çiftinin, bedenimizin her işlevini oluşturan ve yöneten, kesin ve hayati talimatlardan oluşan bu devasa kütüphaneyi meydana getirmek için tesadüfen kusursuz biçimde bir araya gelme ihtimali o kadar astronomik ölçüde düşüktür ki bu düpedüz imkânsızdır. Karmaşık bilgi asla kendiliğinden, yoktan ortaya çıkmaz. Her zaman akıllı bir kaynaktan gelir. Bu nedenle DNA bir Yaratıcıya işaret eder.
+
+## Kesintisiz bir tesadüfler zinciri mi?
+
+Evrenin ve hayatın tamamen tesadüfen ortaya çıktığı iddiası, Büyük Patlama’dan sonraki ilk atomlardan yıldızlara, gezegenlere, doğa güçlerine, oradan amino asitlere, ilk canlı hücreye ve DNA’ya kadar her şeyin, birbirini kusursuzca izleyen kesintisiz bir saf tesadüfler zincirinin sonucu olduğu anlamına gelir.
+
+**Düşünce deneyi**
+
+Bir madeni parayı bin kez atman gerektiğini ve her seferinde tura gelmesi, asla yazı gelmemesi gerektiğini hayal et. Tek bir farklı atış bütün sistemi çökertirdi.
+
+İnsanlar evrenin ve hayatın hiçbir plan ya da yönlendirme olmadan tesadüfen ortaya çıktığını iddia ettiklerinde, özünde bunu söylemiş olurlar; sanki bütün belirleyici koşullar, Dünya’da hayatı ortaya çıkarmak için kendiliğinden ideal biçimde art arda dizilmiş gibi.
+
+Tesadüfen gerçekleştiği söylenen bu koşullardan yalnızca bazılarına bakalım.
+
+- Büyük Patlama’nın genişleme hızı kusursuz olmalıydı. Çok hızlı olsaydı galaksiler oluşmazdı; çok yavaş olsaydı evren daha hiçbir şey ortaya çıkmadan çökerdi.
+- Yerçekiminin tam olarak doğru şiddette olması gerekiyordu. Yerçekimi daha güçlü olsaydı yıldızlar çok hızlı yanardı; daha zayıf olsaydı madde bir araya gelip yıldızları, gezegenleri ya da galaksileri oluşturamazdı.
+- Nükleer kuvvetin tam olarak dengeli olması gerekiyordu. Daha güçlü ya da daha zayıf olsaydı atomlar bir arada duramazdı.
+- Elektromanyetik kuvvetin tam olarak doğru olması gerekiyordu. Daha güçlü ya da daha zayıf olsaydı o da hayatı imkânsız kılardı.
+- Dünya’nın kusursuz bir yerde oluşması gerekiyordu. Dünya Güneş’e daha yakın olsaydı çok sıcak, daha uzak olsaydı çok soğuk olurdu; bu da hayatı imkânsız kılardı.
+- Dünya’nın eksen eğikliği ve yörüngesi tam olarak doğru olmalıydı. Dünya’nın 23,5 derecelik eksen eğikliği mevsimlerin başlıca sebebidir ve hayatın gelişebilmesi için tam olarak doğrudur.
+- Ay’ın tam olarak doğru uzaklıkta oluşması gerekiyordu. Çok yakın olsaydı gelgit kuvvetleri Dünya’yı yok ederdi.
+- Güneş’in, Dünya’da hayatı mümkün kılacak doğru büyüklükte olması gerekiyordu. Çok büyük olsaydı kısa bir ömrü ve dengesiz bir enerji yayımı olurdu; çok küçük olsaydı hayatın gelişebilmesi için yeterli ışık ve ısı sağlamazdı.
+- Atmosferdeki oksijen oranının tam olarak dengeli olması gerekiyordu. Daha fazla ya da daha az oksijenle, Dünya’da bildiğimiz şekliyle hayat gelişemezdi.
+
+Burada varlığımızın mümkün olabilmesi için evrende ve Dünya’da kusursuz olması gereken yüzlerce, belki binlerce hassas koşuldan söz ediyoruz. Böyle hassas koşulların adım adım tesadüfen ortaya çıkma ihtimali o kadar astronomik ölçüde düşüktür ki bu varsayım her türlü mantığa ve akla aykırıdır. Bu sadece olası olmamakla kalmaz, kesinlikle imkânsızdır.
+
+Tabii dün bir madeni parayı bin kez attığını ve hiçbir hile olmadan her seferinde tura geldiğini iddia eden birine inanmıyorsan.
+
+Madeni para benzetmesi aslında yanıltıcıdır, çünkü bir paranın yalnızca iki yüzü vardır ve dolayısıyla her atışın ihtimali %50’dir; bu da çok yüksektir. Gerçekte insan hayatına yol açan olayların ihtimali çok daha düşüktür. Yani evreni bir şans oyununa benzetirsek, bu bir madeni para atmaya değil, her seferinde yalnızca bir biletle, bir kez bile kaybetmeden art arda yüzlerce piyango kazanmaya benzer. Bu, sınırsız deneme hakkıyla bile imkânsızdır.
+
+**Sonuç**
+
+Bu, burada tesadüfen bulunmadığımız anlamına gelir. Hiçbir zaman ve hiçbir evren sayısı bu tür bir düzeni yaratamazdı. Dolayısıyla tek mantıklı ve bilimsel sonuç, evrenin her şeye gücü yeten ve her şeyi bilen bir Yaratıcı tarafından yaratılmış olmasıdır.
+
+---
+
+# İlk Sebep’in sıfatları
+
+Durak IV · Dördüncü Bölüm
+
+https://whygodexists.org/tr/bolum-4.html
+
+Evreni ve insanı yalnızca bir Yaratıcının yaratmış olabileceğinden artık kesin olarak emin olduğumuza göre, şu soru ortaya çıkıyor:
+
+Koca bir evreni yoktan yaratabilmek için Yaratıcı hangi sıfatlara sahip olmalıdır?
+
+### Yaratıcı zorunlu ve bağımsız olmalıdır
+
+Dünyada gördüğümüz her şey, var olabilmek için başka bir şeye bağlıdır. Ancak ilk sebep ya da Yaratıcı hiçbir şeye bağlı olamaz ve zorunlu olarak var olmalıdır. Örneğin bir yazarı ve bir hikâyeyi ele alalım. Hikâye, varlığı için yazara bağlıdır. Yazar var olmasaydı, hikâye de var olmazdı. Ancak yazarın varlığı hikâyeye bağlı değildir. Hikâyeyi yazsa da yazmasa da o vardır. Bu bağlamda yazar zorunlu bir varlığı temsil ederken, hikâye bağımlı bir varlığı temsil eder.
+
+Bu bağlamın dışında yazar da evrendeki her şey gibi bağımlıdır ve bir şey tarafından sebeplenmiştir. Yalnızca Yaratıcı zorunlu bir varlıktır. O bağımsızdır ve örnekteki yazar gibi zorunlu olarak var olmalıdır. Aksi takdirde evren ve insan var olmazdı. İlk domino taşını birinin devirmiş olması gerekir.
+
+### İlk sebep ezelî ve ebedî olmalıdır
+
+İlk sebep zorunlu olarak var olması gerektiğinden ve yokluğu söz konusu olamayacağından, yalnızca zamanın ve uzayın ötesinde var olabilir. Dolayısıyla evrenin Yaratıcısının ne başlangıcı ne de sonu olabilir. O ezelî ve ebedî olmalı ve diğer her şeyin sebebi olmalıdır.
+
+### İlk sebep basit olmalı ve parçalardan oluşamaz
+
+Bir şey, taşlardan oluşan bir kule gibi parçalardan oluşuyorsa, bu parçaları bir araya getirecek birine ihtiyaç duyar. Yani bir kule, taşların var olmasına ve birinin onları üst üste dizmesine bağlıdır.
+
+Yaratıcı birden fazla parçadan oluşamaz. Çünkü parçalardan oluşsaydı, birinin bu parçaları önce bir araya getirmesi gerekirdi. O zaman da gerçek ilk sebep o olurdu. Dolayısıyla Yaratıcı eşsiz ve basit olmalıdır. Hiç kimseye ihtiyaç duymaz ve parçalardan oluşamaz.
+
+### İlk sebep her şeye gücü yeten olmalıdır
+
+Dünyamız Güneş’in içine yaklaşık 1,3 milyon kez sığar. Gözlemlenebilir evren yaklaşık iki trilyon galaksi içerir. Bir galakside ortalama yaklaşık bir milyar yıldız bulunur. Bu da toplamda yaklaşık iki milyar trilyon (2 × 1021) yıldız eder. Bütün bunlar yoktan ortaya çıktı. Bu, akıl almaz bir güç gerektirir. Bu nedenle ilk sebep, yalnızca her şeyi yaratmakla kalmayıp aynı zamanda kusursuz yasalar ve düzenle her şeyin işleyişini sürdüren, her şeye gücü yeten bir Yaratıcı olmalıdır.
+
+### İlk sebebin bir iradesi olmalıdır
+
+Evren belirli bir zamanda ortaya çıktığına göre, bu, Yaratıcının belirli bir zamanda onu var etmeye karar verdiği anlamına gelir. Bu da Yaratıcının bir iradesi olması gerektiğini gösterir.
+
+**Sonuç**
+
+Böylece yalnızca saf mantığa dayanarak, ilk sebebin ezelî ve ebedî, zorunlu olarak var olan ve her şeye gücü yeten bir Yaratıcı olması gerektiği sonucuna açıkça varabiliriz.
+
+## Birden fazla Yaratıcı olabilir mi?
+
+Ancak şimdi tek değil, iki ya da daha fazla Yaratıcı olabileceğini iddia edecek insanlar da var. Ama aşağıda gösterileceği gibi bu mantıklı değildir.
+
+Yaratıcı zorunlu olarak var olmalıdır ve başka hiçbir şeye bağlı olamaz. İki ya da daha fazla Yaratıcı olsaydı, bunlar ya:
+
+- tıpatıp aynı olurdu ya da
+- bir şekilde birbirinden farklı olurdu.
+
+### Tıpatıp aynı olamazlar
+
+İki Yaratıcının her bakımdan tıpatıp aynı olduğunu, aynı güce ve aynı iradeye sahip olduğunu varsayalım. O zaman açıkça bunlardan yalnızca birine ihtiyaç olurdu. Dolayısıyla ayrı olsalardı, bir şekilde birbirlerinden farklı olmaları gerekirdi.
+
+### Farklılarsa, biri eksik olmalıdır
+
+Ancak farklı olsalardı, birinde diğerinde olmayan bir şey, örneğin daha fazla bilgi ya da daha fazla güç olsaydı, o zaman biri daha zayıf, eksik olurdu ve sahip olmadığı bir şeye ihtiyaç duyardı. Böylece bağımlı olurdu ve İlk Sebep olamazdı, çünkü İlk Sebep mutlak olarak bağımsız ve kusursuz olmalıdır. Dolayısıyla İlk Sebep ancak tek bir Yaratıcı olabilir. İkinci bir Yaratıcı mantıklı değildir.
+
+### Kim başlardı?
+
+**Düşünce deneyi**
+
+İki arkadaşın, kendi sanal dünyanı inşa edebildiğin Minecraft gibi bir oyunu birlikte oynamak istediğini hayal et. Ama ikisi de şöyle diyor: "Ancak önce sen inşa edersen ben de inşa etmeye başlarım." O zaman dünya asla ortaya çıkmazdı, çünkü hiçbiri ilk adımı atmazdı.
+
+Şimdi dünyayı yaratmak için birden fazla Yaratıcıya ihtiyaç olduğunu hayal et. Ya her biri diğerinin başlamasını bekler. O zaman hiçbir şey olmazdı. Ama bu olamaz, çünkü evrenimiz var ve bir başlangıcı var. Ya da biri tek başına hareket eder ve yaratmayı başlatır. O zaman yalnızca o bağımsızdır ve diğerleri gereksiz olurdu.
+
+### Kim karar verirdi?
+
+İki Yaratıcının farklı düşünceleri olduğunu varsayalım; örneğin biri yıldızların parlak, diğeri sönük parlamasını istiyor. O zaman kimin düşüncesi kazanır? Ne olacağına yalnızca biri karar verebilir. Bu durumda bu, birinin daha güçlü ya da daha belirleyici olduğu anlamına gelirdi; bu da diğerinin bağımlı olduğunu ve zorunlu olmadığını gösterir.
+
+### Birden fazla Yaratıcı kaosa yol açardı
+
+Evrenimize baktığımızda nefes kesici bir düzen ortaya çıkar: Gezegenler kesin yörüngelerde hareket eder, doğa yasaları evrensel ve değişmez biçimde işler ve hayatın kendisi de DNA’da yazılı karmaşık bir dizilim sayesinde ortaya çıkar.
+
+Bu şeyleri birden fazla Yaratıcı tasarlamış olsaydı, kaos beklememiz gerekmez miydi? Aynı resmi yapan ama tasarım konusunda anlaşamayan iki sanatçı hayal et. Biri gökyüzünü maviye, diğeri kırmızıya boyuyor. Biri ağaçlar çiziyor, diğeri onları yeniden siliyor. Sonuç? Bir karmaşa.
+
+Evrenin farklı düşüncelere sahip birçok Yaratıcısı olsaydı, yine kaos beklerdik; örneğin birbiriyle çarpışan gezegenler, yerden yere değişen doğa yasaları, rastgele ortaya çıkan ve düzgün işlemeyen bir hayat.
+
+Peki gerçekte ne görüyoruz? Şunları görüyoruz:
+
+- Güneş her gün tam doğru zamanda doğar.
+- Dünya, Güneş’e kusursuz bir uzaklıktadır; öyle ki hayatın ön koşulu olan sıvı su var olabilir.
+- Gezegenler milyarlarca yıldır uzayda hızla ilerlemelerine rağmen birbirleriyle çarpışmadan istikrarlı yörüngelerde hareket eder.
+- Güneş’in çapı Ay’ınkinden yaklaşık 400 kat büyüktür ve Güneş Dünya’ya Ay’dan yaklaşık 400 kat daha uzaktır; bu sayede bir güneş tutulmasında Ay Güneş’i örter.
+- İlkbahar, yaz, sonbahar ve kışın düzenli ardışıklığı hayatı dengede tutar ve yaşanabilir kılar.
+- Bir günün tam uzunluğu ve gece ile gündüzün her gün birbirini izlemesi.
+
+Bu tür bir düzen ve uyum tek bir sonuca izin verir: Her şeyi yaratan ve her şeyi ayakta tutan bir Yaratıcı olmalıdır.
+
+### Anlaşsalar bile, biri her şeye gücü yeten olmalıdır
+
+Biri şöyle diyebilir: “Belki bütün Yaratıcılar tamamen anlaşıyordur. Hepsi birlikte çalışıyordur ve asla tartışmıyordur.” Bu doğru olsa bile, anlaşıyor olmaları birbirlerine bağımlı ve eksik oldukları anlamına gelirdi. Örneğin iki Yaratıcı gücü eşit olarak paylaşmayı kararlaştırırsa, ikisi birden her şeye gücü yeten olamaz.
+
+Birbirleri tarafından sınırlanırlar, gerçek bir İlk Sebep ise sınırlanamaz. Var olmak için başka bir şeye bağlı olmamalıdır. Diğer bütün Yaratıcılar bu tek olana bağlı olurdu; bu da onların gerçekten bağımsız olmadığı anlamına gelir. Bu nedenle İlk Sebep olamazlar ve zorunlu olmazlardı.
+
+**Sonuç**
+
+Böylece tek mantıklı sonuç şudur: Açıkça yalnızca tek, her şeye gücü yeten ve bağımsız bir Yaratıcı olabilir. Geri kalan her şey yaratılmıştır.
+
+---
+
+# Mesaj
+
+Durak V · Beşinci Bölüm
+
+https://whygodexists.org/tr/bolum-5.html
+
+Mantık yoluyla çürütülemez bir sonuca ulaştık: Evrenin ve her türlü varlığın ardındaki ilk sebep olan, ezelî ve ebedî, kendiliğinden var olan, her şeye gücü yeten ve zorunlu bir Yaratıcı olmalıdır.
+
+Evren kendi kendini yaratmış olamaz; ne sonsuz olabilir ne de yoktan var olmuş olabilir. İlk domino taşını iten biri olmalıdır.
+
+Bu sonuca varmak için bir dine ihtiyacımız yoktu, yalnızca mantıklı düşünmeye ihtiyacımız vardı. Buraya kadar geldiysen, artık bu konuda kesin bir eminliğe sahip olmalısın. Tabii bir maymunun, en hızlı araba hakkındaki bir kitap gibi karmaşık bir şeyi ortaya çıkarabileceğini hayal edebiliyorsan başka. Burada bundan yola çıkılmıyor.
+
+Peki sonra ne olacak? Bu sonuca vardıktan sonra şimdi kendimize ne sormalıyız? Şu soruyu:
+
+Bütün dinlere baktığımızda, aralarında dinî metni Tanrı’yı bu şekilde tarif eden bir din var mı? Sen ne düşünüyorsun?
+
+Evet, gerçekten de diğer bütün dinlerden ayrılan ve mantıklı düşünerek bulduğumuz sıfatların tam olarak aynısını yansıtan bir dinî metin var. Aşağıda bu, seçilmiş birkaç ayetle gösterilecek.
+
+> Tanrınız bir tek Tanrıdır. O, merhamet eden, merhametli olandan başka Tanrı yoktur.
+>
+> [2:163]
+>
+> O doğurmamış ve doğmamıştır. Hiçbir şey O'na denk değildir.
+>
+> [112:3-4]
+>
+> Allah çocuk edinmemiştir; O'nun yanında hiçbir tanrı yoktur, olsaydı, her tanrı kendi yarattığı ile beraber gider ve birbirinden üstün olmağa çalışırlardı. …
+>
+> [23:91]
+>
+> O her şeyden öncedir; kendisinden sonraya hiçbir şeyin kalmayacağı son'dur; varlığı aşikardır; gerçek mahiyeti insan için gizlidir. …
+>
+> [57:3]
+>
+> Allah her şeyin yaratanıdır. O her şeye Vekil'dir.
+>
+> [39:62]
+>
+> Gökleri ve yeri yaratması, dillerinizin ve renklerinizin değişik olması, O'nun varlığının belgelerindendir. Doğrusu bunlarda, bilenler için dersler vardır.
+>
+> [30:22]
+>
+> Ey insanlar! Sizin yaratılmanızda ve canlıların yeryüzünde yayılmasında, kesin olarak inanan kimseler için ibretler vardır.
+>
+> [45:4]
+
+Ayetlerin Türkçesi: Diyanet İşleri meali, quran.com’da yayımlandığı şekliyle. Ayet numaraları, quran.com’daki gibi yaygın numaralandırmayı izler.
+
+Bunlar, bu uyumu yansıtan yalnızca birkaç örnek ayet. Peki hangi dinî kitaptan geliyorlar?
+
+Bunlar, Arapça olarak indirilmiş olan Kur’an’daki Tanrı sözlerinin anlamının bir çevirisidir. Ancak dikkat çekici olan yalnızca bu uyum değil; Kur’an’ı diğer bütün dinî kitaplardan ayıran bir özellik daha var.
+
+**Düşünce deneyi**
+
+Bu özelliği kavramak için şunu hayal et: Hayatında hiç futbol oynamamış kırk yaşında bir adam ilk kez bir futbol sahasına çıkıyor ve Messi ve Ronaldo gibi dünyanın en iyi oyuncularını acemi gibi gösteriyor. Hiç deneyimi olmayan, tek bir antrenmana bile katılmamış, topla hiç oynamamış biri bir gecede dünyanın en iyi oyuncusu olabilir mi?
+
+Bu elbette mümkün değil. O zaman şuna ne dersin: Biri sana hiç şiir yazmamış, tek bir satır edebiyat okumamış ve ne okuma ne de yazma bilen bir adamdan söz ediyor. Bu adam bir sabah kalkıyor ve birden Shakespeare’in, Goethe’nin, García Lorca’nın ya da herhangi bir şiir ustasının ortaya koyduğu her şeyi aşan sözler okumaya başlıyor. Bunu mümkün görüyor musun?
+
+Böyle bir mucize ancak bir Disney hikâyesinde mümkün olurdu. Ama gerçekte aklı başında hiç kimse böyle bir hikâyeye ciddi olarak inanmazdı.
+
+Bu imkânsızsa, şimdi kendine şu soruyu sor: 1400 yılı aşkın bir süre önce Arap Yarımadası’nda yaşanan Kur’an’ın hikâyesi nasıl oluyor da tam olarak bunu yansıtıyor?
+
+## Peygamber’in ﷺ hikâyesi
+
+Peygamber Muhammed ﷺ 570 yılı civarında Mekke’de yetim olarak dünyaya geldi. Putperestliğin damgasını vurduğu, alkolün, adaletsizliğin, fuhşun ve kabile savaşlarının gündelik hayatın parçası olduğu bir toplumda büyüdü. Daha genç bir adamken dürüstlüğü, yardımseverliği, temizliği ve adaletiyle öne çıkıyordu. İnsanlar ona boşuna “el-Emîn”, yani güvenilir dememişti; çünkü yalan söylemediği, aldatmadığı ve insanlara adaletle davrandığı biliniyordu. O dönemde dil sanatı en yüksek erdem sayılıyordu. Araplar panayırlarda şiir ve hitabette yarışır, dilin gerçek ustaları olarak görülürdü. Ancak Peygamber Muhammed ﷺ’in şiire yeteneği yoktu ve hiç şiir yazmamıştı. O dönemin çoğu insanı gibi ne okuma ne de yazma biliyordu.
+
+Ama kırk yaşından sonra, bir gecede birden, Arap dilinde o güne kadar yazılmış her şeyi aşan sözler okumaya başladı. Kur’an’ın indirilmesinden önce Arap edebiyatı yalnızca iki ana türe (nesir ve şiir) ayrılırken, Kur’an bir gecede bu sınırları aştı ve biçim, güzellik, belagat, ifade gücü ve derin anlam bakımından bugüne kadar eşi bulunmayan, tamamen yeni bir edebî tür ortaya koydu. Tanrı, Kur’an’da şiir ustalarına doğrudan meydan okudu: Onun kaynağından şüphe ediyorlarsa, benzeri tek bir sure ortaya koysunlar. Ama en yetenekli şairler bile başaramadı.
+
+İslam’dan önce Kâbe, putperestliğin dinî kalbiydi. Bütün Arabistan’dan kabileler, putlarına tapmak için her yıl Mekke’ye hacca gelirdi. Kâbe’nin bekçileri ve Mekke’nin en güçlü kabilesi olan Kureyş bu sayede güce, dinî itibara ve ekonomik kazanca sahipti. Dolayısıyla zenginlikleri ve otoriteleri, putlara tapan ve bütün Arabistan’dan hacıları çeken bir dinî sisteme dayanıyordu. Aynı zamanda adaletsizlik, yetimlerin ve yoksulların sömürülmesi, kadınların ve kölelerin aşağılanması ve tefecilik toplumu şekillendiriyordu.
+
+İslam bu sistemle doğrudan karşı karşıya geldi. Putları cansız nesneler olarak reddetti, tek olan Tanrı’ya ibadet edilmesini istedi ve Tanrı katında önemli olanın iman, takva ve ahlak olduğunu ilan etti. Birinin zengin ya da yoksul, hür ya da köle, Arap ya da Arap olmayan olması değil. Gittikçe daha fazla insan atalarının putperestliğinden yüz çevirdi. İslam’ı kabul eden yalnızca sahte tanrıları değil, güçlü Kureyş’e zenginlik, güç ve toplumsal üstünlük getiren toplumsal düzeni de terk ediyordu.
+
+Kur’an’ı ne dil ne de içerik bakımından çürütebildikleri için argümanlarla değil, şiddetle karşılık verdiler. Onu tebliğ edenleri açlıkla, işkenceyle ve cinayetle susturmaya çalıştılar. Peygamber’e ﷺ sihirbaz dediler ve onu servetle, güçle ve Mekke’nin en güzel kadınlarıyla satın almaya çalıştılar. Bir sahtekârın isteyebileceği her şey. Yeter ki mesajı bıraksın. Ama o hiç tereddüt etmeden reddetti. Hatta Kureyş kabilesinin bir parçası olan Peygamber’in ﷺ bütün boyuna karşı tam bir boykot uyguladılar. Boykot yaklaşık üç yıl sürdü ve Mekke şehrinin dışında bir vadiye sürgün edildiler. Bu süre boyunca onlara ne yiyecek ne de ticaret malı satılmasına izin verildi. Medine’den başka kabileler İslam’ı kabul edip Müslüman topluluk Medine’ye hicret ettikten sonra Kureyş, İslam’ı savaşla yok etmeye çalıştı.
+
+Ama ne şiddet ne de zulüm mesajı durdurabildi. Birkaç yüzyıl içinde İslam, özellikle Arap Yarımadası’nın ticaret yolları üzerinden İran ve Orta Asya’dan Çin’e kadar, Hint Okyanusu üzerinden de Endonezya’ya ve Afrika ülkelerinin derinliklerine seyahat eden tüccarlar ve âlimler aracılığıyla birçok bölgeye yayıldı. Kuzey Afrika ve İspanya gibi fetihle ulaşılan, İslam’ın yönettiği bölgelerde Hristiyanların ve Yahudilerin dinlerini yaşamaya devam etmelerine izin verildi. Bu, Yahudilerin ve Müslümanların öldürüldüğü, sürüldüğü ya da Hristiyanlığa zorlandığı Haçlı Seferleri ve 15. yüzyıldaki İspanya’nın Hristiyanlar tarafından yeniden fethiyle güçlü bir tezat oluşturur.
+
+Meydan okuma bugüne kadar geçerliliğini korudu. Hiçbir şair ve hiçbir dil bilimci, Kur’an’ın dilsel ve edebî eşsizliğini taklit edebilmiş değildir.
+
+Kur’an’ın sessiz bir yazı odasında ortaya çıkmadığı, aksine Peygamber ﷺ kendi hemşehrilerinin savaşına, açlığa, zulmüne ve boykotuna katlanırken sözlü olarak aktarıldığı düşünülürse, bu dil mucizesi insani ölçülerle daha da açıklanamaz görünür. Bu yaşam koşulları ve mesajın taklit edilemez doğası tek bir sonuca izin verir: Bu, insana gönderilmiş ilahî bir vahiydir.
+
+## Hiç kimsenin bilemeyeceği bilgiler
+
+Taklit edilemez dil üslubunun yanı sıra Kur’an’da hayranlık uyandıran başka yönler de var; örneğin tarihî doğruluk, gerçekleşen kehanetler ve 7. yüzyılda hiç kimsenin bilemeyeceği bilimsel gerçeklerin bulunması.
+
+Bunun için 7. yüzyılda, insanların Dünya’nın düz olduğunu ve yıldızların onun etrafında döndüğünü düşündüğü bir dönemde bir kitabın ortaya çıktığını hayal et. O zamanlar hiç kimse evrenin gökyüzündeki Güneş’ten, Ay’dan ve yıldızlardan ölçülemeyecek kadar büyük olduğunu bilmiyordu. Arap çölünün kavurucu sıcağının ortasında, şiire hayran olan ve sürekli kabile savaşlarına karışan göçebeler arasında, okuma yazma bilmeyen bir adam, hiçbir zaman okuma ya da yazma öğrenmeden ve modern bilime erişimi olmadan bu kitabı tebliğ etti. Ve yine de Kur’an, ancak 1000 yıldan fazla bir süre sonra keşfedilen şeyleri anlatıyor.
+
+Kur’an genişleyen bir evrenden söz ediyor (51:47); bu, modern astronomi onu 1929’da kanıtlayana kadar Einstein’ın bile dışladığı bir keşifti. Stephen Hawking bu keşfi “yirminci yüzyılın büyük entelektüel devrimlerinden biri” olarak nitelendirdi.
+
+Kur’an, göklerin ve yerin bir zamanlar bitişik bir kütle olduğunu ve ayrıldığını söylüyor (21:30); tıpkı ancak 1927’de yayımlanan Büyük Patlama teorisinin tarif ettiği gibi.
+
+Kur’an’ın bir başka büyük açıklaması da Güneş’in evrende belirli bir hedefe doğru yol aldığıdır (36:38). Oysa o dönemin insanları için Güneş, Dünya’nın etrafında dönen bir gök cisminden başka bir şey değildi. Güneş’in uzayda hareket ettiğini teorik olarak ilk tarif edenler 17. yüzyılda Isaac Newton ve René Descartes oldu.
+
+Kur’an göğün koruyucu işlevinden de söz etti (21:32); oysa atmosferimizin koruyucu işlevi ancak 20. yüzyılda keşfedildi.
+
+Dağları yerin derinliklerine uzanan kazıklara benzetiyor (78:7); bu, ancak 19. yüzyılda “Hindistan Büyük Trigonometrik Ölçümü” (Great Trigonometrical Survey of India) sırasında keşfedilen jeolojik bir gerçektir.
+
+Hatta yüzeyin altında ilerleyen iç deniz dalgalarını bile tarif ediyor (24:40); bu, ancak 20. yüzyılda kanıtlanan bir olgudur.
+
+Kur’an, modern beyin araştırmalarının ortaya çıkmasından 1000 yılı aşkın bir süre önce, yalanın yerinin alın olduğuna özellikle işaret etti (96:15-16); bilim bugün bu bölgeye prefrontal korteks diyor.
+
+Ayrıca acının deriye bağlı olduğuna da işaret etti (4:56); hem de hekimler %90’ı deride bulunan ağrı reseptörlerini keşfetmeden çok önce.
+
+Dişi sivrisinek ve “onun üstündeki” örneğini verdi (2:26); hem de modern mikroskoplarla sivrisineklerin sırtında minicik ektoparazit Culicoides (Trithicoides) anophelis keşfedilmeden 1300 yılı aşkın bir süre önce.
+
+Ve 1400 yılı aşkın bir süre önce Kur’an, bal arısının dişi olduğunu ve balı karnında taşıdığını anlatıyor; bunlar tamamen bilinmeyen ayrıntılardı. Aristoteles arıların cinsiyeti konusunda yanıldı ve işçi arıların gerçekten dişi olduğunu ancak 1670’te Jan Swammerdam kanıtladı (16:68-69).
+
+Ama hepsi bu değil. Kur’an, arının birden fazla midesinden söz ediyor. Yüzyıllar sonra biyoloji, arıların biri sindirim için, diğeri bal deposu olarak iki midesi olduğunu doğruluyor.
+
+Sıradaki de daha az inanılmaz değil. 7. yüzyılda Kur’an, insanın erkek ve kadın sıvısından oluşan “karışık bir damla”dan meydana geldiğini anlatıyor (76:2) ve ardından gelen gelişim evrelerini ancak modern embriyolojinin doğrulayabildiği bir kesinlikle sıralıyor (23:12-14). Oysa o dönemde ve yüzyıllar sonrasında bile görüşler temelden yanlıştı. Aristoteles, erkek tohumunun kadının adet kanını şekillendirerek embriyoya dönüştürdüğünü öğretiyordu. 17. yüzyılda spermler keşfedildi ve parazit sanıldı ya da tohumda veya yumurtada minicik, tamamen şekillenmiş insanlar olduğuna inanıldı. Hayatın gerçekten sperm ile yumurtanın birleşmesiyle başladığını ancak 1876’da Oskar Hertwig keşfetti.
+
+Bu ayrıntılı bilimsel gerçeklerin yanı sıra Kur’an, olması çok düşük ihtimalli kehanetlerde bulundu; örneğin Romalıların, Persler karşısındaki ezici yenilgilerinden sonra üç ila dokuz yıl içinde Persleri yeneceklerini önceden haber verdi (30:2-4); o dönemde imkânsız görünen ama sonradan gerçekleşen bir kehanet.
+
+Kur’an kehanetlerin yanı sıra kaybolmuş bilgileri de açığa çıkardı; örneğin Firavun’un, Tanrı’ya ulaşabilmek için “Hâmân” adlı vezirlerinden birine bir kule inşa etmesini emrettiğini (28:38). Oysa 7. yüzyıldan kalma hiçbir yazılı belge o zamana kadar bilinmeyen hiyeroglif bir ismi içeremezdi, çünkü hiyerogliflerin anlamı o dönemde tamamen unutulmuştu. Hiyeroglif yazısı ancak 19. yüzyılda çözüldü. Cerrah ve tarihçi Dr. Maurice Bucaille bunu araştırdı ve bu ismi Viyana’daki Mısır’a ait bir taş tablette keşfetti; ayrıca Hâmân’ın “taş ocağı işçilerinin başı” unvanını taşıdığını buldu. Bunun aynı Hâmân olup olmadığı açık kalıyor, ama isim vardı ve bu adam inşaattan sorumluydu. 7. yüzyılda okuma yazma bilmeyen biri böyle bir ayrıntıyı, ilahî vahiy olmadan nasıl bilebilirdi?
+
+Aynı şekilde Kur’an, “firavunlar” ile “krallar” arasında kesin bir ayrım yapar. Oysa yüzyıllar boyunca bütün Mısır hükümdarlarının firavun olduğu sanıldı. “Firavun” unvanının ancak daha sonraki bir dönemde kullanıldığını ilk kez hiyerogliflerin çözülmesi gösterdi. Öyleyse 7. yüzyılda bir insan bu farkı nasıl bilebilirdi? Hatta Kitab-ı Mukaddes’te bile İbrahim, Yusuf ve Musa’nın (onlara selam olsun) firavunlarla muhatap olduğu yanlış olarak geçer.
+
+Bütün bu bilgiler, tek bir hata ya da çelişki olmadan, sözlü olarak aktarılmış tek bir başyapıtta. 1000 yılı aşkın bir süre sonra mikroskoplar, teleskoplar ve modern araştırmalarla doğrulanan ifadeler.
+
+Bugün bile, süper bilgisayarlarla ve en modern teknolojiyle, aynı anda eşsiz bir edebî tür ortaya koyan, kaybolmuş tarihî sırları içeren, olması düşük ihtimalli gelecek olaylarını hatasız biçimde önceden haber veren ve ancak yüzyıllar sonra keşfedilecek bilimsel gerçekleri tarif eden bir kitap yazmak imkânsız olurdu.
+
+Tanrı’dan başka kim, 7. yüzyılda, okulda okutulan tıbbın olmadığı, kitapların, laboratuvarların, mikroskopların ya da teleskopların ve bilimsel araştırmanın bulunmadığı bir toplumda bir insana; ancak yüzyıllar sonra modern bilimle doğrulanan tıbbi, kozmolojik ve tarihî ayrıntılar içeren ve dilsel güzelliğini bugüne kadar hiçbir şairin taklit edemediği sözlü bir mesajı vahyedebilirdi? 1000 yılı aşkın bir süre sonra modern araştırmalarla keşfedilen ayrıntılar. Ve bütün bunlar zulmün, boykotun ve savaşın ortasında.
+
+**Alıntı**
+
+Embriyolog Dr. Gerald C. Goeringer şöyle dedi: “Nispeten az sayıdaki Aayah’ta [Kur’an ayetinde], germ hücrelerinin karıştığı andan organogeneze kadar insan gelişiminin oldukça kapsamlı bir tarifi yer almaktadır. Sınıflandırma, terminoloji ve tarif bakımından insan gelişimine dair böylesine açık ve eksiksiz bir kayıt daha önce mevcut değildi.” (İngilizceden çeviri)
+
+Bütün hayatın boyunca bunu düşünsen ya da geleceğin en gelişmiş yapay zekâ sistemlerine sorsan bile, bir insanın Kur’an’ı nasıl ortaya çıkarmış olabileceğini açıklayan mantıklı bir senaryo bulamayacaksın. Kur’an’ın içeriği, 7. yüzyılda bir insanın bilebileceği ya da tahmin edebileceği şeylerin çok ötesine geçiyor. Dolayısıyla bu ancak ilahî bir mesaj olabilir.
+
+---
+
+# Yeni başlangıç
+
+Durak VI · Altıncı Bölüm
+
+https://whygodexists.org/tr/bolum-6.html
+
+## Bu mesajın öğrettikleri
+
+İnsanları yalnızca tek bir Tanrı’ya ibadet etmeye, anne babalarına iyi davranmaya, yoksullara sadaka vermeye, iffetlerini korumaya, komşularına nazik davranmaya, asla masum bir cana kıymamaya, zulme ve haksızlığa karşı durmaya ve savunmada bile ahlaki sınırları aşmamaya çağıran bir mesaj.
+
+Yalanı, gıybeti, alkolü, kumarı, sömürüyü, faizi ve sana ya da başkalarına acı veren diğer davranışları yasaklayan bir mesaj. İnsanları ilim peşinde koşmaya, sevdikleri şeylerden infak etmeye, kendileri için istediklerini başkaları için de istemeye ve son nefeslerine kadar iyilik yapmaya çağırır. Ve bütün bunların mükâfatı: cennette sonsuz bir hayat.
+
+Kur’an’a göre Tanrı, farklı zamanlarda belirli kavimlere Âdem’den İbrahim’e, Musa’ya ve İsa’ya (onlara selam ve bereket olsun) kadar peygamberler gönderdi. Peygamberlere, ilahî mesajlarını kanıtlayan mucizeler verildi. Son peygamber olarak Peygamber Muhammed ﷺ bütün insanlığa gönderildi. Kur’an ise hem mucize hem de kıyamet gününe kadar bütün insanlar için geçerli olan son mesajdır. Kız bebeklerin diri diri gömüldüğü, kadınların hiçbir hakkının olmadığı, kölelerin sömürüldüğü ve insanların kabilelerine ve soylarına göre değerlendirildiği bir dönemde indirildi.
+
+Tam da bu dönemde kadınlar mülkiyet, miras, eğitim ve ticaret hakkı kazandı. Artık hiç kimse onların rızası olmadan mallarından alamaz ve onlara herhangi bir haksızlık yapamazdı. Yetimler ve malları koruma altına alındı. Yoksullar ve köleler haklar kazandı; artık hiç kimse bir başkasından üstün sayılmıyordu; üstünlük ancak iman, salih ameller, takva (Tanrı bilinci) ve Tanrı’nın emirlerine uyup yasaklarından kaçınmakla olabilirdi.
+
+İslam’ın 7. yüzyılda ilahî hak olarak ilan ettiği şeyleri, Batı’daki insanlar ancak 20. yüzyılda protestolar, devrimler ve sivil haklar hareketleriyle zorlukla elde edebildi. Bir karşılaştırma: Afrikalı insanların hayvanlar gibi sergilendiği Avrupa’daki son sözde “insan hayvanat bahçesi” 1958’de kapatıldı. Almanya’da ise koca, 1970’lere kadar karısının mal varlığı üzerinde onun rızası olmadan tasarrufta bulunabiliyordu.
+
+7. yüzyılda ise Habeşli bir köle olan Bilal bin Rabah, ilk müezzin olma şerefine eriştirildi; bu, onurun ve mertebenin soya, ten rengine ya da toplumsal konuma bağlı olmadığının bir sembolüydü. Büyük ölçüde okuma yazma bilmeyen bir çöl kültüründen kısa sürede, yüzyıllar boyunca bilimde öncülük eden bir medeniyet doğdu. Bu medeniyet, dünyayı bugün hâlâ şekillendiren temeller attı:
+
+Harezmî (780–850) cebiri geliştirdi, İbnü’l-Heysem (965–1040) optikte devrim yaptı, İbn Sînâ (980–1037) tarihin en etkili tıp eserlerinden birini yazdı ve bu eser Avrupa’da 17. yüzyıla kadar okutuldu, Fâtıma el-Fihriyye (857–859) dünyanın ilk ve hâlâ faaliyette olan en eski üniversitesini kurdu; bunlar yalnızca birkaç örnek.
+
+Bu altın çağ, inanç yüzünden ya da Kilise’nin Orta Çağ’da yürüttüğü türden bir din ile bilim mücadelesi yüzünden sona ermedi; inanç ilkelerinden uzaklaşan Müslüman hükümdarlar, iktidar mücadeleleri, aşırı zenginlik, yıkıcı savaşlar ve istilalar gibi çeşitli etkenler yüzünden sona erdi.
+
+1258 yılında Bağdat Moğollara yenik düştü. Bu sırada o dönemin dünyasının en büyük kütüphanesi olan ünlü Beytü’l-Hikme de yok edildi. O dönemde Avrupa’nın en iyi kütüphaneleri birkaç düzine kitaptan fazlasına zor sahipken, yalnızca bu koleksiyon tıp, matematik ve ilahiyat alanında yaklaşık 400.000 eser içeriyordu. Sayısız yazma eser Dicle Nehri’ne atıldı ve nehir mürekkepten simsiyah oldu. Bu yıkımla dünya en büyük bilgi merkezlerinden birini kaybetti.
+
+İspanya’da 1492’de Reconquista ile, Endülüs’ü bilim ve mimarinin merkezi hâline getirmiş olan yaklaşık 800 yıllık Müslüman hâkimiyeti sona erdi. Sonraki yüzyıllarda sömürgecilik, emperyalizm ve örneğin Irak, Somali, Afganistan, Libya, Yemen ve Suriye’deki tekrarlanan askerî müdahaleler, İslam dünyasının geniş bölgelerinde siyasi ve ekonomik istikrarsızlığa yol açtı; bunun sonuçları günümüze kadar uzanıyor. Bu da İslami ilkelerden çok kendi iktidar çıkarlarını ve başka ülkelerin çıkarlarını temsil eden otoriter rejimlerin önünü açtı.
+
+Ama ne sömürgecilik, ne savaşlar, ne otoriter rejimler ne de İslam karşıtı propaganda bu mesajın ışığını söndürebildi. Tam tersine: İslam en hızlı büyüyen dindir ve her yıl dünyanın her yerinden yeni mensuplar kazanır. Çünkü İslam belirli bir halka ya da millete bağlı değildir, bütün insanlığa seslenir. İnancı, hukuku ve güzel ahlakı bir araya getiren mükemmel bir dindir. İnsan hayatının manevi ve bedenî bütün alanlarını düzenler; insanın Yaratıcısıyla, kendisiyle, ailesiyle ve toplumuyla ilişkisini düzene koyar.
+
+Kur’an’dan, Peygamber’in ﷺ öğretilerinden ve İslam hukukunun temellerinden gelen sağlam ilkelere dayanan, zamanın ötesinde bir mesajdır. Bu yüzden değişen bir dünyada İslam, insanı zamandan ve mekândan bağımsız olarak hayatının her alanında yönlendiren evrensel bir rehber olarak kalır.
+
+## Sen ne düşünüyorsun:
+
+Neden daha önce Kur’an’ın mucizelerini ya da Peygamber Muhammed’in ﷺ eşsiz merhametini, cömertliğini ve iyiliğini gösteren pek çok rivayeti hiç duymadın?
+
+Bunun yerine, Kur’an’ı kendin okuyup kendi fikrini oluşturmaman için bilinçli olarak olumsuz görüntüler ve bilgilerle besleniyorsun (buna çerçeveleme, İng. framing da denir). Böylece hükmü, insanlar hakikati izleyip onların sistemiyle yüzleşseydi en çok kaybedecek olanlara bırakasın diye.
+
+Açgözlülüğe, eşitsizliğe, sömürüye, faize, rüşvete, yolsuzluğa ve propagandaya dayanan ve alkolün, uyuşturucunun, pornografinin ve fuhşun yayılmasını teşvik eden bir sistem. İslam’ın en kesin biçimde yasakladığı şeyler. Buna karşılık İslam zenginleri her yıl mal varlıklarının %2,5’ini ihtiyaç sahiplerine vermekle yükümlü kılar ve servetin istiflenmesini yasaklar.
+
+Dolayısıyla çoğu zaman elitlerin ve zenginlerin çıkarlarına hizmet eden en güçlü medya şirketlerinin ve politikacıların İslam’ı sistematik olarak bir tehdit gibi göstermesi pek şaşırtıcı değil. Çünkü İslam onların sistemiyle yüzleşir.
+
+## Yolculuğun sonu
+
+Böylece yolculuğumuzun sonuna geldik.
+
+**Düşünce deneyi**
+
+Şimdi sonsuz sonuçları olan karmaşık bir oyuna başladığını hayal et. Oyunu başarıyla tamamlayabilmen için oyunun geliştiricisinden açık ve ayrıntılı bir kılavuz alıyorsun. Kılavuz oyunun amacını içeriyor, kuralları açıklıyor ve seni tehlikelere karşı uyarıyor. Yani kılavuz, oyunu özellikle başarılı bir şekilde tamamlayabilmen için gereken her şeyi içeren rehberin. Böyle bir durumda kılavuzu görmezden gelip öylece oynamaya başlar mıydın?
+
+Kimse onu görmezden gelmezdi, değil mi?
+
+Sonra, öldükten sonra uyandığını ve hayatın boyunca gerçek kılavuzu hiçe saydığını ve hayatının amacını yerine getirmediğini öğrendiğini hayal et. Ne yazık ki bir oyundaki gibi geri dönüp her şeye yeniden başlayamazsın.
+
+Kur’an senin kılavuzun; gökleri ve yeri yaratan Yaratıcının sözüdür. Sana neden var olduğumuzu, bu hayattaki görevimizin ne olduğunu, neden acının var olduğunu, Tanrı’nın zalimleri neden hemen cezalandırmadığını, ölümden sonra bizi neyin beklediğini ve dünyadaki sınavını nasıl özellikle başarılı bir şekilde vereceğini açıklayan bir mesaj ve bir rehberdir. Kur’an bir yandan ateşe götüren adaletsizliğe, zulme, günaha ve inkâra karşı uyarır. Öte yandan adalete, merhamete, Tanrı bilincine, imana, salih amellere, sonsuz cennete götüren doğru yola davet eder.
+
+Bu noktada İslam hakkında herhangi bir sorun varsa, yakınındaki bir camiye gidebilir ya da telefonla iletişime geçebilirsin. Genellikle sorularını cevaplayabilirler.
+
+Benimle iletişime geçmek istersen bu da mümkün. Bana aşağıdaki yollarla ulaşabilirsin.
+
+- E-posta: info@whygodexists.org
+- Telegram: @TRLA3
+- LinkedIn: linkedin.com/in/trla3
+
+Sorularına cevap vermek, kitap önermek ya da yakınında bir Müslüman topluluk bulmana yardım etmek gibi her konuda sana memnuniyetle yardımcı olurum. Başka sorun yoksa ve İslam’ı kabul etmek istiyorsan, yapman gereken tek şey kelime-i şehadeti Arapça ya da bildiğin bir dilde söylemektir.
+
+> “Eşhedü en lâ ilâhe illallah ve eşhedü enne Muhammeden Resûlullah”
+>
+> Anlamı şudur: “Allah’tan başka ilah olmadığına şahitlik ederim ve Muhammed’in O’nun elçisi olduğuna şahitlik ederim.”
+
+Bu şehadete kalpten inanır ve onu söylersen Müslüman olursun. Bir insan İslam’ı kabul ettiği anda önceki bütün günahları bağışlanır. Arapça “İslam” kelimesi Tanrı’nın iradesine teslim olmak anlamına gelir; “Müslüman” kelimesi ise iradesini Tanrı’ya teslim eden kişiyi ifade eder.
+
+## İslam’ın beş şartı
+
+### Kelime-i şehadet
+
+Kelime-i şehadet, İslam’ın beş şartının ilkidir. İslam’ı kabul etmek, bilinçli olarak Allah’ın iradesine teslim olmak, O’nun ilahî emirlerine ve yasaklarına boyun eğmek ve hayatın her durumunda O’na güvenmek demektir.
+
+Bu, özgürlüğünü kaybetmen anlamına gelmez. Bir toplumdaki yasalar herkesin iyiliğini ve özgürlüğünü korumak içindir. Bu yasalara gönüllü olarak uyan kişi özgürlüğünü kısıtlamış olmaz. Tam tersine, kendi özgürlüğünü ve o toplumdaki bütün insanların özgürlüğünü güvence altına alır ve korur. Özgürlük bu sayede sınırsız olmasa da.
+
+Aynı ilkeye göre bir insan ilahî emirlere uymakla özgürlüğünü kaybetmez. Tanrı her şeyi bilendir, merhametlidir, iyilik sahibidir ve kullarını gözetendir; bizi O yarattı ve bizim için en iyisinin ne olduğunu bilir. Dolayısıyla O’nun yasaları insanın iyiliğine ve korunmasına hizmet eder. Bu emirlere uyan kişi özgürlüğünü kaybetmez; aksine bütün hayatını kendisi ve toplum için en iyi olana göre düzenler.
+
+### Beş vakit namaz
+
+İslam’ın ikinci şartı beş vakit namazdır. Müslümanlar her gün beş farz namaz kılmakla yükümlüdür. Namazlar güne yayılmıştır: biri sabah erkenden güneş doğmadan önce, biri öğleyin, biri ikindide, biri güneş battıktan sonra ve biri gece. Namaz, seninle Tanrı arasında doğrudan bir bağdır. Seninle Tanrı arasında, örneğin bir rahip gibi bir aracı yoktur. Allah’tan bir şey istemek istediğinde doğrudan O’na hitap edersin. Hata yaptığında bunları başkalarının önünde açıklaman gerekmez; doğrudan Allah’tan bağışlanma dilersin.
+
+### Zekât
+
+İslam’ın üçüncü şartı zekâttır. Mal varlığı en az 87,48 gram altın değerine ulaşan Müslümanlar, yılda bir kez mal varlıklarının %2,5’ini zekât olarak vermekle yükümlüdür. Arapça “zekât” kelimesi diğer anlamlarının yanı sıra “arınma” ve “artış” demektir ve böylece malın manevi olarak arınmasına işaret eder. Bu ödeme sayesinde yoksul ve düşük gelirli aileler ile zekât almaya hakkı olan diğer gruplar desteklenir. Aynı zamanda zekât, insanların açgözlü olmasının ya da paylaşmadan servet biriktirmesinin önüne geçer.
+
+Statista Kasım 2025’te şu rakamları yayımladı:
+
+“2024’te dünya nüfusunun yüzde 1,6’sı küresel servetin yaklaşık yüzde 48,1’ine sahipti. Buna karşılık dünya nüfusunun yaklaşık yüzde 40,7’si küresel servetin yalnızca yüzde 0,6’sına sahipti.”
+
+Bu aşırı eşitsizlik, zekâtın sosyal sıkıntıları hafifletme ve yoksulluğu etkili biçimde azaltma konusunda ne kadar büyük bir potansiyel taşıdığını gösteriyor.
+
+### Ramazan ayında oruç
+
+Dördüncü şart Ramazan ayında oruç tutmaktır. Her yıl dünyanın her yerindeki Müslümanlar Ramazan ayında tan yerinin ağarmasından güneşin batışına kadar oruç tutar. Gün boyunca yemek yenmez ve içilmez. Bunun yanı sıra eşler bu süre içinde cinsel ilişkiye giremez. Ayrıca kimseyi sözlerle incitmemek, kötü ya da hakaret içeren ifadeler kullanmamak ve kimseye elleriyle zarar vermemek gerekir.
+
+### Mekke’ye hac
+
+İslam’ın beşinci şartı Mekke’ye hac yapmaktır. Bedenen ve maddi olarak gücü yeten her Müslüman, kadın ya da erkek, ömründe bir kez Mekke’ye hac yapmakla yükümlüdür. Normalde dünyanın her yerinden yaklaşık iki milyon insan haccı yerine getirmek için bir araya gelir. Hac sırasında bütün erkekler esasen aynı kıyafeti, beyaz bir giysiyi (“ihram”) giyer. Bu, bir zenginle bir yoksul, bir politikacı, bir yönetici, bir işçi, bir Arap ya da Arap olmayan, koyu ya da açık tenli biri arasında hiçbir fark olmadığını simgeler.
+
+## İmanın altı esası
+
+İslam’ın beş şartının yanı sıra, her Müslümanın inanması gereken imanın altı esası vardır:
+
+### Allah’a iman
+
+Yalnızca tek bir Tanrı vardır: Allah; O’nun ne ortağı ne de oğlu vardır. Arapça “Allah” kelimesinin cinsiyeti ve çoğul biçimi yoktur. Allah her şeyi bilendir, merhametlidir, her şeyi işitendir ve her şeyi görendir. Kur’an’da Kendisini isimleri ve sıfatlarıyla tanıtır. Bunları incelemek, Tanrı’yı daha iyi tanımaya yardımcı olur.
+
+### Meleklere iman
+
+İslam’da melekler, kavrayamadığımız “gayb” âleminin bir parçasıdır; ancak melekler Kur’an’da ve Sünnet’te pek çok yerde anılmıştır. Nurdan yaratılmışlardır ve Allah’ın emirlerini özgür irade olmadan yerine getirirler. Yemezler, uyumazlar ve hastalanmazlar. Her insanın iyi ve kötü amellerini kaydeden iki meleği vardır. Meleklerin en büyüğü, Tanrı’nın mesajlarını peygamberlere ulaştıran Cebrail’dir (ona selam olsun) (hepsine selam ve bereket olsun).
+
+### Kitaplara iman
+
+Tanrı peygamberlerine, insanlık için delil ve hidayet olarak kitaplar indirdi. Allah Peygamber İbrahim’e sahifeleri, Peygamber Davud’a Zebur’u, Peygamber Musa’ya Tevrat’ı, Peygamber İsa’ya İncil’i ve son olarak Peygamber Muhammed’e Kur’an’ı vahyetti (hepsine selam ve bereket olsun).
+
+1400 yılı aşkın bir süredir dünyanın her yerindeki insanlar, farklı bölgelerde ve kıtalarda, farklı öğretmenlerden ve nesilden nesile Kur’an’ı ezberliyor. Milyonlarca kişi aynı ayetleri kelimesi kelimesine ezberlemiştir ve yüz milyonlarca kişi Kur’an’ın bir bölümünü ezbere bilir.
+
+Bugün milyonlarca kişinin aynı metni ezbere bilmesi, ancak metnin değişmeden kaldığı anlamına gelebilir. Aksini iddia etmek için, farklı yüzyıllardan ve bölgelerden gelen bütün bu insanların bir noktada toplanıp aynı metin üzerinde anlaştıklarına inanmak gerekirdi ki bu tamamen imkânsızdır.
+
+Ayrıca İslami takvimin ilk yüzyıllarından kalma el yazmaları, Kur’an’ın metninin bugün aktarılan ayetlerle tamamen örtüştüğünü ve böylece kesintisiz olarak korunduğunun kanıtlandığını gösteriyor. Tanrı, Kur’an’ı tahrife karşı koruduğunu söylüyor.
+
+> “Doğrusu Kitap'ı Biz indirdik, onun koruyucusu elbette Biziz.”
+>
+> [15:9]
+
+Ayetin Türkçesi: Diyanet İşleri meali, quran.com’da yayımlandığı şekliyle.
+
+Böylece Kur’an, Tanrı’nın son ve eksiksiz korunmuş vahyidir.
+
+### Peygamberlere iman
+
+Müslümanlar Âdem’den Nuh’a, İbrahim’e, İsmail’e, İshak’a, Yakub’a, oradan Musa’ya, İsa’ya ve son peygamber Muhammed’e kadar (hepsine selam ve bereket olsun) bütün peygamberlere ve elçilere iman eder.
+
+### Ahiret gününe iman
+
+Ölümden sonra bütün insanlar diriltilecek ve yaptıklarından hesaba çekilecektir. İnsan ya ebediyen cennete, ya ebediyen cehenneme ya da cehennemde belirli bir süre kaldıktan sonra sonunda ebediyen cennete girer.
+
+### Kadere iman (el-Kader)
+
+Kadere iman şu dört yönü içerir:
+
+Birincisi: Allah’ın her şeyi bildiğine iman.
+
+İkincisi: Allah’ın olmuş ve olacak her şeyi yazmış olduğuna iman.
+
+Üçüncüsü: Bu evrende olan her şeyin Allah’ın iradesiyle olduğuna iman. O’nun dilemediği olmaz. O’nun iradesinin dışında hiçbir şey yoktur.
+
+Dördüncüsü: İnsanların eylemleri de dâhil olmak üzere her şeyin yaratıcısının Allah olduğuna iman. Allah yalnızca insanı değil, onun yeteneklerini ve iradesini de yarattı. İnsanlar, Allah’ın verdiği bu imkânlarla iyi ya da kötü eylemlerde bulunur. Dolayısıyla insan doğru ile yanlış arasında seçim yapma özgürlüğüne sahiptir ve bu seçimlerinden hesaba çekilir. Böylece insan günaha zorlandığını ya da başka seçeneği olmadığını söyleyemez.
+
+## Bundan sonra ne yapabilirsin?
+
+- Kur’an’ın anlamının ana dilindeki çevirisini (mealini) oku ve kendi fikrini oluştur.
+- Peygamber’in ﷺ sözlerini ve davranışlarını sahih rivayetlerde araştır. Bunlar, Kur’an’ın nasıl hayata geçirildiğinin bir örneğidir. Örneğin İmam Nevevî’nin ünlü “Kırk Hadis” derlemesiyle başla.
+- Allah’ın, O’nun kusursuz sıfatlarını anlatan ve O’nun kim olduğunu sana öğreten 99 ismini keşfet.
+- Bir camiyi ziyaret et ve İslam’ı Kur’an’a ve Peygamber’in ﷺ uygulamalarına göre yaşayan Müslümanlarla konuş.
