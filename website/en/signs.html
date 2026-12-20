@@ -33,8 +33,8 @@
   }
   </script>
   <link rel="preload" href="../fonts/cormorant-garamond-600.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/fonts.css?v=20261217a">
-  <link rel="stylesheet" href="../css/style.css?v=20261217a">
+  <link rel="stylesheet" href="../css/fonts.css?v=20261220a">
+  <link rel="stylesheet" href="../css/style.css?v=20261220a">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <style>
     /* ---------- Signs slideshow ---------- */
@@ -266,7 +266,7 @@
       "breadcrumb": {
         "@id": "https://whygodexists.org/en/signs.html#breadcrumb"
       },
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-07-14",
       "author": {
         "@id": "https://whygodexists.org/#author"
       }
@@ -280,6 +280,18 @@
       "publisher": {
         "@id": "https://whygodexists.org/#author"
       },
+      "alternateName": [
+        "Die Erste Ursache",
+        "La Primera Causa",
+        "A Primeira Causa",
+        "La Cause Première",
+        "La Causa Prima",
+        "प्रथम कारण",
+        "Den Første Årsag",
+        "Den Första Orsaken",
+        "İlk Sebep",
+        "whygodexists.org"
+      ],
       "description": "A logical journey in six stations to the First Cause of the universe."
     },
     {
@@ -330,6 +342,18 @@
       <a href="chapter-6.html" title="Station 6">VI</a>
       <a class="nav-link" href="questions.html">Questions</a>
       <a class="nav-link" href="resources.html">Resources</a>
+      <span class="lang-switch">
+        <a href="../frage-ist-der-koran-von-gott.html" hreflang="de">DE</a>
+        <a href="signs.html" class="is-active" hreflang="en">EN</a>
+        <a href="../es/pregunta-es-el-coran-de-dios.html" hreflang="es">ES</a>
+        <a href="../pt/pergunta-o-alcorao-e-de-deus.html" hreflang="pt">PT</a>
+        <a href="../fr/question-le-coran-vient-il-de-dieu.html" hreflang="fr">FR</a>
+        <a href="../it/domanda-il-corano-viene-da-dio.html" hreflang="it">IT</a>
+        <a href="../hi/prashn-kya-quran-allah-ki-taraf-se-hai.html" hreflang="hi">HI</a>
+        <a href="../da/spoergsmaal-er-koranen-fra-gud.html" hreflang="da">DA</a>
+        <a href="../tr/soru-kuran-tanridan-mi.html" hreflang="tr">TR</a>
+        <a href="../sv/fraga-ar-koranen-fran-gud.html" hreflang="sv">SV</a>
+      </span>
     </div>
   </nav>
 
@@ -765,7 +789,8 @@
     <p class="footer-ai">The journey was originally written in German. All translations were made with AI, as were parts of the German website.</p>
   </footer>
 
-  <script src="../js/main.js?v=20261217a"></script>
+  <script src="../js/main.js?v=20261220a"></script>
+  <script src="../js/search.js?v=20261220a"></script>
   <script>
   (function () {
     "use strict";
@@ -832,6 +857,12 @@
       } else if (e.key === "End") {
         e.preventDefault(); current = total - 1; render();
       }
+    });
+
+    /* Sent by search.js when a search result is on another slide */
+    document.addEventListener("showslide", function (e) {
+      var i = slides.indexOf(e.target);
+      if (i >= 0 && i !== current) { current = i; render(); }
     });
 
     var touchX = null, touchY = null;

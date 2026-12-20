@@ -17,7 +17,6 @@ import html
 import json
 import os
 import re
-import subprocess
 import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "website")
@@ -27,6 +26,24 @@ CH_RE = re.compile(r"^(?:kapitel|chapter|capitulo|capitolo|chapitre|adhyay|bolum
 SKIP = {"404.html", "impressum.html", "datenschutz.html"}  # error page + noindex legal pages
 AUTHOR_ID = BASE + "#author"
 AUTHOR = {"@type": "Person", "@id": AUTHOR_ID, "name": "Tarek Lafi"}
+
+# Topics each station actually discusses (checked against the German text),
+# linked to Wikipedia so AI systems can identify them. Describes, never cites.
+W = "https://en.wikipedia.org/wiki/"
+STATION_TOPICS = {
+    1: [("Ex nihilo nihil fit", "Ex_nihilo_nihil_fit"), ("Cosmological argument", "Cosmological_argument")],
+    2: [("First law of thermodynamics", "First_law_of_thermodynamics"),
+        ("Second law of thermodynamics", "Second_law_of_thermodynamics"),
+        ("Big Bang", "Big_Bang"), ("Cosmic microwave background", "Cosmic_microwave_background"),
+        ("Infinite regress", "Infinite_regress"), ("Quantum fluctuation", "Quantum_fluctuation")],
+    3: [("Fine-tuned universe", "Fine-tuned_universe"), ("DNA", "DNA"),
+        ("Teleological argument", "Teleological_argument")],
+    4: [("Monotheism", "Monotheism"), ("Omnipotence", "Omnipotence")],
+    5: [("Quran", "Quran"), ("Muhammad", "Muhammad"), ("Inimitability of the Quran", "I%27jaz")],
+    6: [("Islam", "Islam"), ("Shahada", "Shahada"), ("Five Pillars of Islam", "Five_Pillars_of_Islam"),
+        ("Salah", "Salah"), ("Zakat", "Zakat"), ("Sawm", "Sawm"), ("Hajj", "Hajj"),
+        ("Iman (Islam)", "Iman_%28Islam%29")],
+}
 
 LD_RE = re.compile(r'\s*<script type="application/ld\+json"( id="ld-graph")?>(.*?)</script>', re.S)
 
@@ -55,28 +72,17 @@ def url_of(rel):
     return BASE + (rel[:-10] if rel.endswith("index.html") else rel)
 
 
-_GIT_DATES = None
+_SITEMAP_DATES = None
 
 
-def git_date(path):
-    """Date of the last commit that changed this file (one git call for all files)."""
-    global _GIT_DATES
-    if _GIT_DATES is None:
-        _GIT_DATES = {}
-        try:
-            top = subprocess.run(["git", "rev-parse", "--show-toplevel"], capture_output=True,
-                                 text=True, encoding="utf-8", cwd=ROOT).stdout.strip()
-            out = subprocess.run(["git", "-c", "core.quotepath=off", "log", "--format=@%cs", "--name-only", "--", "."],
-                                 capture_output=True, text=True, encoding="utf-8", cwd=ROOT).stdout
-            date = None
-            for line in out.splitlines():
-                if line.startswith("@"):
-                    date = line[1:]
-                elif line.strip() and top:
-                    _GIT_DATES.setdefault(os.path.normcase(os.path.normpath(os.path.join(top, line.strip()))), date)
-        except OSError:
-            pass
-    return _GIT_DATES.get(os.path.normcase(os.path.normpath(path)))
+def sitemap_date(url):
+    """dateModified = the page's <lastmod> in sitemap.xml, so both always agree."""
+    global _SITEMAP_DATES
+    if _SITEMAP_DATES is None:
+        sm = read(os.path.join(ROOT, "sitemap.xml"))
+        _SITEMAP_DATES = dict(re.findall(r"<loc>(.*?)</loc>.*?<lastmod>(.*?)</lastmod>", sm, re.S))
+    return _SITEMAP_DATES.get(url)
+
 
 
 def ld_dump(obj):
@@ -185,13 +191,15 @@ def main():
             webpage["primaryImageOfPage"] = {"@type": "ImageObject", "url": image, "width": 1200, "height": 630}
         if breadcrumb:
             webpage["breadcrumb"] = {"@id": breadcrumb["@id"]}
-        mod = git_date(os.path.join(ROOT, rel))
+        mod = sitemap_date(url)
         if mod:
             webpage["dateModified"] = mod
 
         website = {
             "@type": "WebSite", "@id": website_id, "url": S["root"], "name": S["brand"],
             "inLanguage": lang, "publisher": {"@id": AUTHOR_ID},
+            # The same site under its names in the other languages and its domain.
+            "alternateName": [site[l]["brand"] for l in LANGS if l != lang] + ["whygodexists.org"],
         }
         if S["site_desc"]:
             website["description"] = S["site_desc"]
@@ -229,6 +237,7 @@ def main():
                 "isPartOf": {"@id": journey_id}, "position": n,
                 "wordCount": len(text(body).split()),
             }
+            article["about"] = [{"@type": "Thing", "name": n, "sameAs": W + w} for n, w in STATION_TOPICS[n]]
             if desc:
                 article["description"] = desc
             if image:

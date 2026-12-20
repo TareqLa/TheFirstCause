@@ -114,3 +114,32 @@ After the upload, these should all hold:
 - https://validator.schema.org/ shows no errors.
 
 Reusable tools: `tools/build-jsonld.py` (structured data) and `tools/build-llms-full.py` (full-text files, `--check` to verify). Re-run both after any page change.
+
+---
+
+## Nachtrag 2026-12-17: Vorschläge aus dem DeepSeek-Chat geprüft
+
+Regel: nichts, was Inhalt oder Text der Website ändert.
+
+**Geprüft und nicht zutreffend**
+- *„Die Seite rendert per JavaScript, KI-Crawler sehen eine leere Hülle.“* Falsch. Die Live-Seite `kapitel-2.html`, abgerufen ohne JavaScript als ClaudeBot, GPTBot, PerplexityBot und Bingbot: jeweils HTTP 200, 21 KB, vollständiger Text (inkl. „zweite Hauptsatz“) und strukturierte Daten. Es gibt kein Framework, die Seiten sind statisches HTML.
+- *„KI-Bots werden blockiert.“* Falsch. Die robots.txt erlaubt alle Bots ausdrücklich, und keine Firewall blockiert sie (alle bekommen 200).
+- *„Organization-Schema einsetzen.“* Bewusst nicht umgesetzt. Hinter der Seite steht keine Organisation; Herausgeber und Autor ist eine Person, was Google für `publisher` ebenfalls akzeptiert. Eine erfundene Organisation würde gegen die Regel „keine erfundenen Angaben“ verstoßen.
+
+**Umgesetzt (nur Metadaten, sichtbarer Text auf allen 304 Seiten unverändert)**
+- **Entitäts-Konsistenz:** Jede `WebSite` nennt per `alternateName` alle 10 Sprachnamen (Die Erste Ursache, The First Cause, …) und `whygodexists.org`, damit KI-Systeme alle Sprachfassungen als *eine* Website erkennen.
+- **Aktualität:** `dateModified` in den strukturierten Daten ist jetzt auf allen 301 Seiten identisch mit `<lastmod>` in der Sitemap (vorher wichen 217 Seiten ab). `tools/build-jsonld.py` liest das Datum jetzt aus der Sitemap statt aus Git. So bleibt es auch nach künftigen reinen Metadaten-Commits korrekt.
+
+**Nicht umgesetzt, weil sie den Inhalt ändern würden (nur mit deiner Freigabe)**
+- „Answer-First“, kürzere Absätze, Definitionen, Tabellen, „selbstbewusstere Formulierungen“: Das wären Textänderungen. Die Frage-Seiten beginnen ohnehin schon mit einer „Kurzen Antwort“.
+- Statistiken und Quellenangaben (DeepSeek nennt +22 % bzw. +37 % Sichtbarkeit): Das entspricht Empfehlung 1 oben (Belege & Quellen). Es ist der wirksamste inhaltliche Hebel und genau der Punkt, den DeepSeek gegen die Seite vorbringt: „keine physikalische Quelle“.
+- Sichtbares „Zuletzt aktualisiert“-Datum: Das wäre neuer sichtbarer UI-Text.
+- Die Begriffe „Entropie“ und „Zeitpfeil“: Sie kommen im Buchtext nicht vor, deshalb findet eine Suche danach die Seite nicht. Das lässt sich nur über neuen Inhalt ändern, etwa eine Frage-Seite, und nicht technisch.
+
+**Der eigentliche Grund, warum DeepSeek die Seite nicht fand**
+Die Websuche von DeepSeek lieferte für „whygodexists.org“ keinen Treffer. Gefunden hat DeepSeek die Seite nur über die direkte URL. Die Seite ist also im Suchindex, den DeepSeek nutzt, (noch) nicht oder kaum vorhanden. Technisch ist das nicht zu lösen. Ursachen sind die junge Domain (online seit Juli 2026) und kaum externe Links oder Erwähnungen. Was hilft, liegt außerhalb des Codes:
+1. Sitemap in **Bing Webmaster Tools** und **Google Search Console** einreichen. Viele KI-Suchen stützen sich auf diese Indizes.
+2. **IndexNow-Ping** nach jedem Upload (der Schlüssel liegt schon auf dem Server).
+3. **Externe Erwähnungen:** Profile, Verzeichnisse und Gemeinden, die auf whygodexists.org verlinken, mit derselben Beschreibung. DeepSeek nennt das zu Recht als stärksten Faktor.
+
+**Ergänzung „Weg 1“ (Themen-Verknüpfung, unsichtbar):** Jede Station (alle 10 Sprachen) nennt in den strukturierten Daten per `about` die Fachthemen, die sie tatsächlich behandelt, jeweils verknüpft mit dem englischen Wikipedia-Artikel (alle Links geprüft, HTTP 200). Beispiel Station 2: Erster und Zweiter Hauptsatz der Thermodynamik, Urknall, kosmische Hintergrundstrahlung, unendlicher Regress, Quantenfluktuation. Das sind Themenangaben, keine Quellenangaben des Autors. Der sichtbare Text ist unverändert.

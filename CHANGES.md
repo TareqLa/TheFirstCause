@@ -248,3 +248,16 @@ Technical only; your chapters and all visible text are byte-for-byte unchanged (
 - **`.htaccess`**, **`css/style.css`**, **`js/main.js`** (changed): compression, caching and safe headers; text visible without JavaScript; the starfield pauses when off-screen.
 - **`tools/build-jsonld.py`**, **`tools/build-llms-full.py`** (new): re-run both after any text change.
 - **To do for you:** upload these files with FileZilla (with hidden files shown, for `.htaccess`), then submit the sitemap in Google Search Console and Bing Webmaster Tools.
+
+---
+
+## Language button and search (2026-12-20, not yet committed)
+
+Your texts are unchanged. Demo of the design: `entwuerfe/sprache-und-suche-demo.html`.
+
+- **`js/search.js`**, **`search/<lang>.js`** (new): search button at the top of every page, results while typing, jump to the passage with the word highlighted. Runs in the visitor's browser; nothing typed is sent anywhere. The list of related words per language is `IDEAS` at the top of `js/search.js`.
+- **`js/main.js`**, **`css/style.css`** (changed): one language button, visible on every screen size. It replaces the old desktop dropdown and the language row in the phone menu.
+- **All `.html` files except `404.html`** (changed): load `search.js`; `?v=20261220a`.
+- **`en/signs.html`** (changed): language button (the other languages lead to their page "Is the Quran really from God?"), and the slide show opens the right slide for a search result.
+- **`tools/build-search-index.py`** (new): **run it after every text change**, then raise the `?v=` number in the HTML files. Otherwise the search shows old text.
+- **To do for you:** upload the whole `website/` folder with FileZilla, including the new `search/` folder.

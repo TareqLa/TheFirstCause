@@ -666,7 +666,6 @@
     });
     var navLabel = navStations.querySelector(".nav-label");
     var textLinks = navStations.querySelectorAll(".nav-link");
-    var langSwitch = navStations.querySelector(".lang-switch");
     var titles = STATION_TITLES[lang] || STATION_TITLES.de;
 
     var menu = document.createElement("div");
@@ -772,56 +771,6 @@
       inner.appendChild(pills);
     }
 
-    /* Language row that expands into a list of names */
-    var langToggle = null, langList = null;
-    if (langSwitch) {
-      var items = langItems(langSwitch);
-      var current = items.filter(function (x) { return x.active; })[0];
-      var langWrap = document.createElement("div");
-      langWrap.className = "mobile-menu-lang";
-      langToggle = document.createElement("button");
-      langToggle.type = "button";
-      langToggle.className = "mm-lang-toggle";
-      langToggle.setAttribute("aria-expanded", "false");
-      langToggle.setAttribute("aria-controls", "mmLangList");
-      langToggle.innerHTML = '<span class="mm-lang-label">' + GLOBE_SVG +
-        "<span>" + ML.language + "</span></span>" +
-        '<span class="mm-lang-current">' + (current ? current.name : "") +
-        ' <span class="mm-chev" aria-hidden="true">›</span></span>';
-      langList = document.createElement("ul");
-      langList.className = "mm-lang-list";
-      langList.id = "mmLangList";
-      langList.hidden = true;
-      items.forEach(function (x) {
-        var li = document.createElement("li");
-        var a = document.createElement("a");
-        a.href = x.href;
-        a.hreflang = x.code;
-        a.lang = x.code;
-        if (x.active) { a.className = "is-active"; a.setAttribute("aria-current", "true"); }
-        a.innerHTML = "<span></span><small>" + (x.active ? "✓" : x.code.toUpperCase()) + "</small>";
-        a.firstChild.textContent = x.name;
-        li.appendChild(a);
-        langList.appendChild(li);
-      });
-      langWrap.appendChild(langToggle);
-      langWrap.appendChild(langList);
-      inner.appendChild(langWrap);
-
-      langToggle.addEventListener("click", function () {
-        setLangOpen(langList.hidden);
-      });
-    }
-    function setLangOpen(open) {
-      if (!langList) return;
-      langList.hidden = !open;
-      langToggle.setAttribute("aria-expanded", open ? "true" : "false");
-      if (open) {
-        var first = langList.querySelector("a");
-        if (first) first.focus();
-      }
-    }
-
     function updateMenuState() {
       var nxt = nextStation();
       menuItems.forEach(function (m) {
@@ -862,7 +811,6 @@
     function openMenu() {
       if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
       updateMenuState();
-      setLangOpen(false);
       menu.hidden = false;
       void menu.offsetWidth; /* force reflow so the opacity transition plays */
       menu.classList.add("is-open");
@@ -888,12 +836,7 @@
     menu.addEventListener("click", function (e) { if (e.target === menu) closeMenu(); });
     document.addEventListener("keydown", function (e) {
       if (e.key !== "Escape" || !menu.classList.contains("is-open")) return;
-      if (langList && !langList.hidden) {
-        setLangOpen(false);
-        langToggle.focus();
-      } else {
-        closeMenu();
-      }
+      closeMenu();
     });
     inner.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", function () { closeMenu(); });
@@ -904,26 +847,30 @@
     });
   }
 
-  /* ---------- Desktop language dropdown ("🌐 DE ▾") ----------
-     Replaces the row of language codes in the top bar (the row stays in the
-     HTML, so the links still work without JavaScript). */
+  /* ---------- Language button ("🌐 Deutsch ▾"), visible on every screen size ----------
+     Sits in .site-tools at the right end of the top bar; search.js adds the
+     search button next to it. Replaces the row of language codes (the row
+     stays in the HTML, so the links still work without JavaScript). */
   var deskSwitch = document.querySelector(".topnav .nav-stations .lang-switch");
   if (deskSwitch) {
     var ddItems = langItems(deskSwitch);
     var ddCur = ddItems.filter(function (x) { return x.active; })[0] || { code: lang, name: LANG_NAMES[lang] || lang };
+    var tools = document.createElement("div");
+    tools.className = "site-tools";
     var ddWrap = document.createElement("div");
-    ddWrap.className = "lang-dd";
+    ddWrap.className = "st-lang";
     var ddBtn = document.createElement("button");
     ddBtn.type = "button";
-    ddBtn.className = "lang-dd-btn";
+    ddBtn.className = "st-btn";
     ddBtn.setAttribute("aria-expanded", "false");
-    ddBtn.setAttribute("aria-controls", "langDdList");
+    ddBtn.setAttribute("aria-controls", "langList");
     ddBtn.setAttribute("aria-label", ML.language + ": " + ddCur.name);
-    ddBtn.innerHTML = GLOBE_SVG + '<span class="lang-dd-code">' + ddCur.code.toUpperCase() +
-      '</span><span class="lang-dd-caret" aria-hidden="true">▾</span>';
+    ddBtn.innerHTML = GLOBE_SVG + '<span class="st-name">' + ddCur.name +
+      '</span><span class="st-code">' + ddCur.code.toUpperCase() +
+      '</span><span class="st-caret" aria-hidden="true">▾</span>';
     var ddList = document.createElement("ul");
-    ddList.className = "lang-dd-list";
-    ddList.id = "langDdList";
+    ddList.className = "st-langs";
+    ddList.id = "langList";
     ddList.hidden = true;
     ddItems.forEach(function (x) {
       var li = document.createElement("li");
@@ -931,23 +878,26 @@
       a.href = x.href;
       a.hreflang = x.code;
       a.lang = x.code;
-      if (x.active) { a.className = "is-active"; a.setAttribute("aria-current", "true"); }
-      a.innerHTML = "<span></span><small>" + (x.active ? "✓" : x.code.toUpperCase()) + "</small>";
-      a.firstChild.textContent = x.name;
+      a.textContent = x.name;
+      if (x.active) {
+        a.setAttribute("aria-current", "true");
+        a.insertAdjacentHTML("beforeend", '<span aria-hidden="true">✓</span>');
+      }
       li.appendChild(a);
       ddList.appendChild(li);
     });
     ddWrap.appendChild(ddBtn);
     ddWrap.appendChild(ddList);
-    deskSwitch.parentNode.insertBefore(ddWrap, deskSwitch.nextSibling);
+    tools.appendChild(ddWrap);
+    var ddNav = deskSwitch.closest(".topnav");
+    ddNav.insertBefore(tools, ddNav.querySelector(".nav-toggle"));
     deskSwitch.classList.add("is-replaced");
-    deskSwitch.closest(".topnav").classList.add("has-lang-dd");
+    ddNav.classList.add("has-lang-dd");
 
     var ddLinks = function () { return Array.prototype.slice.call(ddList.querySelectorAll("a")); };
     var ddSet = function (open, focusFirst) {
       ddList.hidden = !open;
       ddBtn.setAttribute("aria-expanded", open ? "true" : "false");
-      ddWrap.classList.toggle("is-open", open);
       if (open && focusFirst) ddLinks()[0].focus();
     };
     ddBtn.addEventListener("click", function () { ddSet(ddList.hidden, false); });
