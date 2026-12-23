@@ -76,13 +76,13 @@ Ancak biri şöyle diyebilir: “Belki evrenin bir başlangıcı ve bir sonu yok
 
 İlk bakışta bu oldukça makul görünebilir. Ancak daha yakından bakıldığında bunun bilimden ve mantıktan bildiklerimizle bağdaşmadığı görülür.
 
-### Birinci nokta: Evrenin toplam enerjisi sınırlıdır
+### Birinci nokta: Evrenin kullanılabilir enerjisi sınırlıdır
 
-Termodinamiğin birinci yasası, yalıtılmış bir sistemde enerjinin ne yoktan var edilebileceğini ne de yok edilebileceğini söyler. Enerji yalnızca biçim değiştirebilir. Bu da evrendeki toplam enerji miktarının, evren ortaya çıktığından beri hep aynı kaldığı anlamına gelir.
+Termodinamiğin birinci yasası, yalıtılmış bir sistemde enerjinin ne yoktan var edilebileceğini ne de yok edilebileceğini söyler. Enerji yalnızca biçim değiştirebilir. Evreni kapalı bir sistem olarak ele alırsak, ortaya çıktığından beri ona yeni bir enerji eklenmiş olamaz.
 
-Evrenin bir başlangıcı olmasaydı, bugüne kadar sonsuz bir zaman geçmiş olurdu. Bu süre içinde kullanılabilir enerji sürekli azalırdı; örneğin ısı giderek daha eşit dağılır. Bu yüzden evren sonsuzdan beri var olsaydı, enerjinin tamamı çoktan tükenmiş olurdu.
+Evrenin bir başlangıcı olmasaydı, bugüne kadar sonsuz bir zaman geçmiş olurdu. Bu süre içinde kullanılabilir enerji sürekli azalırdı; örneğin ısı giderek daha eşit dağılır. Bu yüzden evren sonsuzdan beri var olsaydı, kullanılabilir enerji çoktan tükenmiş olurdu.
 
-Basit bir ifadeyle: Evreni pillerle çalışan bir saat gibi düşün. Termodinamiğin birinci yasası, pillerin şarj edilemeyeceğini ya da değiştirilemeyeceğini söyler. Piller ancak zamanla, saat çalıştıkça güç kaybedebilir. Saatin hep çalışmış olduğunu varsayalım. O zaman piller bugün bitmiş olurdu.
+Basit bir ifadeyle: Evreni pillerle çalışan bir saat gibi düşün. Piller şarj edilemez ya da değiştirilemez. Piller ancak zamanla, saat çalıştıkça güç kaybedebilir. Saatin hep çalışmış olduğunu varsayalım. O zaman piller bugün bitmiş olurdu.
 
 Oysa hâlâ parlayan yıldızlar görüyoruz, gezegenler güneşlerinin etrafında dönüyor, galaksiler evrende yol alıyor. Bu, evrenin hâlâ kullanılabilir enerjiyle dolu olduğu anlamına gelir. Bu da evrenin sonsuzdan beri var olamayacağını açıkça kanıtlıyor. Dolayısıyla evrenin bir başlangıcı ve bir sebebi olmalıdır.
 
@@ -251,7 +251,7 @@ Tesadüfen gerçekleştiği söylenen bu koşullardan yalnızca bazılarına bak
 - Elektromanyetik kuvvetin tam olarak doğru olması gerekiyordu. Daha güçlü ya da daha zayıf olsaydı o da hayatı imkânsız kılardı.
 - Dünya’nın kusursuz bir yerde oluşması gerekiyordu. Dünya Güneş’e daha yakın olsaydı çok sıcak, daha uzak olsaydı çok soğuk olurdu; bu da hayatı imkânsız kılardı.
 - Dünya’nın eksen eğikliği ve yörüngesi tam olarak doğru olmalıydı. Dünya’nın 23,5 derecelik eksen eğikliği mevsimlerin başlıca sebebidir ve hayatın gelişebilmesi için tam olarak doğrudur.
-- Ay’ın tam olarak doğru uzaklıkta oluşması gerekiyordu. Çok yakın olsaydı gelgit kuvvetleri Dünya’yı yok ederdi.
+- Ay’ın tam olarak doğru uzaklıkta oluşması gerekiyordu. Çok daha yakın olsaydı Dünya’daki gelgitler kat kat daha güçlü olurdu.
 - Güneş’in, Dünya’da hayatı mümkün kılacak doğru büyüklükte olması gerekiyordu. Çok büyük olsaydı kısa bir ömrü ve dengesiz bir enerji yayımı olurdu; çok küçük olsaydı hayatın gelişebilmesi için yeterli ışık ve ısı sağlamazdı.
 - Atmosferdeki oksijen oranının tam olarak dengeli olması gerekiyordu. Daha fazla ya da daha az oksijenle, Dünya’da bildiğimiz şekliyle hayat gelişemezdi.
 
@@ -295,7 +295,7 @@ Yaratıcı birden fazla parçadan oluşamaz. Çünkü parçalardan oluşsaydı, 
 
 ### İlk sebep her şeye gücü yeten olmalıdır
 
-Dünyamız Güneş’in içine yaklaşık 1,3 milyon kez sığar. Gözlemlenebilir evren yaklaşık iki trilyon galaksi içerir. Bir galakside ortalama yaklaşık bir milyar yıldız bulunur. Bu da toplamda yaklaşık iki milyar trilyon (2 × 1021) yıldız eder. Bütün bunlar yoktan ortaya çıktı. Bu, akıl almaz bir güç gerektirir. Bu nedenle ilk sebep, yalnızca her şeyi yaratmakla kalmayıp aynı zamanda kusursuz yasalar ve düzenle her şeyin işleyişini sürdüren, her şeye gücü yeten bir Yaratıcı olmalıdır.
+Dünyamız Güneş’in içine yaklaşık 1,3 milyon kez sığar. Gözlemlenebilir evren yaklaşık iki trilyon galaksi içerir. ESA’nın tahminlerine göre evrende yaklaşık 10²² ila 10²⁴ yıldız vardır. Bütün bunlar yoktan ortaya çıktı. Bu, akıl almaz bir güç gerektirir. Bu nedenle ilk sebep, yalnızca her şeyi yaratmakla kalmayıp aynı zamanda kusursuz yasalar ve düzenle her şeyin işleyişini sürdüren, her şeye gücü yeten bir Yaratıcı olmalıdır.
 
 ### İlk sebebin bir iradesi olmalıdır
 
@@ -455,9 +455,9 @@ Kur’an genişleyen bir evrenden söz ediyor (51:47); bu, modern astronomi onu 
 
 Kur’an, göklerin ve yerin bir zamanlar bitişik bir kütle olduğunu ve ayrıldığını söylüyor (21:30); tıpkı ancak 1927’de yayımlanan Büyük Patlama teorisinin tarif ettiği gibi.
 
-Kur’an’ın bir başka büyük açıklaması da Güneş’in evrende belirli bir hedefe doğru yol aldığıdır (36:38). Oysa o dönemin insanları için Güneş, Dünya’nın etrafında dönen bir gök cisminden başka bir şey değildi. Güneş’in uzayda hareket ettiğini teorik olarak ilk tarif edenler 17. yüzyılda Isaac Newton ve René Descartes oldu.
+Kur’an’ın bir başka büyük açıklaması da Güneş’in evrende belirli bir hedefe doğru yol aldığıdır (36:38). Oysa o dönemin insanları için Güneş, Dünya’nın etrafında dönen bir gök cisminden başka bir şey değildi. Güneş’in uzayda hareket ettiğini ancak 1783’te William Herschel kanıtladı.
 
-Kur’an göğün koruyucu işlevinden de söz etti (21:32); oysa atmosferimizin koruyucu işlevi ancak 20. yüzyılda keşfedildi.
+Kur’an göğün koruyucu işlevinden de söz etti (21:32); oysa atmosferimizin koruyucu işlevi ancak modern çağda bilimsel olarak anlaşıldı.
 
 Dağları yerin derinliklerine uzanan kazıklara benzetiyor (78:7); bu, ancak 19. yüzyılda “Hindistan Büyük Trigonometrik Ölçümü” (Great Trigonometrical Survey of India) sırasında keşfedilen jeolojik bir gerçektir.
 
@@ -465,11 +465,11 @@ Hatta yüzeyin altında ilerleyen iç deniz dalgalarını bile tarif ediyor (24:
 
 Kur’an, modern beyin araştırmalarının ortaya çıkmasından 1000 yılı aşkın bir süre önce, yalanın yerinin alın olduğuna özellikle işaret etti (96:15-16); bilim bugün bu bölgeye prefrontal korteks diyor.
 
-Ayrıca acının deriye bağlı olduğuna da işaret etti (4:56); hem de hekimler %90’ı deride bulunan ağrı reseptörlerini keşfetmeden çok önce.
+Ayrıca acının deriye bağlı olduğuna da işaret etti (4:56); hem de hekimler derideki ağrı reseptörlerini keşfetmeden çok önce.
 
 Dişi sivrisinek ve “onun üstündeki” örneğini verdi (2:26); hem de modern mikroskoplarla sivrisineklerin sırtında minicik ektoparazit Culicoides (Trithicoides) anophelis keşfedilmeden 1300 yılı aşkın bir süre önce.
 
-Ve 1400 yılı aşkın bir süre önce Kur’an, bal arısının dişi olduğunu ve balı karnında taşıdığını anlatıyor; bunlar tamamen bilinmeyen ayrıntılardı. Aristoteles arıların cinsiyeti konusunda yanıldı ve işçi arıların gerçekten dişi olduğunu ancak 1670’te Jan Swammerdam kanıtladı (16:68-69).
+Ve 1400 yılı aşkın bir süre önce Kur’an, bal arısının dişi olduğunu ve balı karnında taşıdığını anlatıyor; bunlar tamamen bilinmeyen ayrıntılardı. Aristoteles arıların cinsiyeti konusunda yanıldı ve sözde arı kralının aslında bir kraliçe olduğunu ancak 1668’de Jan Swammerdam gösterdi (16:68-69).
 
 Ama hepsi bu değil. Kur’an, arının birden fazla midesinden söz ediyor. Yüzyıllar sonra biyoloji, arıların biri sindirim için, diğeri bal deposu olarak iki midesi olduğunu doğruluyor.
 
@@ -511,7 +511,7 @@ Kur’an’a göre Tanrı, farklı zamanlarda belirli kavimlere Âdem’den İbr
 
 Tam da bu dönemde kadınlar mülkiyet, miras, eğitim ve ticaret hakkı kazandı. Artık hiç kimse onların rızası olmadan mallarından alamaz ve onlara herhangi bir haksızlık yapamazdı. Yetimler ve malları koruma altına alındı. Yoksullar ve köleler haklar kazandı; artık hiç kimse bir başkasından üstün sayılmıyordu; üstünlük ancak iman, salih ameller, takva (Tanrı bilinci) ve Tanrı’nın emirlerine uyup yasaklarından kaçınmakla olabilirdi.
 
-İslam’ın 7. yüzyılda ilahî hak olarak ilan ettiği şeyleri, Batı’daki insanlar ancak 20. yüzyılda protestolar, devrimler ve sivil haklar hareketleriyle zorlukla elde edebildi. Bir karşılaştırma: Afrikalı insanların hayvanlar gibi sergilendiği Avrupa’daki son sözde “insan hayvanat bahçesi” 1958’de kapatıldı. Almanya’da ise koca, 1970’lere kadar karısının mal varlığı üzerinde onun rızası olmadan tasarrufta bulunabiliyordu.
+İslam’ın 7. yüzyılda ilahî hak olarak ilan ettiği şeyleri, Batı’daki insanlar ancak 20. yüzyılda protestolar, devrimler ve sivil haklar hareketleriyle zorlukla elde edebildi. Bir karşılaştırma: Afrikalı insanların hayvanlar gibi sergilendiği Avrupa’daki son sözde “insan hayvanat bahçesi” 1958’de kapatıldı. Almanya’da ise evli bir kadın, 1977’ye kadar ancak evlilik ve aile içindeki görevleriyle bağdaştığı takdirde bir meslekte çalışabiliyordu.
 
 7. yüzyılda ise Habeşli bir köle olan Bilal bin Rabah, ilk müezzin olma şerefine eriştirildi; bu, onurun ve mertebenin soya, ten rengine ya da toplumsal konuma bağlı olmadığının bir sembolüydü. Büyük ölçüde okuma yazma bilmeyen bir çöl kültüründen kısa sürede, yüzyıllar boyunca bilimde öncülük eden bir medeniyet doğdu. Bu medeniyet, dünyayı bugün hâlâ şekillendiren temeller attı:
 
@@ -519,7 +519,7 @@ Harezmî (780–850) cebiri geliştirdi, İbnü’l-Heysem (965–1040) optikte 
 
 Bu altın çağ, inanç yüzünden ya da Kilise’nin Orta Çağ’da yürüttüğü türden bir din ile bilim mücadelesi yüzünden sona ermedi; inanç ilkelerinden uzaklaşan Müslüman hükümdarlar, iktidar mücadeleleri, aşırı zenginlik, yıkıcı savaşlar ve istilalar gibi çeşitli etkenler yüzünden sona erdi.
 
-1258 yılında Bağdat Moğollara yenik düştü. Bu sırada o dönemin dünyasının en büyük kütüphanesi olan ünlü Beytü’l-Hikme de yok edildi. O dönemde Avrupa’nın en iyi kütüphaneleri birkaç düzine kitaptan fazlasına zor sahipken, yalnızca bu koleksiyon tıp, matematik ve ilahiyat alanında yaklaşık 400.000 eser içeriyordu. Sayısız yazma eser Dicle Nehri’ne atıldı ve nehir mürekkepten simsiyah oldu. Bu yıkımla dünya en büyük bilgi merkezlerinden birini kaybetti.
+1258 yılında Bağdat Moğollara yenik düştü. Bu sırada o dönemin dünyasının en büyük kütüphanesi olan ünlü Beytü’l-Hikme de yok edildi. Bu koleksiyon, tıp, matematik ve ilahiyat alanında o dönemin şartlarına göre olağanüstü sayıda eser içeriyordu. Sayısız yazma eser Dicle Nehri’ne atıldı ve nehir mürekkepten simsiyah oldu. Bu yıkımla dünya en büyük bilgi merkezlerinden birini kaybetti.
 
 İspanya’da 1492’de Reconquista ile, Endülüs’ü bilim ve mimarinin merkezi hâline getirmiş olan yaklaşık 800 yıllık Müslüman hâkimiyeti sona erdi. Sonraki yüzyıllarda sömürgecilik, emperyalizm ve örneğin Irak, Somali, Afganistan, Libya, Yemen ve Suriye’deki tekrarlanan askerî müdahaleler, İslam dünyasının geniş bölgelerinde siyasi ve ekonomik istikrarsızlığa yol açtı; bunun sonuçları günümüze kadar uzanıyor. Bu da İslami ilkelerden çok kendi iktidar çıkarlarını ve başka ülkelerin çıkarlarını temsil eden otoriter rejimlerin önünü açtı.
 

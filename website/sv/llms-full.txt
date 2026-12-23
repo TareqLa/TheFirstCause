@@ -76,13 +76,13 @@ Någon skulle dock kunna säga: ”Kanske har universum ingen början och inget 
 
 Vid första anblicken kan detta verka fullt rimligt. Men en närmare granskning visar att det inte går ihop med det vi vet från vetenskap och logik.
 
-### Första punkten: Universums totala energi är ändlig
+### Första punkten: Universums användbara energi är begränsad
 
-Termodynamikens första huvudsats säger att energi inom ett isolerat system varken kan skapas eller förstöras. Den kan bara ändra form. Det betyder att den totala mängden energi i universum har varit densamma ända sedan det uppstod.
+Termodynamikens första huvudsats säger att energi inom ett isolerat system varken kan skapas eller förstöras. Den kan bara ändra form. Om man betraktar universum som ett slutet system har ingen ny energi kunnat tillföras sedan det uppstod.
 
-Om universum inte hade haft någon början skulle en oändlig tid ha förflutit fram till i dag. Under denna tid skulle den användbara energin ständigt minska, till exempel fördelas värme allt jämnare. Därför skulle all energi för länge sedan vara förbrukad om universum hade existerat i evighet.
+Om universum inte hade haft någon början skulle en oändlig tid ha förflutit fram till i dag. Under denna tid skulle den användbara energin ständigt minska, till exempel fördelas värme allt jämnare. Därför skulle den användbara energin för länge sedan vara förbrukad om universum hade existerat i evighet.
 
-Med enkla ord: Föreställ dig universum som en klocka som drivs med batterier. Termodynamikens första huvudsats säger att batterierna inte kan laddas eller bytas ut. De kan bara med tiden förlora kraft medan klockan går. Anta att klockan alltid hade gått. Då skulle batterierna vara tomma i dag.
+Med enkla ord: Föreställ dig universum som en klocka som drivs med batterier. Batterierna kan inte laddas eller bytas ut. De kan bara med tiden förlora kraft medan klockan går. Anta att klockan alltid hade gått. Då skulle batterierna vara tomma i dag.
 
 Vi ser dock fortfarande stjärnor lysa, planeter kretsa kring sina solar, galaxer färdas genom universum. Det betyder att universum fortfarande är fullt av användbar energi. Detta bevisar tydligt att universum inte kan ha existerat i evighet. Det måste alltså ha en början och en orsak.
 
@@ -251,7 +251,7 @@ Låt oss se på bara några av dessa förutsättningar som ska ha inträffat av 
 - Den elektromagnetiska kraften måste vara precis rätt. Om den hade varit starkare eller svagare skulle den också ha gjort liv omöjligt.
 - Jorden måste bildas på den perfekta platsen. Om jorden låg närmare solen skulle den vara för varm, och om den låg längre bort skulle den vara för kall, vilket skulle göra liv omöjligt.
 - Jordens lutning och omloppsbana måste vara precis rätt. Jordens lutning på 23,5 grader är huvudorsaken till årstiderna och precis rätt för att liv ska kunna frodas.
-- Månen måste bildas på exakt rätt avstånd. Om den hade legat för nära skulle tidvattenkrafterna ha förstört jorden.
+- Månen måste bildas på exakt rätt avstånd. Om den låg mycket närmare skulle tidvattnet på jorden vara många gånger starkare.
 - Solen måste ha rätt storlek för att möjliggöra liv på jorden. Om den vore för stor skulle den ha en kort livslängd och en instabil energiavgivning, och om den vore för liten skulle den inte ge tillräckligt med ljus och värme för att liv ska kunna utvecklas.
 - Syrehalten i atmosfären måste vara exakt avvägd. Med mer eller mindre syre skulle liv på jorden, så som vi känner det, inte ha kunnat utvecklas.
 
@@ -295,7 +295,7 @@ Skaparen kan inte bestå av flera delar. För om han bestod av delar måste någ
 
 ### Den första orsaken måste vara allsmäktig
 
-Vår jord ryms ungefär 1,3 miljoner gånger i solen. Det observerbara universum innehåller omkring två biljoner galaxer. I genomsnitt har en galax ungefär en miljard stjärnor. Det blir omkring två triljarder (2 × 1021) stjärnor sammanlagt. Allt detta uppstod ur ingenting. Detta kräver en ofattbar kraft. Därför måste den första orsaken vara en allsmäktig Skapare, som inte bara har skapat allt, utan också håller det i gång genom fullkomliga lagar och ordning.
+Vår jord ryms ungefär 1,3 miljoner gånger i solen. Det observerbara universum innehåller omkring två biljoner galaxer. Enligt ESA:s uppskattningar finns det omkring 10²² till 10²⁴ stjärnor i universum. Allt detta uppstod ur ingenting. Detta kräver en ofattbar kraft. Därför måste den första orsaken vara en allsmäktig Skapare, som inte bara har skapat allt, utan också håller det i gång genom fullkomliga lagar och ordning.
 
 ### Den första orsaken måste ha en vilja
 
@@ -455,9 +455,9 @@ Koranen talar om ett universum som utvidgas (51:47), en upptäckt som till och m
 
 Koranen talar om att himlen och jorden en gång var en massa som skildes åt (21:30), så som Big Bang-teorin beskriver det, vilken publicerades först 1927.
 
-En annan väldig uppenbarelse i Koranen var att solen färdas målinriktat genom universum (36:38). För människorna på den tiden var solen inget annat än en himlakropp som kretsade kring jorden. Isaac Newton och René Descartes var på 1600-talet de första som teoretiskt beskrev att solen rör sig i rymden.
+En annan väldig uppenbarelse i Koranen var att solen färdas målinriktat genom universum (36:38). För människorna på den tiden var solen inget annat än en himlakropp som kretsade kring jorden. Först 1783 påvisade William Herschel att solen rör sig i rymden.
 
-Koranen nämnde också himlens skyddande funktion (21:32), fast vår atmosfärs skyddsfunktion upptäcktes först på 1900-talet.
+Koranen nämnde också himlens skyddande funktion (21:32), fast vår atmosfärs skyddsfunktion förstods vetenskapligt först i modern tid.
 
 Den jämför berg med pålar som når djupt ner i jorden (78:7), ett geologiskt faktum som upptäcktes först under ”Den stora trigonometriska kartläggningen av Indien” (Great Trigonometrical Survey of India) på 1800-talet.
 
@@ -465,11 +465,11 @@ Den beskriver till och med inre havsvågor som vandrar under ytan (24:40), ett f
 
 Koranen påpekade över 1000 år innan den moderna hjärnforskningen fanns att pannan är platsen för lögnen (96:15-16), ett område som vetenskapen i dag kallar prefrontala cortex.
 
-Den påpekade också att smärta är beroende av huden (4:56), långt innan läkare upptäckte smärtreceptorer, som till 90 % sitter i huden.
+Den påpekade också att smärta är beroende av huden (4:56), långt innan läkare upptäckte smärtreceptorerna i huden.
 
 Den gav exemplet med myggonan och ”det som finns på den” (2:26), över 1300 år innan man med moderna mikroskop upptäckte den lilla ektoparasiten Culicoides (Trithicoides) anophelis på myggors rygg.
 
-Och för över 1400 år sedan beskriver Koranen att honungsbiet är honkön och bär honung i sin mage, detaljer som var helt okända. Aristoteles tog fel om binas kön, och först 1670 bevisade Jan Swammerdam att arbetsbina verkligen är honor (16:68-69).
+Och för över 1400 år sedan beskriver Koranen att honungsbiet är honkön och bär honung i sin mage, detaljer som var helt okända. Aristoteles tog fel om binas kön, och först 1668 visade Jan Swammerdam att den förmodade bikungen i själva verket är en drottning (16:68-69).
 
 Men det är inte allt. Koranen talar om biets flera magar. Århundraden senare bekräftar biologin att bin har två, en för matsmältningen och en som honungsförråd.
 
@@ -511,7 +511,7 @@ Enligt Koranen har Gud vid olika tider sänt profeter till bestämda folk, från
 
 Just i denna tid fick kvinnor rätt till egendom, arv, utbildning och handel. Ingen fick hädanefter ta av hennes förmögenhet utan hennes samtycke eller göra henne någon orätt. Föräldralösa och deras egendom ställdes under skydd. Fattiga och slavar fick rättigheter, ingen stod längre över en annan, annat än genom tro, goda gärningar, taqwa (gudsfruktan, medvetenhet om Gud) samt genom att följa Guds bud och undvika Hans förbud.
 
-Det som islam på 600-talet förkunnade som gudomlig rätt kunde människor i väst få tillkämpa sig först på 1900-talet genom protester, revolutioner och medborgarrättsrörelser. Som kontrast: 1958 stängdes den sista så kallade ”människozoo” i Europa, där människor från Afrika ställdes ut som djur. Och i Tyskland fick maken ända in på 1970-talet förfoga över sin hustrus förmögenhet utan hennes samtycke.
+Det som islam på 600-talet förkunnade som gudomlig rätt kunde människor i väst få tillkämpa sig först på 1900-talet genom protester, revolutioner och medborgarrättsrörelser. Som kontrast: 1958 stängdes den sista så kallade ”människozoo” i Europa, där människor från Afrika ställdes ut som djur. Och i Tyskland fick en hustru fram till 1977 yrkesarbeta endast om det gick att förena med hennes plikter i äktenskap och familj.
 
 På 600-talet fick däremot Bilal ibn Rabah, en abessinsk slav, den hedervärda positionen som den förste böneutroparen, en symbol för att värdighet och rang inte beror på härkomst, hudfärg eller ställning. Ur en övervägande analfabetisk ökenkultur växte på kort tid en civilisation fram som i århundraden var en pionjär inom vetenskapen. Den lade grunder som präglar världen än i dag:
 
@@ -519,7 +519,7 @@ Al-Khwarizmi (780–850) utvecklade algebran, Ibn al-Haytham (965–1040) revolu
 
 Denna guldålder tog inte slut på grund av tron, eller på grund av en kamp mellan religion och vetenskap, som den som kyrkan förde under medeltiden, utan genom olika faktorer, som muslimska härskare som fjärmade sig från trons principer, maktkamper, överdriven rikedom samt förödande krig och invasioner.
 
-År 1258 föll Bagdad offer för mongolerna. Då förstördes också det berömda Visdomens hus, den tidens största bibliotek i världen. Medan Europas bästa bibliotek på den tiden knappt ägde mer än några dussin böcker omfattade bara denna samling omkring 400 000 verk om medicin, matematik och teologi. De omätliga skrifterna kastades i Tigris, som färgades svart av bläcket. Med denna förstörelse förlorade världen ett av sina största kunskapscentrum.
+År 1258 föll Bagdad offer för mongolerna. Då förstördes också det berömda Visdomens hus, den tidens största bibliotek i världen. Denna samling omfattade ett för den tiden utomordentligt stort antal verk om medicin, matematik och teologi. De omätliga skrifterna kastades i Tigris, som färgades svart av bläcket. Med denna förstörelse förlorade världen ett av sina största kunskapscentrum.
 
 I Spanien tog 1492, med reconquistan, ett nästan 800 år långt muslimskt styre slut, som hade gjort Andalusien till ett centrum för vetenskap och arkitektur. Under de följande århundradena ledde kolonialism, imperialism och upprepade militära interventioner, som t.ex. i Irak, Somalia, Afghanistan, Libyen, Jemen och Syrien, till politisk och ekonomisk destabilisering i stora delar av den islamiska världen, vars följder sträcker sig ända in i nutiden. Detta banade väg för auktoritära regimer som mindre företrädde islamiska principer än sina egna och andra länders maktintressen.
 

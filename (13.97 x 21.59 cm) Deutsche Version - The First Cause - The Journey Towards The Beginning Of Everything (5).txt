@@ -75,23 +75,24 @@ Auf den ersten Blick mag dies durchaus plausibel
 erscheinen. Doch eine genauere Betrachtung zeigt, dass es
 mit dem, was wir aus Wissenschaft und Logik wissen, nicht
 vereinbar ist.
-Erster Punkt: Die Gesamtenergie des Universums ist endlich
+Erster Punkt: [NEU: Die nutzbare Energie des Universums
+ist begrenzt]
 Der erste Hauptsatz der Thermodynamik besagt, dass
 Energie innerhalb eines isolierten Systems weder erzeugt
 noch vernichtet werden kann. Sie kann nur ihre Form
-ändern. Das bedeutet, dass die Gesamtmenge an Energie
-im Universum seit seinem Entstehen immer gleich
-geblieben ist.
+ändern. [NEU: Betrachtet man das Universum als ein
+geschlossenes System, konnte seit seinem Entstehen keine
+neue Energie mehr hinzugefügt werden.]
 Wenn das Universum keinen Anfang gehabt hätte, wäre bis
 heute unendlich viel Zeit vergangen. In dieser Zeit würde
 die nutzbare Energie ständig abnehmen, zum Beispiel wird
-Wärme immer gleichmäßiger verteilt. Daher wäre die
-gesamte Energie längst verbraucht, wenn das Universum
+Wärme immer gleichmäßiger verteilt. [NEU: Daher wäre die
+nutzbare Energie längst verbraucht], wenn das Universum
 ewig existiert hätte.
 In einfachen Worten: Stell dir das Universum wie eine Uhr
-vor, die mit Batterien betrieben wird. Der erste Hauptsatz
-der Thermodynamik besagt, dass die Batterien nicht
-aufgeladen oder ausgetauscht werden können. Sie können
+vor, die mit Batterien betrieben wird. [NEU: Die Batterien
+können nicht aufgeladen oder ausgetauscht werden.] Sie
+können
 nur mit der Zeit, während die Uhr läuft, an Leistung
 verlieren. Angenommen, die Uhr wäre schon immer
 gelaufen. Dann wären die Batterien heute leer.
@@ -421,8 +422,8 @@ richtig sein. Die Neigung der Erde um 23,5 Grad ist der
 Hauptgrund für die Jahreszeiten und genau richtig, damit
 Leben gedeihen kann.
 -Der Mond musste in genau der richtigen Entfernung
-entstehen. Wäre er zu nah, hätten die Gezeitenkräfte die
-Erde zerstört.
+entstehen. [NEU: Wäre er viel näher, wären die Gezeiten
+auf der Erde um ein Vielfaches stärker.]
 -21-
 -Die Sonne musste die richtige Größe haben, um Leben auf
 der Erde zu ermöglichen. Wäre sie zu groß, hätte sie eine
@@ -513,9 +514,10 @@ kann nicht aus Teilen bestehen.
 4. Die erste Ursache muss allmächtig sein
 Unsere Erde passt etwa 1,3 Millionen Mal in die Sonne
 hinein. Das beobachtbare Universum enthält etwa zwei
-Billionen Galaxien. Im Schnitt hat eine Galaxie etwa eine
-Milliarde Sterne. Das macht rund zwei Trilliarden (2 ×
-10^21) Sterne insgesamt. All das entstand aus dem Nichts.
+Billionen Galaxien. [NEU: Schätzungen der ESA zufolge gibt
+es im Universum etwa 10^22 bis 10^24 Sterne.] All das
+entstand
+aus dem Nichts.
 Dies erfordert eine unvorstellbare Kraft. Daher muss die
 erste Ursache ein allmächtiger Schöpfer sein, der nicht nur
 alles erschaffen hat, sondern es auch durch perfekte
@@ -853,12 +855,12 @@ die Sonne gezielt durch das Universum reist (36:38). Dabei
 war die Sonne für die Menschen jener Zeit nichts weiter als
 ein Himmelskörper, der die Erde umkreiste.
 -40-
-Isaac Newton und René Descartes waren im 17.
-Jahrhundert die Ersten, die theoretisch beschrieben, dass
-sich die Sonne im Weltraum bewegt.
+[NEU: Erst 1783 wies Wilhelm Herschel nach, dass sich die
+Sonne im Weltraum bewegt.]
 Der Koran erwähnte ebenfalls die schützende Funktion
-des Himmels (21:32), dabei wurde die Schutzfunktion
-unserer Atmosphäre erst im 20. Jahrhundert entdeckt.
+des Himmels (21:32), [NEU: dabei wurde die Schutzfunktion
+unserer Atmosphäre erst in der Neuzeit wissenschaftlich
+verstanden.]
 Er vergleicht Berge mit Pfählen, die tief in die Erde reichen
 (78:7), eine geologische Tatsache, die erst während der
 “Großen Trigonometrischen Vermessung Indiens” (Great
@@ -872,9 +874,8 @@ modernen Hirnforschung gezielt darauf hin, dass die Stirn
 der Ort des Lügens ist (96:15-16), ein Bereich, den die
 Wissenschaft heute als präfrontalen Kortex bezeichnet.
 Er wies auch darauf hin, dass Schmerzen von der Haut
-abhängen (4:56), lange bevor Mediziner
-Schmerzrezeptoren entdeckten, die sich zu 90% in der
-Haut befinden.
+abhängen (4:56), [NEU: lange bevor Mediziner die
+Schmerzrezeptoren in der Haut entdeckten.]
 Er brachte das Beispiel der weiblichen Mücke und “was
 auf ihr ist” (2:26), über 1300 Jahre bevor mit modernen
 Mikroskopen der winzige Ektoparasit Culicoides
@@ -884,9 +885,9 @@ entdeckt wurde.
 Und vor über 1400 Jahren beschreibt der Koran, dass die
 Honigbiene weiblich ist und Honig in ihrem Magen trägt,
 Details, die völlig unbekannt waren. Aristoteles irrte beim
-Geschlecht der Bienen, und erst 1670 bewies Jan
-Swammerdam, dass die Arbeiterinnen tatsächlich weiblich
-sind (16:68-69).
+Geschlecht der Bienen, [NEU: und erst 1668 zeigte Jan
+Swammerdam, dass der vermeintliche Bienenkönig in Wahrheit
+eine Königin ist (16:68-69).]
 Doch das ist nicht alles. Der Koran spricht von mehreren
 Mägen der Biene. Jahrhunderte später bestätigt die
 Biologie, dass Bienen zwei besitzen, einen für die
@@ -1027,9 +1028,10 @@ Jahrhundert durch Proteste, Revolutionen und
 Bürgerrechtsbewegungen hart erkämpfen. Als Kontrast:
 1958 wurde der letzte sogenannte „Menschenzoo“ in
 Europa geschlossen, in dem Menschen aus Afrika wie
-Tiere ausgestellt wurden. Und in Deutschland durfte der
-Ehemann bis in die 1970er Jahre hinein über das
-Vermögen seiner Frau verfügen, ohne ihre Zustimmung.
+Tiere ausgestellt wurden. [NEU: Und in Deutschland durfte
+eine Ehefrau bis 1977 nur dann berufstätig sein, wenn sich
+dies mit ihren Pflichten in Ehe und Familie vereinbaren
+ließ.]
 -46-
 Im 7. Jahrhundert erhielt hingegen Bilal ibn Rabah, ein
 abessinischer Sklave, die ehrenvolle Position des ersten
@@ -1055,11 +1057,10 @@ Machtkämpfe, übermäßiger Reichtum, sowie verheerende
 Kriege und Invasionen.
 Im Jahr 1258 fiel Bagdad den Mongolen zum Opfer. Dabei
 wurde auch das berühmte Haus der Weisheit zerstört, die
-größte Bibliothek der damaligen Welt. Während die besten
-Bibliotheken Europas jener Zeit kaum mehr als einige
-Dutzend Bücher besaßen, umfasste allein diese Sammlung
-rund 400.000 Werke zu Medizin, Mathematik und
-Theologie. Die unermesslichen Schriften wurden in den
+größte Bibliothek der damaligen Welt. [NEU: Diese Sammlung
+umfasste eine für damalige Verhältnisse außergewöhnliche
+Zahl von Werken zu Medizin, Mathematik und Theologie.] Die
+unermesslichen Schriften wurden in den
 Tigris geworfen, der sich durch die Tinte schwarz färbte.
 Mit dieser Zerstörung verlor die Welt eines ihrer größten
 Wissenszentren.

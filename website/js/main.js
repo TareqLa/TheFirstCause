@@ -380,45 +380,45 @@
     de: {
       label: "Hinweis zum Einstieg",
       html: 'Du steigst bei Station V ein. Warum es einen Schöpfer geben muss, zeigen ' +
-        '<a href="index.html#beispiele">die fünf Beispiele</a> (ca. 5 Min.) und ' +
+        '<a href="./#beispiele">die fünf Beispiele</a> (ca. 5 Min.) und ' +
         '<a href="kapitel-1.html">die Stationen I–IV</a> (ca. 23 Min.). ' +
         "Du kannst aber auch direkt hier weiterlesen."
     },
     en: {
       label: 'Note on where you start',
-      html: 'You are starting at Station V. Why there must be a Creator is shown by <a href="index.html#examples">the five examples</a> (approx. 5 min) and <a href="chapter-1.html">Stations I–IV</a> (approx. 23 min). But you can also keep reading right here.'
+      html: 'You are starting at Station V. Why there must be a Creator is shown by <a href="./#examples">the five examples</a> (approx. 5 min) and <a href="chapter-1.html">Stations I–IV</a> (approx. 23 min). But you can also keep reading right here.'
     },
     es: {
       label: 'Nota sobre el punto de partida',
-      html: 'Empiezas en la Estación V. Por qué tiene que existir un Creador lo muestran <a href="index.html#ejemplos">los cinco ejemplos</a> (aprox. 5 min) y <a href="capitulo-1.html">las Estaciones I–IV</a> (aprox. 23 min). Pero también puedes seguir leyendo aquí mismo.'
+      html: 'Empiezas en la Estación V. Por qué tiene que existir un Creador lo muestran <a href="./#ejemplos">los cinco ejemplos</a> (aprox. 5 min) y <a href="capitulo-1.html">las Estaciones I–IV</a> (aprox. 23 min). Pero también puedes seguir leyendo aquí mismo.'
     },
     pt: {
       label: 'Nota sobre o ponto de partida',
-      html: 'Você está começando pela Estação V. Por que tem de existir um Criador é o que mostram <a href="index.html#exemplos">os cinco exemplos</a> (cerca de 5 min) e <a href="capitulo-1.html">as Estações I–IV</a> (cerca de 23 min). Mas você também pode continuar lendo aqui mesmo.'
+      html: 'Você está começando pela Estação V. Por que tem de existir um Criador é o que mostram <a href="./#exemplos">os cinco exemplos</a> (cerca de 5 min) e <a href="capitulo-1.html">as Estações I–IV</a> (cerca de 23 min). Mas você também pode continuar lendo aqui mesmo.'
     },
     fr: {
       label: 'Note sur le point de départ',
-      html: 'Tu commences à l\'Étape V. Pourquoi il doit exister un Créateur, <a href="index.html#exemples">les cinq exemples</a> (env. 5 min) et <a href="chapitre-1.html">les Étapes I–IV</a> (env. 23 min) le montrent. Mais tu peux aussi continuer à lire directement ici.'
+      html: 'Tu commences à l\'Étape V. Pourquoi il doit exister un Créateur, <a href="./#exemples">les cinq exemples</a> (env. 5 min) et <a href="chapitre-1.html">les Étapes I–IV</a> (env. 23 min) le montrent. Mais tu peux aussi continuer à lire directement ici.'
     },
     it: {
       label: 'Nota sul punto di partenza',
-      html: 'Inizi dalla Tappa V. Perché debba esistere un Creatore lo mostrano <a href="index.html#esempi">i cinque esempi</a> (circa 5 min) e <a href="capitolo-1.html">le Tappe I–IV</a> (circa 23 min). Ma puoi anche continuare a leggere direttamente qui.'
+      html: 'Inizi dalla Tappa V. Perché debba esistere un Creatore lo mostrano <a href="./#esempi">i cinque esempi</a> (circa 5 min) e <a href="capitolo-1.html">le Tappe I–IV</a> (circa 23 min). Ma puoi anche continuare a leggere direttamente qui.'
     },
     hi: {
       label: 'शुरुआत के बारे में सूचना',
-      html: 'आप पड़ाव V से शुरू कर रहे हैं। एक सृष्टिकर्ता का होना क्यों ज़रूरी है, यह <a href="index.html#udaharan">पाँच उदाहरण</a> (लगभग 5 मिनट) और <a href="adhyay-1.html">पड़ाव I–IV</a> (लगभग 23 मिनट) दिखाते हैं। लेकिन आप सीधे यहीं से भी पढ़ना जारी रख सकते हैं।'
+      html: 'आप पड़ाव V से शुरू कर रहे हैं। एक सृष्टिकर्ता का होना क्यों ज़रूरी है, यह <a href="./#udaharan">पाँच उदाहरण</a> (लगभग 5 मिनट) और <a href="adhyay-1.html">पड़ाव I–IV</a> (लगभग 23 मिनट) दिखाते हैं। लेकिन आप सीधे यहीं से भी पढ़ना जारी रख सकते हैं।'
     },
     da: {
       label: 'Bemærkning om indgangen',
-      html: 'Du begynder ved station V. Hvorfor der må være en Skaber, viser <a href="index.html#eksempler">de fem eksempler</a> (ca. 5 min.) og <a href="kapitel-1.html">stationerne I–IV</a> (ca. 23 min.). Men du kan også læse videre direkte her.'
+      html: 'Du begynder ved station V. Hvorfor der må være en Skaber, viser <a href="./#eksempler">de fem eksempler</a> (ca. 5 min.) og <a href="kapitel-1.html">stationerne I–IV</a> (ca. 23 min.). Men du kan også læse videre direkte her.'
     },
     tr: {
       label: 'Başlangıç hakkında not',
-      html: 'V. Duraktan başlıyorsun. Neden bir Yaratıcının olması gerektiğini <a href="index.html#ornekler">beş örnek</a> (yakl. 5 dk.) ve <a href="bolum-1.html">I–IV. duraklar</a> (yakl. 23 dk.) gösteriyor. Ama doğrudan buradan okumaya devam da edebilirsin.'
+      html: 'V. Duraktan başlıyorsun. Neden bir Yaratıcının olması gerektiğini <a href="./#ornekler">beş örnek</a> (yakl. 5 dk.) ve <a href="bolum-1.html">I–IV. duraklar</a> (yakl. 23 dk.) gösteriyor. Ama doğrudan buradan okumaya devam da edebilirsin.'
     },
     sv: {
       label: 'Om var du börjar',
-      html: 'Du börjar vid station V. Varför det måste finnas en Skapare visar <a href="index.html#exempel">de fem exemplen</a> (ca 5 min) och <a href="kapitel-1.html">stationerna I–IV</a> (ca 23 min). Men du kan också läsa vidare direkt här.'
+      html: 'Du börjar vid station V. Varför det måste finnas en Skapare visar <a href="./#exempel">de fem exemplen</a> (ca 5 min) och <a href="kapitel-1.html">stationerna I–IV</a> (ca 23 min). Men du kan också läsa vidare direkt här.'
     }
   };
   if (chapter === 5 && ARRIVAL[lang]) {
@@ -441,7 +441,7 @@
     if (!chip) {
       chip = document.createElement("a");
       chip.className = "journey-chip";
-      chip.href = "index.html";
+      chip.href = "./";
       document.body.appendChild(chip);
     }
     chip.setAttribute("aria-label",
@@ -1070,6 +1070,20 @@
 
     function normalize(s) { return s.replace(/\s+/g, " ").trim(); }
 
+    /* 10<sup>22</sup> is spoken "10 to the power of 22", not "1022" */
+    var POWER = {
+      de: "hoch", en: "to the power of", es: "elevado a", pt: "elevado a", fr: "puissance",
+      it: "alla", hi: "की घात", da: "opløftet til", tr: "üzeri", sv: "upphöjt till"
+    };
+    function spoken(el) {
+      if (!el.querySelector("sup")) return el.textContent;
+      var copy = el.cloneNode(true);
+      copy.querySelectorAll("sup").forEach(function (s) {
+        if (/^\d+$/.test(s.textContent)) s.textContent = " " + (POWER[lang] || POWER.de) + " " + s.textContent;
+      });
+      return copy.textContent;
+    }
+
     /* Break a block into utterance-sized pieces (<=200 chars) so the reader
        stays smooth and dodges the Chrome long-utterance cut-off bug. */
     function chunk(s) {
@@ -1107,7 +1121,7 @@
     });
     els.forEach(function (el, bi) {
       blocks.push(el);
-      chunk(normalize(el.textContent)).forEach(function (t) {
+      chunk(normalize(spoken(el))).forEach(function (t) {
         units.push({ text: t, block: bi });
       });
     });

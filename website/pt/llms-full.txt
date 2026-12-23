@@ -76,13 +76,13 @@ Alguém poderia, porém, dizer: “Talvez o universo não tenha começo nem fim.
 
 À primeira vista, isso pode até parecer plausível. Mas uma análise mais atenta mostra que não é compatível com o que sabemos pela ciência e pela lógica.
 
-### Primeiro ponto: a energia total do universo é finita
+### Primeiro ponto: a energia utilizável do universo é limitada
 
-A primeira lei da termodinâmica afirma que a energia, dentro de um sistema isolado, não pode ser criada nem destruída. Ela só pode mudar de forma. Isso significa que a quantidade total de energia no universo permaneceu sempre a mesma desde o seu surgimento.
+A primeira lei da termodinâmica afirma que a energia, dentro de um sistema isolado, não pode ser criada nem destruída. Ela só pode mudar de forma. Se considerarmos o universo como um sistema fechado, desde o seu surgimento nenhuma energia nova pôde mais ser acrescentada.
 
-Se o universo não tivesse tido um começo, um tempo infinito já teria transcorrido até hoje. Nesse tempo, a energia utilizável diminuiria constantemente; por exemplo, o calor se distribui de forma cada vez mais uniforme. Portanto, se o universo existisse eternamente, toda a energia já teria se esgotado há muito tempo.
+Se o universo não tivesse tido um começo, um tempo infinito já teria transcorrido até hoje. Nesse tempo, a energia utilizável diminuiria constantemente; por exemplo, o calor se distribui de forma cada vez mais uniforme. Portanto, se o universo existisse eternamente, a energia utilizável já teria se esgotado há muito tempo.
 
-Em palavras simples: imagine o universo como um relógio movido a pilhas. A primeira lei da termodinâmica diz que as pilhas não podem ser recarregadas nem trocadas. Elas só podem perder potência com o tempo, enquanto o relógio funciona. Suponha que o relógio estivesse funcionando desde sempre. Então as pilhas já estariam vazias hoje.
+Em palavras simples: imagine o universo como um relógio movido a pilhas. As pilhas não podem ser recarregadas nem trocadas. Elas só podem perder potência com o tempo, enquanto o relógio funciona. Suponha que o relógio estivesse funcionando desde sempre. Então as pilhas já estariam vazias hoje.
 
 No entanto, ainda vemos estrelas brilhando, planetas orbitando seus sóis, galáxias percorrendo o universo. Isso significa que o universo ainda está cheio de energia utilizável. Isso prova, de forma inequívoca, que o universo não pode existir desde a eternidade. Ele deve, portanto, ter um começo e uma causa.
 
@@ -251,7 +251,7 @@ Consideremos apenas algumas dessas condições que teriam ocorrido por acaso.
 - A força eletromagnética precisava estar exatamente certa. Se fosse mais forte ou mais fraca, teria igualmente tornado a vida impossível.
 - A Terra precisava se formar no lugar perfeito. Se a Terra estivesse mais perto do Sol, seria quente demais; se estivesse mais longe, seria fria demais, o que tornaria a vida impossível.
 - A inclinação e a órbita da Terra precisavam estar exatamente certas. A inclinação da Terra de 23,5 graus é a principal razão das estações do ano e é exatamente a adequada para que a vida possa prosperar.
-- A Lua precisava se formar exatamente à distância certa. Se estivesse perto demais, as forças de maré teriam destruído a Terra.
+- A Lua precisava se formar exatamente à distância certa. Se estivesse muito mais perto, as marés na Terra seriam muitas vezes mais fortes.
 - O Sol precisava ter o tamanho certo para possibilitar a vida na Terra. Se fosse grande demais, teria uma vida curta e uma emissão de energia instável; se fosse pequeno demais, não forneceria luz e calor suficientes para que a vida pudesse se desenvolver.
 - O teor de oxigênio na atmosfera precisava estar exatamente equilibrado. Com mais ou menos oxigênio, a vida na Terra, como a conhecemos, não teria podido se desenvolver.
 
@@ -295,7 +295,7 @@ O Criador não pode ser composto de várias partes. Pois, se fosse composto de p
 
 ### A primeira causa deve ser todo-poderosa
 
-A nossa Terra cabe cerca de 1,3 milhão de vezes dentro do Sol. O universo observável contém cerca de dois trilhões de galáxias. Em média, uma galáxia tem cerca de um bilhão de estrelas. Isso dá cerca de dois sextilhões (2 × 1021) de estrelas no total. Tudo isso surgiu do nada. Isso exige um poder inimaginável. Por isso, a primeira causa deve ser um Criador todo-poderoso, que não apenas criou tudo, mas também mantém tudo em funcionamento por meio de leis e ordem perfeitas.
+A nossa Terra cabe cerca de 1,3 milhão de vezes dentro do Sol. O universo observável contém cerca de dois trilhões de galáxias. Segundo estimativas da ESA, há no universo cerca de 10²² a 10²⁴ estrelas. Tudo isso surgiu do nada. Isso exige um poder inimaginável. Por isso, a primeira causa deve ser um Criador todo-poderoso, que não apenas criou tudo, mas também mantém tudo em funcionamento por meio de leis e ordem perfeitas.
 
 ### A primeira causa deve ter uma vontade
 
@@ -455,9 +455,9 @@ O Alcorão fala de um universo que se expande (51:47), uma descoberta que até E
 
 O Alcorão diz que o céu e a Terra eram outrora uma única massa, que foi separada (21:30), tal como descreve a teoria do Big Bang, publicada apenas em 1927.
 
-Outra revelação grandiosa do Alcorão foi a de que o Sol viaja de forma direcionada pelo universo (36:38). Na época, o Sol não era, para as pessoas, nada além de um corpo celeste que girava em torno da Terra. Isaac Newton e René Descartes foram, no século XVII, os primeiros a descrever teoricamente que o Sol se move no espaço.
+Outra revelação grandiosa do Alcorão foi a de que o Sol viaja de forma direcionada pelo universo (36:38). Na época, o Sol não era, para as pessoas, nada além de um corpo celeste que girava em torno da Terra. Somente em 1783 William Herschel demonstrou que o Sol se move no espaço.
 
-O Alcorão mencionou igualmente a função protetora do céu (21:32), sendo que a função protetora da nossa atmosfera só foi descoberta no século XX.
+O Alcorão mencionou igualmente a função protetora do céu (21:32), sendo que a função protetora da nossa atmosfera só foi compreendida cientificamente na era moderna.
 
 Ele compara as montanhas a estacas que se aprofundam na terra (78:7), um fato geológico que só foi descoberto durante o “Grande Levantamento Trigonométrico da Índia” (Great Trigonometrical Survey of India), no século XIX.
 
@@ -465,11 +465,11 @@ Ele descreve até ondas internas do mar, que se deslocam sob a superfície (24:4
 
 O Alcorão indicou, mais de 1000 anos antes de existir a moderna neurociência, que a testa é o lugar da mentira (96:15-16), uma área que a ciência hoje chama de córtex pré-frontal.
 
-Ele também indicou que a dor depende da pele (4:56), muito antes de os médicos descobrirem os receptores de dor, que se encontram 90% na pele.
+Ele também indicou que a dor depende da pele (4:56), muito antes de os médicos descobrirem os receptores de dor na pele.
 
 Ele trouxe o exemplo da fêmea do mosquito e “do que está sobre ela” (2:26), mais de 1300 anos antes de, com microscópios modernos, ser descoberto o minúsculo ectoparasita Culicoides (Trithicoides) anophelis no dorso de mosquitos.
 
-E, há mais de 1400 anos, o Alcorão descreve que a abelha do mel é fêmea e carrega o mel no seu estômago, detalhes que eram completamente desconhecidos. Aristóteles errou quanto ao sexo das abelhas, e só em 1670 Jan Swammerdam provou que as operárias são de fato fêmeas (16:68-69).
+E, há mais de 1400 anos, o Alcorão descreve que a abelha do mel é fêmea e carrega o mel no seu estômago, detalhes que eram completamente desconhecidos. Aristóteles errou quanto ao sexo das abelhas, e só em 1668 Jan Swammerdam mostrou que o suposto rei das abelhas é, na verdade, uma rainha (16:68-69).
 
 Mas isso não é tudo. O Alcorão fala de vários estômagos da abelha. Séculos mais tarde, a biologia confirma que as abelhas possuem dois: um para a digestão e outro como reservatório de mel.
 
@@ -511,7 +511,7 @@ Segundo o Alcorão, Deus enviou profetas, em diferentes épocas, a povos determi
 
 Exatamente nessa época, as mulheres receberam o direito à propriedade, à herança, à educação e ao comércio. Ninguém mais podia, dali em diante, tomar algo do seu patrimônio sem o seu consentimento nem fazer-lhes qualquer injustiça. Os órfãos e os seus bens foram postos sob proteção. Pobres e escravos receberam direitos; ninguém mais era considerado superior a outrem, a não ser pela fé, pelas boas ações, pela taqwa (piedade, consciência de Deus), bem como pela obediência aos mandamentos de Deus e pelo afastamento das Suas proibições.
 
-O que o Islã proclamou no século VII como direito divino, as pessoas no Ocidente só conseguiram conquistar a duras penas no século XX, por meio de protestos, revoluções e movimentos pelos direitos civis. Como contraste: em 1958 foi fechado o último chamado “zoológico humano” da Europa, no qual pessoas da África eram exibidas como animais. E, na Alemanha, o marido pôde dispor do patrimônio da sua esposa, sem o consentimento dela, até os anos 1970.
+O que o Islã proclamou no século VII como direito divino, as pessoas no Ocidente só conseguiram conquistar a duras penas no século XX, por meio de protestos, revoluções e movimentos pelos direitos civis. Como contraste: em 1958 foi fechado o último chamado “zoológico humano” da Europa, no qual pessoas da África eram exibidas como animais. E, na Alemanha, até 1977, uma mulher casada só podia exercer uma profissão se isso fosse compatível com os seus deveres no casamento e na família.
 
 No século VII, em contrapartida, Bilal ibn Rabah, um escravo abissínio, recebeu a honrosa posição de primeiro muezim (aquele que faz o chamado à oração), um símbolo de que a dignidade e a posição não dependem de origem, cor da pele ou condição social. De uma cultura do deserto majoritariamente analfabeta cresceu, em pouco tempo, uma civilização que foi pioneira nas ciências por séculos. Ela lançou fundamentos que moldam o mundo até hoje:
 
@@ -519,7 +519,7 @@ Al-Khwarizmi (780–850) desenvolveu a álgebra; Ibn al-Haytham (965–1040) rev
 
 Essa era de ouro não terminou por causa da fé, nem por uma luta entre religião e ciência, como a que a Igreja travou na Idade Média, mas por diversos fatores, como governantes muçulmanos que se afastaram dos princípios da fé, lutas pelo poder, riqueza excessiva, além de guerras e invasões devastadoras.
 
-No ano de 1258, Bagdá caiu diante dos mongóis. Nesse episódio foi destruída também a famosa Casa da Sabedoria, a maior biblioteca do mundo de então. Enquanto as melhores bibliotecas da Europa daquela época mal possuíam mais do que algumas dezenas de livros, somente essa coleção abrangia cerca de 400.000 obras de medicina, matemática e teologia. Os incontáveis escritos foram lançados ao Tigre, que ficou negro por causa da tinta. Com essa destruição, o mundo perdeu um dos seus maiores centros de conhecimento.
+No ano de 1258, Bagdá caiu diante dos mongóis. Nesse episódio foi destruída também a famosa Casa da Sabedoria, a maior biblioteca do mundo de então. Essa coleção abrangia um número de obras de medicina, matemática e teologia extraordinário para a época. Os incontáveis escritos foram lançados ao Tigre, que ficou negro por causa da tinta. Com essa destruição, o mundo perdeu um dos seus maiores centros de conhecimento.
 
 Na Espanha, em 1492, com a Reconquista, chegou ao fim um domínio muçulmano de quase 800 anos, que havia feito da Andaluzia um centro de ciência e arquitetura. Nos séculos seguintes, o colonialismo, o imperialismo e repetidas intervenções militares, como no Iraque, na Somália, no Afeganistão, na Líbia, no Iêmen e na Síria, levaram à desestabilização política e econômica de grande parte do mundo islâmico, com consequências que chegam até o presente. Isso abriu caminho para regimes autoritários que representavam menos os princípios islâmicos do que os próprios interesses de poder e os de outros países.
 

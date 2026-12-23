@@ -261,3 +261,36 @@ Your texts are unchanged. Demo of the design: `entwuerfe/sprache-und-suche-demo.
 - **`en/signs.html`** (changed): language button (the other languages lead to their page "Is the Quran really from God?"), and the slide show opens the right slide for a search result.
 - **`tools/build-search-index.py`** (new): **run it after every text change**, then raise the `?v=` number in the HTML files. Otherwise the search shows old text.
 - **To do for you:** upload the whole `website/` folder with FileZilla, including the new `search/` folder.
+
+---
+
+## One address per homepage (2026-12-23, not yet committed)
+
+Your texts are unchanged (checked for all 304 pages). Google saw each homepage under two addresses, for example `/en/` and `/en/index.html`.
+
+- **All `.html` files except `404.html`** (changed): links to the homepages now use `/`, `/en/` and so on, never `index.html`; `?v=20261223a`.
+- **`js/main.js`**, **`search/<lang>.js`** (changed): same for the links they create.
+- **`.htaccess`** (changed): the old addresses ending in `index.html` redirect to the new ones. Not tested on a real server before upload.
+- **`tools/build-search-index.py`** (changed): writes homepage addresses without `index.html`.
+- **To do for you:** upload the whole `website/` folder with FileZilla, including the hidden `.htaccess`. When you open a page directly from your computer (double-click), links to the homepage now show the folder instead of the page; on the website they work normally.
+
+---
+
+## Approved corrections to the book text (2026-12-23, not yet committed)
+
+The only changes to your text so far. You approved each one after the source check (`QUELLEN-OPTIONEN.html`). German first, then all nine translations, on the station pages and on every question page that repeats the sentence.
+
+- **Station 2:** energy in the universe (final wording by you: "Betrachtet man das Universum als ein geschlossenes System …"). **Station 3:** Moon and tides. **Station 4:** number of stars (ESA range). **Station 5:** protection by the atmosphere, pain receptors (no "90 %"), motion of the sun (Herschel 1783). **Station 6:** German marriage law (1977), House of Wisdom (no numbers).
+- **Approved afterwards, same day:** Station 2 speaks of "nutzbare Energie" (heading 1 and the next paragraph) and the battery sentence no longer names the first law; Station 5: Swammerdam showed in 1668 that the "king" bee is a queen.
+- **`en/signs.html`** (changed): the Station 5 sentences there too, and the matching "Confirmed" dates (sun 1783, atmosphere "in modern times", bee 1668).
+- **`llms-full.txt`** (all languages), **`search/<lang>.js`** (rebuilt); `?v=20261223g` in all `.html` files except `404.html`.
+- **`tools/build-llms-full.py`**, **`tools/build-search-index.py`**, **`js/search.js`**, **`js/main.js`** (changed): powers of ten are written 10²² instead of "1022" in the text files and the search, and the voice reader says "10 hoch 22" (in each language).
+- **To do for you:** the German manuscript `.txt` in the repo root has the same corrections (your own print file, e.g. Word or PDF, does not). Upload the whole `website/` folder with FileZilla.
+
+---
+
+## Source links in the text, all 10 languages (2026-12-23, not yet committed)
+
+- **`kapitel-2.html` … `kapitel-6.html`** (changed): 11 links on the words that state a fact; the same 11 in each translation. The wording is unchanged.
+- **`css/style.css`** (changed): `.source-link`.
+- Held back until you decide: NASA eclipses, NASA habitable zone, NASA Earth facts, MacTutor on al-Khwarizmi, Ibn al-Haytham and Ibn Sina.

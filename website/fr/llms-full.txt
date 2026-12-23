@@ -76,13 +76,13 @@ Quelqu'un pourrait cependant dire : « Peut-être que l'univers n'a ni commencem
 
 À première vue, cela peut sembler tout à fait plausible. Mais un examen plus attentif montre que ce n'est pas compatible avec ce que nous savons de la science et de la logique.
 
-### Premier point : l'énergie totale de l'univers est finie
+### Premier point : l'énergie utilisable de l'univers est limitée
 
-Le premier principe de la thermodynamique énonce que l'énergie, au sein d'un système isolé, ne peut être ni créée ni détruite. Elle ne peut que changer de forme. Cela signifie que la quantité totale d'énergie dans l'univers est restée la même depuis sa naissance.
+Le premier principe de la thermodynamique énonce que l'énergie, au sein d'un système isolé, ne peut être ni créée ni détruite. Elle ne peut que changer de forme. Si l'on considère l'univers comme un système fermé, aucune énergie nouvelle n'a pu y être ajoutée depuis sa naissance.
 
-Si l'univers n'avait pas eu de commencement, un temps infini se serait écoulé jusqu'à aujourd'hui. Pendant ce temps, l'énergie utilisable diminuerait constamment ; par exemple, la chaleur se répartit de manière toujours plus uniforme. Par conséquent, si l'univers existait éternellement, toute l'énergie serait épuisée depuis longtemps.
+Si l'univers n'avait pas eu de commencement, un temps infini se serait écoulé jusqu'à aujourd'hui. Pendant ce temps, l'énergie utilisable diminuerait constamment ; par exemple, la chaleur se répartit de manière toujours plus uniforme. Par conséquent, si l'univers existait éternellement, l'énergie utilisable serait épuisée depuis longtemps.
 
-En termes simples : imagine l'univers comme une horloge fonctionnant à piles. Le premier principe de la thermodynamique dit que les piles ne peuvent être ni rechargées ni remplacées. Elles ne peuvent que perdre de la puissance avec le temps, pendant que l'horloge tourne. Suppose que l'horloge ait toujours fonctionné. Alors les piles seraient vides aujourd'hui.
+En termes simples : imagine l'univers comme une horloge fonctionnant à piles. Les piles ne peuvent être ni rechargées ni remplacées. Elles ne peuvent que perdre de la puissance avec le temps, pendant que l'horloge tourne. Suppose que l'horloge ait toujours fonctionné. Alors les piles seraient vides aujourd'hui.
 
 Or, nous voyons encore des étoiles briller, des planètes tourner autour de leur soleil, des galaxies traverser l'univers. Cela signifie que l'univers est encore plein d'énergie utilisable. Cela prouve sans équivoque que l'univers ne peut pas exister de toute éternité. Il doit donc avoir un commencement et une cause.
 
@@ -251,7 +251,7 @@ Considérons seulement quelques-unes de ces conditions qui seraient survenues pa
 - La force électromagnétique devait être exactement juste. Plus forte ou plus faible, elle aurait également rendu la vie impossible.
 - La Terre devait se former à l'endroit parfait. Plus proche du Soleil, elle serait trop chaude ; plus éloignée, trop froide, ce qui rendrait la vie impossible.
 - L'inclinaison et l'orbite de la Terre devaient être exactement justes. L'inclinaison de la Terre de 23,5 degrés est la principale raison des saisons et est exactement celle qu'il faut pour que la vie puisse prospérer.
-- La Lune devait se former exactement à la bonne distance. Trop proche, les forces de marée auraient détruit la Terre.
+- La Lune devait se former exactement à la bonne distance. Si elle était beaucoup plus proche, les marées sur Terre seraient bien des fois plus fortes.
 - Le Soleil devait avoir la bonne taille pour permettre la vie sur Terre. Trop grand, il aurait eu une courte durée de vie et une émission d'énergie instable ; trop petit, il ne fournirait pas assez de lumière et de chaleur pour que la vie puisse se développer.
 - La teneur en oxygène de l'atmosphère devait être exactement équilibrée. Avec plus ou moins d'oxygène, la vie sur Terre telle que nous la connaissons n'aurait pas pu se développer.
 
@@ -295,7 +295,7 @@ Le Créateur ne peut pas être composé de plusieurs parties. Car s'il était co
 
 ### La cause première doit être toute-puissante
 
-Notre Terre tient environ 1,3 million de fois dans le Soleil. L'univers observable contient environ deux billions de galaxies. En moyenne, une galaxie compte environ un milliard d'étoiles. Cela fait au total environ deux mille milliards de milliards (2 × 1021) d'étoiles. Tout cela est né du néant. Cela exige une puissance inimaginable. La cause première doit donc être un Créateur tout-puissant, qui n'a pas seulement tout créé, mais qui maintient aussi tout en marche par des lois et un ordre parfaits.
+Notre Terre tient environ 1,3 million de fois dans le Soleil. L'univers observable contient environ deux billions de galaxies. Selon les estimations de l'ESA, l'univers compte environ 10²² à 10²⁴ étoiles. Tout cela est né du néant. Cela exige une puissance inimaginable. La cause première doit donc être un Créateur tout-puissant, qui n'a pas seulement tout créé, mais qui maintient aussi tout en marche par des lois et un ordre parfaits.
 
 ### La cause première doit avoir une volonté
 
@@ -455,9 +455,9 @@ Le Coran parle d'un univers en expansion (51:47), une découverte qu'Einstein lu
 
 Le Coran dit que le ciel et la Terre formaient autrefois une seule masse, qui fut séparée (21:30), comme le décrit la théorie du Big Bang, publiée seulement en 1927.
 
-Une autre révélation grandiose du Coran fut que le Soleil voyage de manière ordonnée à travers l'univers (36:38). Or, pour les gens de cette époque, le Soleil n'était rien d'autre qu'un corps céleste tournant autour de la Terre. Isaac Newton et René Descartes furent, au XVIIe siècle, les premiers à décrire théoriquement que le Soleil se déplace dans l'espace.
+Une autre révélation grandiose du Coran fut que le Soleil voyage de manière ordonnée à travers l'univers (36:38). Or, pour les gens de cette époque, le Soleil n'était rien d'autre qu'un corps céleste tournant autour de la Terre. Ce n'est qu'en 1783 que William Herschel démontra que le Soleil se déplace dans l'espace.
 
-Le Coran mentionna également la fonction protectrice du ciel (21:32), alors que la fonction protectrice de notre atmosphère ne fut découverte qu'au XXe siècle.
+Le Coran mentionna également la fonction protectrice du ciel (21:32), alors que la fonction protectrice de notre atmosphère ne fut comprise scientifiquement qu'à l'époque moderne.
 
 Il compare les montagnes à des piquets s'enfonçant profondément dans la terre (78:7), un fait géologique qui ne fut découvert que lors de la « Grande Étude Trigonométrique de l'Inde » (Great Trigonometrical Survey of India) au XIXe siècle.
 
@@ -465,11 +465,11 @@ Il décrit même des vagues marines internes, qui se déplacent sous la surface 
 
 Plus de 1000 ans avant l'existence des neurosciences modernes, le Coran indiqua précisément que le front est le siège du mensonge (96:15-16), une région que la science appelle aujourd'hui le cortex préfrontal.
 
-Il indiqua aussi que la douleur dépend de la peau (4:56), bien avant que les médecins ne découvrent les récepteurs de la douleur, qui se trouvent à 90 % dans la peau.
+Il indiqua aussi que la douleur dépend de la peau (4:56), bien avant que les médecins ne découvrent les récepteurs de la douleur dans la peau.
 
 Il donna l'exemple du moustique femelle et de « ce qui est sur lui » (2:26), plus de 1300 ans avant que les microscopes modernes ne permettent de découvrir le minuscule ectoparasite Culicoides (Trithicoides) anophelis sur le dos des moustiques.
 
-Et il y a plus de 1400 ans, le Coran décrit que l'abeille à miel est femelle et porte le miel dans son estomac, des détails totalement inconnus. Aristote se trompa sur le sexe des abeilles, et ce n'est qu'en 1670 que Jan Swammerdam prouva que les ouvrières sont effectivement des femelles (16:68-69).
+Et il y a plus de 1400 ans, le Coran décrit que l'abeille à miel est femelle et porte le miel dans son estomac, des détails totalement inconnus. Aristote se trompa sur le sexe des abeilles, et ce n'est qu'en 1668 que Jan Swammerdam montra que le prétendu roi des abeilles est en réalité une reine (16:68-69).
 
 Mais ce n'est pas tout. Le Coran parle de plusieurs estomacs chez l'abeille. Des siècles plus tard, la biologie confirme que les abeilles en possèdent deux : un pour la digestion et un comme réservoir à miel.
 
@@ -511,7 +511,7 @@ Selon le Coran, Dieu a envoyé, à différentes époques, des prophètes à des 
 
 C'est précisément à cette époque que les femmes reçurent le droit à la propriété, à l'héritage, à l'éducation et au commerce. Nul ne pouvait désormais prendre de leur fortune sans leur consentement ni leur faire la moindre injustice. Les orphelins et leurs biens furent placés sous protection. Les pauvres et les esclaves reçurent des droits ; nul n'était plus considéré comme supérieur à un autre, si ce n'est par la foi, les bonnes actions, la taqwa (piété, conscience de Dieu), ainsi que par l'obéissance aux commandements de Dieu et l'éloignement de Ses interdits.
 
-Ce que l'islam proclama au VIIe siècle comme droit divin, les hommes en Occident ne purent l'arracher qu'au XXe siècle, au prix de protestations, de révolutions et de mouvements pour les droits civiques. En guise de contraste : en 1958 fut fermé le dernier « zoo humain » d'Europe, où des personnes venues d'Afrique étaient exhibées comme des animaux. Et en Allemagne, jusque dans les années 1970, le mari pouvait disposer de la fortune de sa femme sans son consentement.
+Ce que l'islam proclama au VIIe siècle comme droit divin, les hommes en Occident ne purent l'arracher qu'au XXe siècle, au prix de protestations, de révolutions et de mouvements pour les droits civiques. En guise de contraste : en 1958 fut fermé le dernier « zoo humain » d'Europe, où des personnes venues d'Afrique étaient exhibées comme des animaux. Et en Allemagne, jusqu'en 1977, une femme mariée ne pouvait exercer une profession que si cela était compatible avec ses devoirs dans le mariage et la famille.
 
 Au VIIe siècle, en revanche, Bilal ibn Rabah, un esclave abyssin, reçut la position honorable de premier muezzin (celui qui appelle à la prière), symbole que la dignité et le rang ne dépendent ni de l'origine, ni de la couleur de peau, ni de la condition sociale. D'une culture du désert majoritairement analphabète naquit en peu de temps une civilisation qui fut pendant des siècles pionnière dans les sciences. Elle posa des fondements qui marquent le monde jusqu'à aujourd'hui :
 
@@ -519,7 +519,7 @@ Al-Khwarizmi (780–850) développa l'algèbre ; Ibn al-Haytham (965–1040) ré
 
 Cet âge d'or ne prit pas fin à cause de la foi, ni d'un combat entre religion et science comme celui que mena l'Église au Moyen Âge, mais en raison de divers facteurs : des souverains musulmans qui s'éloignèrent des principes de la foi, des luttes de pouvoir, une richesse excessive, ainsi que des guerres et des invasions dévastatrices.
 
-En 1258, Bagdad tomba aux mains des Mongols. La célèbre Maison de la Sagesse, la plus grande bibliothèque du monde d'alors, fut également détruite. Tandis que les meilleures bibliothèques d'Europe de l'époque possédaient à peine plus de quelques dizaines de livres, cette seule collection comptait environ 400 000 ouvrages de médecine, de mathématiques et de théologie. Les écrits innombrables furent jetés dans le Tigre, qui devint noir d'encre. Avec cette destruction, le monde perdit l'un de ses plus grands centres de savoir.
+En 1258, Bagdad tomba aux mains des Mongols. La célèbre Maison de la Sagesse, la plus grande bibliothèque du monde d'alors, fut également détruite. Cette collection comptait un nombre d'ouvrages de médecine, de mathématiques et de théologie extraordinaire pour l'époque. Les écrits innombrables furent jetés dans le Tigre, qui devint noir d'encre. Avec cette destruction, le monde perdit l'un de ses plus grands centres de savoir.
 
 En Espagne, la Reconquista mit fin en 1492 à près de 800 ans de règne musulman, qui avait fait de l'Andalousie un centre de la science et de l'architecture. Au cours des siècles suivants, le colonialisme, l'impérialisme et des interventions militaires répétées, par exemple en Irak, en Somalie, en Afghanistan, en Libye, au Yémen et en Syrie, entraînèrent une déstabilisation politique et économique dans de vastes parties du monde islamique, dont les conséquences se font sentir jusqu'à aujourd'hui. Cela ouvrit la voie à des régimes autoritaires qui représentaient moins les principes islamiques que leurs propres intérêts de pouvoir et ceux d'autres pays.
 

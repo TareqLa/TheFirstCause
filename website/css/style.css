@@ -1626,6 +1626,15 @@ footer .footer-legal a:hover { color: var(--gold); opacity: 1; }
   text-decoration: none;
   border-bottom: 1px dotted rgba(212, 175, 95, 0.45);
 }
+/* Source links on a few words of the text: same colour as the text, only underlined */
+.prose a.source-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--gold-soft);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+.prose a.source-link:hover { color: var(--gold); }
 .prose a.quran-ref:hover,
 .verse-ref a:hover { border-bottom-style: solid; }
 

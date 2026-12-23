@@ -76,13 +76,13 @@ Qualcuno potrebbe però dire: “Forse l'universo non ha né inizio né fine. Fo
 
 A prima vista questo può sembrare del tutto plausibile. Ma un esame più attento mostra che non è compatibile con ciò che sappiamo dalla scienza e dalla logica.
 
-### Primo punto: l'energia totale dell'universo è finita
+### Primo punto: l'energia utilizzabile dell'universo è limitata
 
-Il primo principio della termodinamica afferma che l'energia, all'interno di un sistema isolato, non può essere né creata né distrutta. Può soltanto cambiare forma. Ciò significa che la quantità totale di energia nell'universo è rimasta sempre la stessa dalla sua nascita.
+Il primo principio della termodinamica afferma che l'energia, all'interno di un sistema isolato, non può essere né creata né distrutta. Può soltanto cambiare forma. Se si considera l'universo come un sistema chiuso, dalla sua nascita non si è più potuta aggiungere nuova energia.
 
-Se l'universo non avesse avuto un inizio, fino a oggi sarebbe trascorso un tempo infinito. In questo tempo l'energia utilizzabile diminuirebbe costantemente; per esempio, il calore si distribuisce in modo sempre più uniforme. Perciò, se l'universo esistesse eternamente, tutta l'energia si sarebbe esaurita da tempo.
+Se l'universo non avesse avuto un inizio, fino a oggi sarebbe trascorso un tempo infinito. In questo tempo l'energia utilizzabile diminuirebbe costantemente; per esempio, il calore si distribuisce in modo sempre più uniforme. Perciò, se l'universo esistesse eternamente, l'energia utilizzabile si sarebbe esaurita da tempo.
 
-In parole semplici: immagina l'universo come un orologio alimentato a batterie. Il primo principio della termodinamica dice che le batterie non possono essere ricaricate né sostituite. Possono solo perdere potenza col tempo, mentre l'orologio funziona. Supponiamo che l'orologio abbia sempre funzionato. Allora oggi le batterie sarebbero scariche.
+In parole semplici: immagina l'universo come un orologio alimentato a batterie. Le batterie non possono essere ricaricate né sostituite. Possono solo perdere potenza col tempo, mentre l'orologio funziona. Supponiamo che l'orologio abbia sempre funzionato. Allora oggi le batterie sarebbero scariche.
 
 Eppure vediamo ancora stelle brillare, pianeti orbitare intorno ai loro soli, galassie attraversare l'universo. Ciò significa che l'universo è ancora pieno di energia utilizzabile. Questo prova inequivocabilmente che l'universo non può esistere dall'eternità. Deve quindi avere un inizio e una causa.
 
@@ -251,7 +251,7 @@ Consideriamo solo alcune di queste condizioni che si sarebbero verificate per ca
 - La forza elettromagnetica doveva essere esattamente giusta. Più forte o più debole, avrebbe reso anch'essa impossibile la vita.
 - La Terra doveva formarsi nel luogo perfetto. Più vicina al Sole sarebbe troppo calda; più lontana, troppo fredda, il che renderebbe impossibile la vita.
 - L'inclinazione e l'orbita della Terra dovevano essere esattamente giuste. L'inclinazione della Terra di 23,5 gradi è la ragione principale delle stagioni ed è esattamente quella giusta perché la vita possa prosperare.
-- La Luna doveva formarsi esattamente alla distanza giusta. Troppo vicina, le forze di marea avrebbero distrutto la Terra.
+- La Luna doveva formarsi esattamente alla distanza giusta. Se fosse molto più vicina, le maree sulla Terra sarebbero molte volte più forti.
 - Il Sole doveva avere la dimensione giusta per rendere possibile la vita sulla Terra. Troppo grande, avrebbe avuto una vita breve e un'emissione di energia instabile; troppo piccolo, non fornirebbe abbastanza luce e calore perché la vita possa svilupparsi.
 - Il contenuto di ossigeno nell'atmosfera doveva essere esattamente equilibrato. Con più o meno ossigeno, la vita sulla Terra come la conosciamo non avrebbe potuto svilupparsi.
 
@@ -295,7 +295,7 @@ Il Creatore non può essere composto di più parti. Perché se fosse composto di
 
 ### La causa prima deve essere onnipotente
 
-La nostra Terra entra circa 1,3 milioni di volte nel Sole. L'universo osservabile contiene circa duemila miliardi di galassie. In media una galassia ha circa un miliardo di stelle. Ciò fa in totale circa due triliardi (2 × 1021) di stelle. Tutto questo è nato dal nulla. Ciò richiede una potenza inimmaginabile. Perciò la causa prima deve essere un Creatore onnipotente, che non solo ha creato tutto, ma che mantiene anche tutto in funzione mediante leggi e ordine perfetti.
+La nostra Terra entra circa 1,3 milioni di volte nel Sole. L'universo osservabile contiene circa duemila miliardi di galassie. Secondo le stime dell'ESA, nell'universo ci sono circa da 10²² a 10²⁴ stelle. Tutto questo è nato dal nulla. Ciò richiede una potenza inimmaginabile. Perciò la causa prima deve essere un Creatore onnipotente, che non solo ha creato tutto, ma che mantiene anche tutto in funzione mediante leggi e ordine perfetti.
 
 ### La causa prima deve avere una volontà
 
@@ -455,9 +455,9 @@ Il Corano parla di un universo che si espande (51:47), una scoperta che perfino 
 
 Il Corano dice che il cielo e la Terra erano un tempo un'unica massa, che fu separata (21:30), come descrive la teoria del Big Bang, pubblicata solo nel 1927.
 
-Un'altra grandiosa rivelazione del Corano fu che il Sole viaggia in modo mirato attraverso l'universo (36:38). Eppure, per le persone di quel tempo, il Sole non era altro che un corpo celeste che girava intorno alla Terra. Isaac Newton e René Descartes furono, nel XVII secolo, i primi a descrivere teoricamente che il Sole si muove nello spazio.
+Un'altra grandiosa rivelazione del Corano fu che il Sole viaggia in modo mirato attraverso l'universo (36:38). Eppure, per le persone di quel tempo, il Sole non era altro che un corpo celeste che girava intorno alla Terra. Solo nel 1783 William Herschel dimostrò che il Sole si muove nello spazio.
 
-Il Corano menzionò anche la funzione protettiva del cielo (21:32), mentre la funzione protettiva della nostra atmosfera fu scoperta solo nel XX secolo.
+Il Corano menzionò anche la funzione protettiva del cielo (21:32), mentre la funzione protettiva della nostra atmosfera fu compresa scientificamente solo nell'età moderna.
 
 Paragona le montagne a pali che si spingono in profondità nella terra (78:7), un fatto geologico scoperto solo durante la “Grande Rilevazione Trigonometrica dell'India” (Great Trigonometrical Survey of India) nel XIX secolo.
 
@@ -465,11 +465,11 @@ Descrive perfino onde marine interne, che si muovono sotto la superficie (24:40)
 
 Oltre 1000 anni prima che esistesse la moderna ricerca sul cervello, il Corano indicò con precisione che la fronte è il luogo della menzogna (96:15-16), un'area che la scienza oggi chiama corteccia prefrontale.
 
-Indicò anche che il dolore dipende dalla pelle (4:56), molto prima che i medici scoprissero i recettori del dolore, che si trovano per il 90% nella pelle.
+Indicò anche che il dolore dipende dalla pelle (4:56), molto prima che i medici scoprissero i recettori del dolore nella pelle.
 
 Portò l'esempio della zanzara femmina e di “ciò che le sta sopra” (2:26), oltre 1300 anni prima che con i microscopi moderni venisse scoperto il minuscolo ectoparassita Culicoides (Trithicoides) anophelis sul dorso delle zanzare.
 
-E oltre 1400 anni fa il Corano descrive che l'ape del miele è femmina e porta il miele nel suo stomaco, dettagli del tutto sconosciuti. Aristotele si sbagliò sul sesso delle api, e solo nel 1670 Jan Swammerdam dimostrò che le operaie sono effettivamente femmine (16:68-69).
+E oltre 1400 anni fa il Corano descrive che l'ape del miele è femmina e porta il miele nel suo stomaco, dettagli del tutto sconosciuti. Aristotele si sbagliò sul sesso delle api, e solo nel 1668 Jan Swammerdam mostrò che il presunto re delle api è in realtà una regina (16:68-69).
 
 Ma non è tutto. Il Corano parla di più stomaci dell'ape. Secoli dopo, la biologia conferma che le api ne possiedono due: uno per la digestione e uno come serbatoio per il miele.
 
@@ -511,7 +511,7 @@ Secondo il Corano, Dio ha inviato in tempi diversi profeti a popoli determinati,
 
 Proprio in quell'epoca le donne ricevettero il diritto alla proprietà, all'eredità, all'istruzione e al commercio. Nessuno poteva più prendere dal loro patrimonio senza il loro consenso né far loro alcun torto. Gli orfani e i loro beni furono posti sotto protezione. Poveri e schiavi ricevettero diritti; nessuno era più considerato superiore a un altro, se non per la fede, le buone azioni, la taqwa (pietà, consapevolezza di Dio), nonché per l'osservanza dei comandamenti di Dio e l'astensione dai Suoi divieti.
 
-Ciò che l'Islam proclamò nel VII secolo come diritto divino, gli uomini in Occidente poterono conquistarlo a fatica solo nel XX secolo, attraverso proteste, rivoluzioni e movimenti per i diritti civili. Come contrasto: nel 1958 fu chiuso l'ultimo cosiddetto «zoo umano» d'Europa, in cui persone provenienti dall'Africa venivano esposte come animali. E in Germania, fino agli anni Settanta, il marito poteva disporre del patrimonio della moglie senza il suo consenso.
+Ciò che l'Islam proclamò nel VII secolo come diritto divino, gli uomini in Occidente poterono conquistarlo a fatica solo nel XX secolo, attraverso proteste, rivoluzioni e movimenti per i diritti civili. Come contrasto: nel 1958 fu chiuso l'ultimo cosiddetto «zoo umano» d'Europa, in cui persone provenienti dall'Africa venivano esposte come animali. E in Germania, fino al 1977, una donna sposata poteva esercitare una professione solo se ciò era compatibile con i suoi doveri nel matrimonio e nella famiglia.
 
 Nel VII secolo, invece, Bilal ibn Rabah, uno schiavo abissino, ricevette l'onorevole posizione di primo muezzin (colui che chiama alla preghiera), simbolo del fatto che la dignità e il rango non dipendono da origine, colore della pelle o condizione sociale. Da una cultura del deserto in gran parte analfabeta crebbe in breve tempo una civiltà che per secoli fu pioniera nelle scienze. Essa pose fondamenta che plasmano il mondo fino a oggi:
 
@@ -519,7 +519,7 @@ Al-Khwarizmi (780–850) sviluppò l'algebra; Ibn al-Haytham (965–1040) rivolu
 
 Questa età dell'oro non finì a causa della fede, né per una lotta tra religione e scienza come quella condotta dalla Chiesa nel Medioevo, ma per diversi fattori, come governanti musulmani che si allontanarono dai principi della fede, lotte di potere, ricchezza smodata, nonché guerre e invasioni devastanti.
 
-Nell'anno 1258 Baghdad cadde vittima dei Mongoli. In quell'occasione fu distrutta anche la famosa Casa della Sapienza, la più grande biblioteca del mondo di allora. Mentre le migliori biblioteche d'Europa di quel tempo possedevano a malapena più di qualche dozzina di libri, questa sola collezione comprendeva circa 400.000 opere di medicina, matematica e teologia. Gli innumerevoli scritti furono gettati nel Tigri, che si tinse di nero per l'inchiostro. Con questa distruzione il mondo perse uno dei suoi più grandi centri del sapere.
+Nell'anno 1258 Baghdad cadde vittima dei Mongoli. In quell'occasione fu distrutta anche la famosa Casa della Sapienza, la più grande biblioteca del mondo di allora. Questa collezione comprendeva un numero di opere di medicina, matematica e teologia straordinario per l'epoca. Gli innumerevoli scritti furono gettati nel Tigri, che si tinse di nero per l'inchiostro. Con questa distruzione il mondo perse uno dei suoi più grandi centri del sapere.
 
 In Spagna, nel 1492, con la Reconquista si concluse un dominio musulmano durato quasi 800 anni, che aveva fatto dell'Andalusia un centro di scienza e architettura. Nei secoli successivi, colonialismo, imperialismo e ripetuti interventi militari, per esempio in Iraq, Somalia, Afghanistan, Libia, Yemen e Siria, portarono a una destabilizzazione politica ed economica in ampie parti del mondo islamico, le cui conseguenze giungono fino al presente. Ciò spianò la strada a regimi autoritari che rappresentavano meno i principi islamici che i propri interessi di potere e quelli di altri paesi.
 

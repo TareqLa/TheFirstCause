@@ -12,6 +12,8 @@ only repeats the question pages), Impressum, Datenschutz and 404.
 
 The rules for what counts as a passage (SKIP, INLINE, is_block) must stay the
 same as in website/js/search.js, which finds the passages again in the page.
+<sup> digits become superscript characters (10²², not 1022); search.js treats
+them as normal digits when it compares.
 
 Run this after EVERY text change, then raise the "?v=..." number of search.js
 in the HTML files, otherwise returning visitors keep the old index.
@@ -55,6 +57,8 @@ SKIP_TAGS = {"button", "script", "svg", "nav", "footer"}
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
         "meta", "source", "track", "wbr", "path", "circle", "rect", "line"}
 
+SUPERSCRIPT = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
+
 
 class Node:
     def __init__(self, tag, attrs, parent):
@@ -63,7 +67,8 @@ class Node:
         self.classes = set((self.attrs.get("class") or "").split())
 
     def text(self):
-        return "".join(c if isinstance(c, str) else c.text() for c in self.children)
+        s = "".join(c if isinstance(c, str) else c.text() for c in self.children)
+        return s.translate(SUPERSCRIPT) if self.tag == "sup" else s
 
     def walk(self):
         for c in self.children:
@@ -164,7 +169,9 @@ def main():
             title, blocks = read_page(path)
             if not title or not blocks:
                 sys.exit(f"{path}: no title or no text found")
-            pages.append([path.relative_to(WEB).as_posix(), label, 1 if m else 0, title, blocks])
+            # Homepages are linked by folder ("" or "en/"), never as index.html
+            url = re.sub(r"index\.html$", "", path.relative_to(WEB).as_posix())
+            pages.append([url, label, 1 if m else 0, title, blocks])
         body = ",\n".join(json.dumps(p, ensure_ascii=False, separators=(",", ":")) for p in pages)
         js = f'/* Built by tools/build-search-index.py, do not edit */\nfirstCauseSearch("{lang}",[\n{body}\n]);\n'
         (out / f"{lang}.js").write_text(js, encoding="utf-8", newline="\n")

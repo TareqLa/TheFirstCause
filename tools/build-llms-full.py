@@ -17,7 +17,8 @@ scripts and SVGs.
 
 The text itself is never edited. HTML entities are decoded and runs of
 whitespace (including non-breaking spaces) are collapsed to one space;
-nothing else changes. Inline emphasis (<em>, <strong>) is dropped, because
+nothing else changes, except that <sup> digits become superscript characters
+(10<sup>22</sup> -> 10²², not 1022). Inline emphasis (<em>, <strong>) is dropped, because
 Markdown markers inside the text would no longer match the page verbatim.
 
 After writing, the script checks both directions and exits non-zero on any
@@ -68,6 +69,7 @@ SKIP_TAGS = {"script", "style", "svg", "noscript", "template", "button",
 SKIP_CLASSES = {"ornament", "arg-num", "station-fragen", "next-chapter"}
 
 WS = re.compile(r"\s+")
+SUPERSCRIPT = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
 
 
 def norm(text: str) -> str:
@@ -112,7 +114,8 @@ class Node:
             elif c.tag == "br":
                 out.append(" ")
             elif not is_skipped(c):
-                out.append(c.text())
+                t = c.text()
+                out.append(t.translate(SUPERSCRIPT) if c.tag == "sup" else t)
         return "".join(out)
 
 

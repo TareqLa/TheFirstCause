@@ -42,6 +42,8 @@
     tr: /(larin|lerin|lari|leri|lar|ler|i|u)$/, hi: /[\u093e-\u094c\u0902\u0901]+$/
   };
   var SPECIAL = { "ß": "ss", "æ": "ae", "ø": "o", "ı": "i", "œ": "oe", "ʼ": "’", "'": "’", "‘": "’" };
+  /* 10²² in the index is 10<sup>22</sup> in the page: compare both as plain digits */
+  "⁰¹²³⁴⁵⁶⁷⁸⁹".split("").forEach(function (c, i) { SPECIAL[c] = String(i); });
 
   /* Fold case + accents, and remember where each folded character came from */
   function fold(s) {
@@ -67,7 +69,7 @@
 
   /* Query -> groups; every group holds the words that count as a match for it */
   function parse(q, lang) {
-    var t = f(q).replace(/[^\p{L}\p{M}\p{N}’ ]/gu, " ").replace(/\s+/g, " ").trim();
+    var t = f(q.replace(/\^/g, "")).replace(/[^\p{L}\p{M}\p{N}’ ]/gu, " ").replace(/\s+/g, " ").trim();
     if (!t) return null;
     var ideas = (IDEAS[lang] || []).map(function (g) {
       return g.map(function (w) { var star = /\*$/.test(w); return { w: f(w.replace("*", "")), star: star }; });
