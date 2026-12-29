@@ -21,8 +21,10 @@ import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "website")
 BASE = "https://whygodexists.org/"
-LANGS = ["de", "en", "es", "pt", "fr", "it", "hi", "da", "sv", "tr"]
-CH_RE = re.compile(r"^(?:kapitel|chapter|capitulo|capitolo|chapitre|adhyay|bolum)-([1-6])\.html$")
+LANGS = ["de", "en", "es", "pt", "fr", "it", "hi", "da", "sv", "tr", "zh"]
+# Language tag written into the pages where it differs from the folder name
+TAGS = {"zh": "zh-Hans"}
+CH_RE = re.compile(r"^(?:kapitel|chapter|capitulo|capitolo|chapitre|adhyay|bolum|zhang)-([1-6])\.html$")
 SKIP = {"404.html", "impressum.html", "datenschutz.html"}  # error page + noindex legal pages
 AUTHOR_ID = BASE + "#author"
 AUTHOR = {"@type": "Person", "@id": AUTHOR_ID, "name": "Tarek Lafi"}
@@ -61,6 +63,13 @@ def text(s):
 def first(pattern, s, default=""):
     m = re.search(pattern, s, re.S)
     return html.unescape(m.group(1)).strip() if m else default
+
+
+def word_count(s):
+    """Words between spaces; Chinese has none, so each character counts as one."""
+    cjk = re.compile(r"[\u3400-\u9fff]")
+    n = len(cjk.findall(s))
+    return n + len(re.findall(r"[\w.,%-]+", cjk.sub(" ", s))) if n else len(s.split())
 
 
 def lang_dir(lang):
@@ -182,7 +191,7 @@ def main():
 
         webpage = {
             "@type": "CollectionPage" if kind in ("hub", "resources") else "WebPage",
-            "@id": page_id, "url": url, "name": title, "inLanguage": lang,
+            "@id": page_id, "url": url, "name": title, "inLanguage": TAGS.get(lang, lang),
             "isPartOf": {"@id": website_id},
         }
         if desc:
@@ -197,7 +206,7 @@ def main():
 
         website = {
             "@type": "WebSite", "@id": website_id, "url": S["root"], "name": S["brand"],
-            "inLanguage": lang, "publisher": {"@id": AUTHOR_ID},
+            "inLanguage": TAGS.get(lang, lang), "publisher": {"@id": AUTHOR_ID},
             # The same site under its names in the other languages and its domain.
             "alternateName": [site[l]["brand"] for l in LANGS if l != lang] + ["whygodexists.org"],
         }
@@ -206,7 +215,7 @@ def main():
 
         def journey_node(full):
             node = {"@type": "CreativeWork", "@id": journey_id, "name": S["journey_name"],
-                    "url": S["root"], "inLanguage": lang, "author": {"@id": AUTHOR_ID}}
+                    "url": S["root"], "inLanguage": TAGS.get(lang, lang), "author": {"@id": AUTHOR_ID}}
             if full:
                 if S["journey_about"]:
                     node["about"] = S["journey_about"]
@@ -232,10 +241,10 @@ def main():
             body = first(r'<div class="prose">(.*?)</main>', s)
             article = {
                 "@type": "Article", "@id": url + "#article", "headline": h1[:110], "url": url,
-                "mainEntityOfPage": {"@id": page_id}, "inLanguage": lang,
+                "mainEntityOfPage": {"@id": page_id}, "inLanguage": TAGS.get(lang, lang),
                 "author": {"@id": AUTHOR_ID}, "publisher": {"@id": AUTHOR_ID},
                 "isPartOf": {"@id": journey_id}, "position": n,
-                "wordCount": len(text(body).split()),
+                "wordCount": word_count(text(body)),
             }
             article["about"] = [{"@type": "Thing", "name": n, "sameAs": W + w} for n, w in STATION_TOPICS[n]]
             if desc:

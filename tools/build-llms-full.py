@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Build llms-full.txt files: the six stations of the journey as plain Markdown.
 
-For each of the 10 languages this reads the six station (chapter) pages in
+For each of the 11 languages this reads the six station (chapter) pages in
 order and writes their reading text, unchanged, into one Markdown file:
 
     website/llms-full.txt          German original
-    website/<lang>/llms-full.txt   the other nine languages
+    website/<lang>/llms-full.txt   the other ten languages
 
 What is copied, per station page:
   - the hero <h1> (station title) and the eyebrow line above it,
@@ -58,6 +58,7 @@ LANGS = [
     ("da", "da", "kapitel", "Danish", "Dansk"),
     ("tr", "tr", "bolum", "Turkish", "Türkçe"),
     ("sv", "sv", "kapitel", "Swedish", "Svenska"),
+    ("zh-Hans", "zh", "zhang", "Chinese (Simplified)", "简体中文"),
 ]
 
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
@@ -317,7 +318,7 @@ def build_file(code, folder, stem, en_name, native) -> tuple[str, list]:
         "- This is an unchanged copy of the reading text of the six station pages of the "
         "website. Navigation, buttons and links to question pages are left out.",
         f"- {original}",
-        "- Overview of all pages in all 10 languages: " + BASE_URL + "llms.txt",
+        "- Overview of all pages in all 11 languages: " + BASE_URL + "llms.txt",
         "",
         "Stations:",
         "",

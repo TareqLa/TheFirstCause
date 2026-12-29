@@ -172,7 +172,7 @@ async function main() {
       });
       // Make sure the site's own fonts were used (Tiro for Hindi)
       const fam = p.lang === "hi" ? "Tiro Devanagari Hindi" : "Cormorant Garamond";
-      const fontOk = await c.send("Runtime.evaluate", {
+      const fontOk = p.lang === "zh" ? { result: { value: true } } /* system fonts, see template.html */ : await c.send("Runtime.evaluate", {
         expression: `document.fonts.check('600 60px "${fam}"', ${JSON.stringify(p.title)}) &&
           [...document.fonts].some(f => f.family.replace(/"/g,'') === ${JSON.stringify(fam)} && f.status === 'loaded')`,
         returnByValue: true,

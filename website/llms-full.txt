@@ -7,7 +7,7 @@ Notes:
 - Language: German — Deutsch (`de`).
 - This is an unchanged copy of the reading text of the six station pages of the website. Navigation, buttons and links to question pages are left out.
 - This is the German original.
-- Overview of all pages in all 10 languages: https://whygodexists.org/llms.txt
+- Overview of all pages in all 11 languages: https://whygodexists.org/llms.txt
 
 Stations:
 

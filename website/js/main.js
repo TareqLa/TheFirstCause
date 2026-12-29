@@ -145,10 +145,10 @@
   var CH_PREFIXES = {
     de: "kapitel-", en: "chapter-", es: "capitulo-",
     pt: "capitulo-", fr: "chapitre-", it: "capitolo-", hi: "adhyay-",
-    da: "kapitel-", tr: "bolum-", sv: "kapitel-"
+    da: "kapitel-", tr: "bolum-", sv: "kapitel-", zh: "zhang-"
   };
   var CH_PREFIX = CH_PREFIXES[lang] || CH_PREFIXES.de;
-  var CH_RE = /(?:kapitel|chapter|capitulo|capitolo|chapitre|adhyay|bolum)-(\d)/;
+  var CH_RE = /(?:kapitel|chapter|capitulo|capitolo|chapitre|adhyay|bolum|zhang)-(\d)/;
 
   var STR = {
     de: {
@@ -210,9 +210,17 @@
       resumeDone: "Du har fullbordat resan — besök station VI igen",
       resumeContinue: "Fortsätt din resa · Station ",
       pill: 'Fortsätt där du slutade <span class="arrow">↓</span>'
+    },
+    zh: {
+      completed: "✓ 已完成",
+      resumeDone: "你已完成旅程——重访第六站",
+      resumeContinue: "继续你的旅程 · 第{n}站",
+      pill: '从上次停下的地方继续阅读 <span class="arrow">↓</span>'
     }
   };
   var T = STR[lang] || STR.de;
+  /* Station number inside a sentence: "Station III", Chinese "第三站" */
+  function stationNo(n) { return lang === "zh" ? "〇一二三四五六".charAt(n) : ROMANS[n]; }
 
   /* Progress is tracked per language so the editions never cross-link. */
   var KEY_SUFFIX = lang === "de" ? "" : "." + lang;
@@ -273,7 +281,9 @@
       banner.hidden = false;
     } else if (pos && pos.c >= 1 && pos.c <= TOTAL_STATIONS) {
       banner.innerHTML = '<a class="resume-link" href="' + CH_PREFIX + pos.c + '.html">' +
-        '<span class="resume-mark">✦</span> ' + T.resumeContinue + ROMANS[pos.c] +
+        '<span class="resume-mark">✦</span> ' +
+        (T.resumeContinue.indexOf("{n}") < 0 ? T.resumeContinue + ROMANS[pos.c]
+          : T.resumeContinue.replace("{n}", stationNo(pos.c))) +
         ' <span class="arrow">→</span></a>';
       banner.hidden = false;
     }
@@ -290,17 +300,19 @@
     hi: "पड़ाव {n} / VI",
     da: "Station {n} af VI",
     tr: "Durak {n} / VI",
-    sv: "Station {n} av VI"
+    sv: "Station {n} av VI",
+    zh: "第{n}站 · 共六站"
   };
   var TOC_LABEL = {
     de: "In dieser Station", en: "In this station", es: "En esta estación",
     pt: "Nesta estação", fr: "Dans cette étape", it: "In questa tappa", hi: "इस पड़ाव में",
-    da: "I denne station", tr: "Bu durakta", sv: "I den här stationen"
+    da: "I denne station", tr: "Bu durakta", sv: "I den här stationen",
+    zh: "本站内容"
   };
   var CHIP_LABEL = {
     de: "Deine Reise", en: "Your journey", es: "Tu viaje",
     pt: "Sua viagem", fr: "Ton voyage", it: "Il tuo viaggio", hi: "आपकी यात्रा",
-    da: "Din rejse", tr: "Yolculuğun", sv: "Din resa"
+    da: "Din rejse", tr: "Yolculuğun", sv: "Din resa", zh: "你的旅程"
   };
   var CHIP_ARIA = {
     de: "{d} von 6 Stationen abgeschlossen — zur Übersicht",
@@ -312,14 +324,16 @@
     hi: "6 में से {d} पड़ाव पूर्ण — अवलोकन पर जाएँ",
     da: "{d} af 6 stationer gennemført — tilbage til oversigten",
     tr: "6 duraktan {d} tanesi tamamlandı — genel bakışa dön",
-    sv: "{d} av 6 stationer avklarade — tillbaka till översikten"
+    sv: "{d} av 6 stationer avklarade — tillbaka till översikten",
+    zh: "六站中已完成{d}站——返回总览"
   };
 
   var READ_TIME = {
     de: "<b>{m} Min.</b> Lesezeit", en: "<b>{m} min</b> read", es: "<b>{m} min</b> de lectura",
     pt: "<b>{m} min</b> de leitura", fr: "<b>{m} min</b> de lecture", it: "<b>{m} min</b> di lettura",
     hi: "पढ़ने का समय: <b>{m} मिनट</b>", da: "<b>{m} min.</b> læsetid",
-    tr: "<b>{m} dk.</b> okuma süresi", sv: "<b>{m} min</b> lästid"
+    tr: "<b>{m} dk.</b> okuma süresi", sv: "<b>{m} min</b> lästid",
+    zh: "阅读时间约<b>{m}分钟</b>"
   };
 
   /* Chapter meta line: "9 Min. Lesezeit · Station III von VI".
@@ -339,7 +353,7 @@
       mDot.textContent = "·";
       var mStation = document.createElement("span");
       mStation.className = "meta-part meta-station";
-      mStation.textContent = (STATION_LABEL[lang] || STATION_LABEL.de).replace("{n}", ROMANS[chapter]);
+      mStation.textContent = (STATION_LABEL[lang] || STATION_LABEL.de).replace("{n}", stationNo(chapter));
       meta.textContent = "";
       meta.appendChild(mTime);
       meta.appendChild(mDot);
@@ -419,6 +433,10 @@
     sv: {
       label: 'Om var du börjar',
       html: 'Du börjar vid station V. Varför det måste finnas en Skapare visar <a href="./#exempel">de fem exemplen</a> (ca 5 min) och <a href="kapitel-1.html">stationerna I–IV</a> (ca 23 min). Men du kan också läsa vidare direkt här.'
+    },
+    zh: {
+      label: '关于起点的说明',
+      html: '你从第五站开始。为什么必定有一位造物主，<a href="./#lizi">五个例子</a>（约5分钟）和<a href="zhang-1.html">第一站至第四站</a>（约24分钟）会告诉你。不过，你也可以直接从这里继续读下去。'
     }
   };
   if (chapter === 5 && ARRIVAL[lang]) {
@@ -578,7 +596,10 @@
           min: "{m} dk.", done: "okundu", home: "Ana sayfa", language: "Dil · Language" },
     sv: { open: "Öppna menyn", close: "Stäng menyn",
           progress: "{d} av 6 stationer lästa", cont: "Fortsätt med station {n}",
-          min: "{m} min", done: "läst", home: "Startsida", language: "Språk · Language" }
+          min: "{m} min", done: "läst", home: "Startsida", language: "Språk · Language" },
+    zh: { open: "打开菜单", close: "关闭菜单",
+          progress: "六站中已读{d}站", cont: "继续第{n}站",
+          min: "{m}分钟", done: "已读", home: "首页", language: "语言 · Language" }
   };
   var ML = MENU_LABELS[lang] || MENU_LABELS.de;
 
@@ -613,15 +634,19 @@
          "Mesaj", "Yeni başlangıç"],
     sv: ["Kan något uppstå ur ingenting?", "Kan universum ha orsakat sig självt?",
          "Kraft, slump — eller Skapare?", "Den Första Orsakens egenskaper",
-         "Budskapet", "Den nya början"]
+         "Budskapet", "Den nya början"],
+    zh: ["无中能生有吗？", "宇宙可能是它自己的原因吗？",
+         "力量、偶然——还是造物主？", "第一因的属性",
+         "讯息", "新的开始"]
   };
-  var STATION_MINUTES = [2, 6, 9, 6, 12, 13];
+  /* Chinese is counted in characters, so its times differ slightly */
+  var STATION_MINUTES = lang === "zh" ? [2, 6, 10, 6, 13, 14] : [2, 6, 9, 6, 12, 13];
 
   /* Each language in its own name (no flags) */
   var LANG_NAMES = {
     de: "Deutsch", en: "English", es: "Español", pt: "Português",
     fr: "Français", it: "Italiano", hi: "हिन्दी", da: "Dansk",
-    tr: "Türkçe", sv: "Svenska"
+    tr: "Türkçe", sv: "Svenska", zh: "简体中文"
   };
   var GLOBE_SVG = '<svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
     'stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/>' +
@@ -644,7 +669,7 @@
       return {
         code: code,
         href: a.getAttribute("href"),
-        name: LANG_NAMES[code] || a.textContent.trim(),
+        name: LANG_NAMES[code.slice(0, 2)] || a.textContent.trim(), /* zh-Hans -> zh */
         active: a.classList.contains("is-active")
       };
     });
@@ -798,7 +823,7 @@
         go.className = "mobile-menu-continue";
         go.href = stationLinks[nxt - 1].getAttribute("href");
         go.innerHTML = "<span></span><span aria-hidden=\"true\">→</span>";
-        go.firstChild.textContent = ML.cont.replace("{n}", ROMANS[nxt]);
+        go.firstChild.textContent = ML.cont.replace("{n}", stationNo(nxt));
         go.addEventListener("click", function () { closeMenu(); });
         progWrap.appendChild(go);
       }
@@ -866,7 +891,7 @@
     ddBtn.setAttribute("aria-controls", "langList");
     ddBtn.setAttribute("aria-label", ML.language + ": " + ddCur.name);
     ddBtn.innerHTML = GLOBE_SVG + '<span class="st-name">' + ddCur.name +
-      '</span><span class="st-code">' + ddCur.code.toUpperCase() +
+      '</span><span class="st-code">' + ddCur.code.slice(0, 2).toUpperCase() +
       '</span><span class="st-caret" aria-hidden="true">▾</span>';
     var ddList = document.createElement("ul");
     ddList.className = "st-langs";
@@ -933,7 +958,8 @@
     hi: "quran.com पर आयत {ref} पढ़ें",
     da: "Læs vers {ref} på quran.com",
     tr: "{ref}. ayeti quran.com’da oku",
-    sv: "Läs vers {ref} på quran.com"
+    sv: "Läs vers {ref} på quran.com",
+    zh: "在quran.com上阅读经文{ref}"
   };
   var refLabel = REF_LABEL[lang] || REF_LABEL.de;
 
@@ -960,7 +986,9 @@
 
   /* 2) Inline (surah:ayah) citations in chapter prose — text nodes only,
      so the book text in the HTML source is never edited. */
-  var REF_RE = /\((\d{1,3}:\d{1,3}(?:-\d{1,3})?)\)/g;
+  var REF_RE = lang === "zh" /* Chinese uses full-width brackets */
+    ? /[（(](\d{1,3}:\d{1,3}(?:-\d{1,3})?)[）)]/g
+    : /\((\d{1,3}:\d{1,3}(?:-\d{1,3})?)\)/g;
   document.querySelectorAll(".prose p, .prose li").forEach(function (p) {
     Array.prototype.slice.call(p.childNodes).forEach(function (node) {
       if (node.nodeType !== 3) return; /* text nodes only */
@@ -1039,12 +1067,15 @@
             group: "Sesli okuma kontrolleri" },
       sv: { listen: "Lyssna på den här stationen", playing: "Läser högt …", paused: "Pausad",
             play: "Spela upp", pauseA: "Pausa", resume: "Fortsätt", stop: "Sluta läsa högt",
-            group: "Styrning av uppläsning" }
+            group: "Styrning av uppläsning" },
+      zh: { listen: "收听本站", playing: "正在朗读……", paused: "已暂停",
+            play: "朗读", pauseA: "暂停", resume: "继续", stop: "停止朗读",
+            group: "朗读控制" }
     };
     var S = TTS[lang] || TTS.de;
     var BCP = {
       de: "de-DE", en: "en-US", es: "es-ES",
-      pt: "pt-BR", fr: "fr-FR", it: "it-IT", hi: "hi-IN", da: "da-DK", tr: "tr-TR", sv: "sv-SE"
+      pt: "pt-BR", fr: "fr-FR", it: "it-IT", hi: "hi-IN", da: "da-DK", tr: "tr-TR", sv: "sv-SE", zh: "zh-CN"
     };
 
     var ICON_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
@@ -1063,6 +1094,12 @@
         return v.lang && v.lang.toLowerCase().indexOf(lang) === 0;
       });
       if (!pool.length) return null;
+      if (lang === "zh") {
+        /* Simplified text: a mainland Mandarin voice first, Cantonese (Hong Kong) last */
+        var cn = pool.filter(function (v) { return /^zh[-_](cn|hans)/i.test(v.lang); });
+        if (!cn.length) cn = pool.filter(function (v) { return !/hk|yue/i.test(v.lang); });
+        if (cn.length) pool = cn;
+      }
       var best = null;
       pool.forEach(function (v) { if (!best && v.localService && v.default) best = v; });
       return best || pool[0];
@@ -1074,12 +1111,13 @@
     var POWER = {
       de: "hoch", en: "to the power of", es: "elevado a", pt: "elevado a", fr: "puissance",
       it: "alla", hi: "की घात", da: "opløftet til", tr: "üzeri", sv: "upphöjt till"
-    };
+    }; /* Chinese puts the number in the middle: 10的22次方 */
     function spoken(el) {
       if (!el.querySelector("sup")) return el.textContent;
       var copy = el.cloneNode(true);
       copy.querySelectorAll("sup").forEach(function (s) {
-        if (/^\d+$/.test(s.textContent)) s.textContent = " " + (POWER[lang] || POWER.de) + " " + s.textContent;
+        if (!/^\d+$/.test(s.textContent)) return;
+        s.textContent = lang === "zh" ? "的" + s.textContent + "次方" : " " + (POWER[lang] || POWER.de) + " " + s.textContent;
       });
       return copy.textContent;
     }
@@ -1087,6 +1125,7 @@
     /* Break a block into utterance-sized pieces (<=200 chars) so the reader
        stays smooth and dodges the Chrome long-utterance cut-off bug. */
     function chunk(s) {
+      if (lang === "zh") return chunkZh(s);
       var sentences = s.match(/[^.!?…]+[.!?…]+["'”’)\]]*\s*|[^.!?…]+$/g) || [s];
       var pieces = [];
       sentences.forEach(function (sent) {
@@ -1099,6 +1138,26 @@
           else buf = buf ? buf + " " + w : w;
         });
         if (buf) pieces.push(buf);
+      });
+      return pieces.length ? pieces : [s];
+    }
+
+    /* Chinese has its own full stops (。！？；) and no spaces between words.
+       A character takes about as long to say as three letters, so the pieces
+       are shorter; longer sentences are cut after a comma where possible. */
+    function chunkZh(s) {
+      var LIMIT = 70, pieces = [];
+      (s.match(/[^。！？；!?;…]*[。！？；!?;…]+["'”’」』》）)\]]*|[^。！？；!?;…]+$/g) || [s]).forEach(function (sent) {
+        sent = normalize(sent);
+        while (sent.length > LIMIT) {
+          var cut = 0, re = /[，、：,:]|——/g, m;
+          while ((m = re.exec(sent)) && m.index + m[0].length <= LIMIT) cut = m.index + m[0].length;
+          if (cut < 15) cut = LIMIT;
+          pieces.push(sent.slice(0, cut));
+          sent = normalize(sent.slice(cut));
+        }
+        if (/[\u3400-\u9fffA-Za-z0-9]/.test(sent)) pieces.push(sent);
+        else if (sent && pieces.length) pieces[pieces.length - 1] += sent;
       });
       return pieces.length ? pieces : [s];
     }

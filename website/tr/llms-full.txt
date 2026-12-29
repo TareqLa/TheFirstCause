@@ -7,7 +7,7 @@ Notes:
 - Language: Turkish — Türkçe (`tr`).
 - This is an unchanged copy of the reading text of the six station pages of the website. Navigation, buttons and links to question pages are left out.
 - The journey was originally written in German; this is an AI translation of it. German original: https://whygodexists.org/llms-full.txt
-- Overview of all pages in all 10 languages: https://whygodexists.org/llms.txt
+- Overview of all pages in all 11 languages: https://whygodexists.org/llms.txt
 
 Stations:
 

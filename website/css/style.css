@@ -2077,6 +2077,56 @@ html[lang="hi"] .ex-line.fact {
 }
 html[lang="hi"] .logic-chain li.lc-conclusion .lc-text { font-weight: 400; }
 
+/* ---------- Chinese (Simplified): the visitor's own system fonts ----------
+   Our fonts have no Chinese characters, and a Chinese web font is several
+   megabytes. So the Chinese pages use the fonts that phones and computers
+   already have. They come first in the list, because the Latin fonts would
+   otherwise draw the quotation marks “ ” too narrow. */
+html[lang|="zh"] {
+  --zh-sans: "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC", "Hiragino Sans GB";
+  --serif: "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "STSong", var(--zh-sans), serif;
+  --body: var(--zh-sans), sans-serif;
+  --sans: var(--zh-sans), "Inter", sans-serif;
+  line-break: strict;
+  text-autospace: normal; /* small gap between characters and digits, where supported */
+}
+html[lang|="zh"] body { font-weight: 400; }
+/* Slanted Chinese is hard to read */
+html[lang|="zh"] :is(em, i, cite, .hero-sub, .big-question, .verse-text, .shahada-text,
+                     .logic-chain li.lc-question .lc-text) { font-style: normal; }
+/* Characters fill the whole line height; "ch" widths are made for Latin letters */
+html[lang|="zh"] :is(h1, h2, h3, .ex-hook-q, .ex-line.q, .ex-line.no, .section-title,
+                     .big-question, .ex-bam .b, .home-path-top b, .ex-fork-card b) {
+  line-height: 1.4;
+  text-wrap: balance;
+}
+html[lang|="zh"] :is(.verse-text, .shahada-text) { text-wrap: balance; }
+html[lang|="zh"] :is(.chapter-hero h1, .section-title) { max-width: 18em; }
+html[lang|="zh"] .big-question { max-width: 24em; }
+/* Labels: less letter-spacing, slightly larger */
+html[lang|="zh"] :is(
+  .chapter-eyebrow, .chapter-meta, .chapter-toc summary, .verse-ref,
+  .kurzantwort strong, .faq-answer strong, .faq-group-label, .faq-group-go,
+  .faq-more a, .faq-time, .prose .verwandt .verwandt-tag, .analogy-tag,
+  .excerpt-tag, .fazit-tag, .q-note-tag, .next-eyebrow, .next-back, .btn, .btn-ghost,
+  .nav-label, .nav-link, .mobile-menu-link, .mobile-menu-kicker, .brand, .brand-text,
+  .footer-brand, .footer-nav, .footer-legal, .station-fragen h2,
+  .station-fragen-all, .section-kicker, .lc-tag, .station-eyebrow, .contact-label,
+  .station-go, .tts-label, .resume-link, .resume-pill, .resource-lang, .journey-chip,
+  .home-kicker, .home-path-go, .home-end-kicker, .ex-hook-label, .ex-sofar-label
+) {
+  letter-spacing: 0.08em;
+}
+html[lang|="zh"] :is(
+  .chapter-eyebrow, .chapter-meta, .chapter-toc summary, .faq-group-label, .faq-group-go,
+  .faq-more a, .faq-time, .verwandt-tag, .analogy-tag, .excerpt-tag, .fazit-tag, .q-note-tag,
+  .next-eyebrow, .next-back, .station-fragen h2, .station-fragen-all, .section-kicker, .lc-tag,
+  .station-eyebrow, .station-go, .resource-lang, .kurzantwort strong, .faq-answer strong,
+  .mobile-menu-kicker, .home-kicker, .ex-hook-label, .ex-sofar-label, .home-end-kicker, .contact-label
+) {
+  font-size: 0.82rem;
+}
+
 /* ---------- Source line under a claim (question pages) ---------- */
 .src-note {
   margin-top: -0.6rem;
@@ -2195,3 +2245,4 @@ mark.hl.is-now { background: #e9c877; color: #14110a; animation: hlpulse 1.1s ea
 .fb-on .resume-pill, .fb-on .journey-chip, .fb-on #scrollHint { display: none !important; }
 html[lang="hi"] :is(.st-btn, .sp-hit, .sp-info, .sp-chips button, .sp-in, .sp-more, .fb, .fb-q) { font-family: "Tiro Devanagari Hindi", var(--sans); }
 .st-langs a:lang(hi), .sp-page:lang(hi) .sp-hit { font-family: "Tiro Devanagari Hindi", var(--sans); }
+.st-langs a:lang(zh), .sp-page:lang(zh) :is(h3, .sp-hit) { font-family: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", var(--sans); }

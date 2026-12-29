@@ -21,7 +21,8 @@
     hi: "का की के है हैं में से को और या एक यह वह क्या पर ने हो था थे",
     da: "den det de en et og eller er var i pa af til med for at der som kan kunne ide om ikke hvad",
     tr: "bir ve veya mi mu midir mudur bu su o da de ile icin var fikri",
-    sv: "den det de en ett och eller ar var i pa av till med for att som kan kunde ide om inte vad finns"
+    sv: "den det de en ett och eller ar var i pa av till med for att som kan kunde ide om inte vad finns",
+    zh: "的 了 吗 呢 吧 啊 是 在 和 与 或 有 没有 什么 为什么 怎么 怎样 如何 谁 可能 可以 能 能够 会 不 也 就 都 这 那 这个 那个 一个 关于 还是 或者 有没有 是不是 会不会 能不能 是否 到底 究竟"
   };
   /* Words that mean the same idea. "*" = only understood when typed, never matched by itself. */
   var IDEAS = {
@@ -34,7 +35,8 @@
     hi: [["कई", "अनेक", "एकाधिक", "दो या"], ["भगवान", "ईश्वर", "सृष्टिकर्ता", "रचयिता", "अल्लाह", "ख़ुदा"], ["संयोग"], ["बिग बैंग", "महाविस्फोट"], ["शुरुआत", "आरंभ", "प्रारंभ"], ["क़ुरआन", "क़ुरान", "कुरान"], ["इबादत", "उपासना", "पूजा"]],
     da: [["flere", "mange", "forskellige", "to eller"], ["gud", "skaber", "allah"], ["tilfældig"], ["big bang"], ["begyndelse", "oprindelse"], ["koran"], ["tilbedelse", "tilbede", "bøn"]],
     tr: [["birden fazla", "birden cok", "bircok", "iki veya", "coklu*", "cok*"], ["tanri", "yaratici", "allah", "ilah"], ["tesaduf", "rastlanti", "sans*"], ["buyuk patlama", "big bang"], ["baslangic", "koken"], ["kuran", "kur’an"], ["ibadet", "dua"]],
-    sv: [["flera", "många", "olika", "två eller"], ["gud", "skapare", "allah"], ["slump", "tillfällighet"], ["big bang"], ["början", "ursprung"], ["koran"], ["tillbedjan", "dyrkan", "bön"]]
+    sv: [["flera", "många", "olika", "två eller"], ["gud", "skapare", "allah"], ["slump", "tillfällighet"], ["big bang"], ["början", "ursprung"], ["koran"], ["tillbedjan", "dyrkan", "bön"]],
+    zh: [["多个", "两位", "多位", "许多*", "几个*", "不止一个*"], ["神", "造物主", "真主", "安拉", "上帝*", "创造者*", "天主*"], ["偶然", "巧合", "随机", "碰巧"], ["大爆炸", "宇宙大爆炸*", "big bang*"], ["开端", "起点", "起源", "本源"], ["古兰经", "可兰经*", "koran*", "quran*"], ["崇拜", "礼拜", "祈祷", "敬拜*"], ["虚无", "无中", "从无到有*", "空无*"], ["恶", "邪恶*"], ["第一因", "第一原因*", "最初原因*"], ["多重宇宙", "平行宇宙*", "多元宇宙*"], ["圣训", "hadith*"], ["尔撒", "耶稣"], ["穆萨", "摩西"], ["易卜拉欣", "亚伯拉罕"], ["dna", "基因*"], ["苦难", "痛苦", "受苦"], ["精细调节", "微调*", "精细调整*"]]
   };
   var ENDINGS = {
     de: /(en|er|es|e|n|s)$/, en: /(es|s)$/, fr: /(es|s|x)$/, es: /(es|os|as|s|o|a)$/, pt: /(es|os|as|s|o|a)$/,
@@ -61,6 +63,37 @@
   function f(s) { return fold(s).t; }
   var WORD = /[\p{L}\p{M}\p{N}]/u;
 
+  /* Chinese is written without spaces between words: cut the question into
+     words first (known words, then the browser's own word list) */
+  var CJK = /[\u3400-\u9fff]/;
+  var zhKnown = null, zhWords = null;
+  function segment(t) {
+    if (!zhKnown) {
+      zhKnown = STOP.zh.split(" ");
+      IDEAS.zh.forEach(function (g) { g.forEach(function (w) { zhKnown.push(w.replace("*", "")); }); });
+      zhKnown = zhKnown.filter(function (w) { return w.length > 1 && CJK.test(w); })
+        .sort(function (a, b) { return b.length - a.length; });
+      if (window.Intl && Intl.Segmenter) zhWords = new Intl.Segmenter("zh", { granularity: "word" });
+    }
+    return t.replace(/[\u3400-\u9fff]+/g, function (run) {
+      var out = [], buf = "", i = 0;
+      function flush() {
+        if (!buf) return;
+        if (zhWords) Array.from(zhWords.segment(buf)).forEach(function (s) { out.push(s.segment); });
+        else out.push(buf);
+        buf = "";
+      }
+      while (i < run.length) {
+        var w = zhKnown.filter(function (k) { return run.substr(i, k.length) === k; })[0];
+        if (w) { flush(); out.push(w); i += w.length; } else buf += run[i++];
+      }
+      flush();
+      return " " + out.join(" ") + " ";
+    }).replace(/\s+/g, " ").trim();
+  }
+  /* 神 (God) is also part of other words, such as 精神 (mind) */
+  var ZH_OTHER = /精神|神经|神圣|神父|神学|神话|神奇|神秘|神情|眼神|神义/;
+
   function stem(w, lang) {
     if (w.length < (lang === "hi" ? 3 : 4)) return w;
     var r = w.replace(ENDINGS[lang] || /$/, "");
@@ -74,7 +107,7 @@
     var ideas = (IDEAS[lang] || []).map(function (g) {
       return g.map(function (w) { var star = /\*$/.test(w); return { w: f(w.replace("*", "")), star: star }; });
     });
-    var groups = [], used = {}, rest = " " + t + " ";
+    var groups = [], used = {}, rest = " " + (lang === "zh" ? segment(t) : t) + " ";
     function addIdea(i, typed) {
       var g = used[i];
       if (!g) {
@@ -94,6 +127,10 @@
     var words = rest.trim().split(/\s+/).filter(Boolean);
     var stop = " " + (STOP[lang] || "") + " ";
     var main = words.filter(function (w) { return stop.indexOf(" " + w + " ") < 0; });
+    if (lang === "zh") { /* a leftover single character says little beside real words */
+      var known = function (w) { return w.length > 1 || !CJK.test(w) || ideas.some(function (g) { return g.some(function (x) { return x.w === w; }); }); };
+      if (main.some(known)) main = main.filter(known);
+    }
     if (!main.length && !groups.length) main = words;
     main.forEach(function (w) {
       var st = stem(w, lang), hit = -1, star = false;
@@ -110,13 +147,22 @@
       if (/(ae|oe|ue)/.test(w)) terms.push({ w: w.replace(/(a|o|u)e/g, "$1"), s: 3 });
       groups.push({ terms: terms });
     });
-    return { groups: groups, phrase: t, english: lang === "en", compounds: /^(de|da|sv|hi)$/.test(lang) };
+    return { groups: groups, phrase: t, english: lang === "en", zh: lang === "zh", compounds: /^(de|da|sv|hi)$/.test(lang) };
   }
 
   /* All matches of one term in folded text, widened to whole words */
   function occurrences(t, term, P) {
     var res = [], i = -1, w = term.w;
     while ((i = t.indexOf(w, i + 1)) >= 0) {
+      if (P.zh) { /* no word borders to look for, except around Latin words (的DNA) */
+        var e = i + w.length;
+        if (!CJK.test(w)) {
+          if (i && /[a-z0-9]/.test(t[i - 1])) continue;
+          while (e < t.length && /[a-z0-9]/.test(t[e])) e++;
+        } else if (w === "神" && ZH_OTHER.test(t.slice(Math.max(0, i - 1), i + 2))) continue;
+        res.push({ a: i, b: e, s: term.s });
+        continue;
+      }
       var start = i === 0 || !WORD.test(t[i - 1]);
       if (!start && (!P.compounds || term.s < 3 || w.length < 4)) continue;
       var a = i, b = i + w.length;
@@ -142,7 +188,7 @@
     var merged = [];
     ranges.forEach(function (r) {
       var l = merged[merged.length - 1];
-      if (l && (r.a < l.b || folded.t.slice(l.b, r.a) === " ")) { l.b = Math.max(l.b, r.b); return; }
+      if (l && (r.a < l.b || (P.zh && r.a === l.b) || folded.t.slice(l.b, r.a) === " ")) { l.b = Math.max(l.b, r.b); return; }
       merged.push({ a: r.a, b: r.b });
     });
     if (P.groups.length > 1 && got === P.groups.length) {
@@ -150,16 +196,18 @@
       firsts[0].forEach(function (x) { firsts[1].forEach(function (y) { near = Math.min(near, Math.abs(x.a - y.a)); }); });
       if (near < 25) score += 4; else if (near < 80) score += 2;
     }
-    if (P.phrase.indexOf(" ") > 0 && folded.t.indexOf(P.phrase) >= 0) score += 4;
+    if ((P.phrase.indexOf(" ") > 0 || (P.zh && P.groups.length > 1)) && folded.t.indexOf(P.phrase) >= 0) score += 4;
     var m = folded.m;
     return {
       full: got === P.groups.length, got: got, score: score,
       ranges: merged.map(function (r) { return { a: m[r.a], b: m[r.b - 1] + 1 }; })
     };
   }
+  /* One Chinese character can be a whole word */
+  function tooShort(q) { return q.length < 2 && !CJK.test(q); }
   function find(pages, q, lang) {
     var P = parse(q, lang);
-    if (!P || P.phrase.length < 2) return { full: [], part: [] };
+    if (!P || tooShort(P.phrase)) return { full: [], part: [] };
     var full = [], part = [];
     pages.forEach(function (p) {
       var hits = [];
@@ -190,7 +238,7 @@
   var lang = (document.documentElement.getAttribute("lang") || "de").slice(0, 2);
   var NAMES = {
     de: "Deutsch", en: "English", es: "Español", pt: "Português", fr: "Français",
-    it: "Italiano", hi: "हिन्दी", da: "Dansk", tr: "Türkçe", sv: "Svenska"
+    it: "Italiano", hi: "हिन्दी", da: "Dansk", tr: "Türkçe", sv: "Svenska", zh: "简体中文"
   };
   if (!NAMES[lang]) return;
 
@@ -206,7 +254,8 @@
     hi: ["खोजें", "कोई शब्द या विषय खोजें …", "उदाहरण के लिए", "{p} पृष्ठों पर {n} अंश", "“{q}” के लिए कुछ नहीं मिला। कोई और शब्द आज़माएँ।", "हिन्दी में नहीं मिला, लेकिन यहाँ है:", "{n} और अंश", "सटीक परिणाम नहीं। मिलते-जुलते अंश:", "बंद करें", "अगला अंश", "पिछला अंश", "1 अंश"],
     da: ["Søg", "Søg efter et ord eller emne …", "For eksempel", "{n} steder på {p} sider", "Intet fundet for “{q}”. Prøv et andet ord.", "Ikke fundet på dansk, men her:", "{n} steder mere", "Intet præcist resultat. Lignende steder:", "Luk", "Næste sted", "Forrige sted", "1 sted"],
     tr: ["Ara", "Bir kelime veya konu ara …", "Örneğin", "{p} sayfada {n} yer", "“{q}” için sonuç yok. Başka bir kelime dene.", "Türkçede bulunamadı, ama burada var:", "{n} yer daha", "Tam eşleşme yok. Benzer yerler:", "Kapat", "Sonraki yer", "Önceki yer", "1 yer"],
-    sv: ["Sök", "Sök efter ett ord eller ämne …", "Till exempel", "{n} ställen på {p} sidor", "Inget hittades för ”{q}”. Prova ett annat ord.", "Hittades inte på svenska, men här:", "{n} ställen till", "Ingen exakt träff. Liknande ställen:", "Stäng", "Nästa ställe", "Föregående ställe", "1 ställe"]
+    sv: ["Sök", "Sök efter ett ord eller ämne …", "Till exempel", "{n} ställen på {p} sidor", "Inget hittades för ”{q}”. Prova ett annat ord.", "Hittades inte på svenska, men här:", "{n} ställen till", "Ingen exakt träff. Liknande ställen:", "Stäng", "Nästa ställe", "Föregående ställe", "1 ställe"],
+    zh: ["搜索", "搜索词语或主题……", "例如", "{p}个页面中的{n}处", "没有找到“{q}”。请换一个词试试。", "中文页面中没有找到，但这里有：", "另外{n}处", "没有完全匹配的结果。相近的内容：", "关闭", "下一处", "上一处", "1处"]
   }[lang];
   var EXAMPLES = {
     de: ["Kaffee", "mehrere Götter", "Urknall", "Zufall"],
@@ -218,7 +267,8 @@
     hi: ["कॉफ़ी", "कई भगवान", "बिग बैंग", "संयोग"],
     da: ["kaffe", "flere guder", "Big Bang", "tilfældighed"],
     tr: ["kahve", "birden fazla tanrı", "Büyük Patlama", "tesadüf"],
-    sv: ["kaffe", "flera gudar", "Big Bang", "slump"]
+    sv: ["kaffe", "flera gudar", "Big Bang", "slump"],
+    zh: ["咖啡", "多个神", "大爆炸", "偶然"]
   }[lang];
 
   var MAG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>';
@@ -295,7 +345,14 @@
 
   function snippet(hit) {
     var t = hit.text, r = hit.ranges, a = 0, b = t.length;
-    if (t.length > 190) {
+    if (CJK.test(t)) { /* no spaces to cut at: start after a punctuation mark if one is near */
+      if (t.length > 100) {
+        a = Math.max(0, r[0].a - 30);
+        var stop = a ? t.slice(a, r[0].a).search(/[，。！？；：]/) : -1;
+        if (stop >= 0) a += stop + 1;
+        b = Math.max(Math.min(t.length, a + 90), r[0].b);
+      }
+    } else if (t.length > 190) {
       a = Math.max(0, r[0].a - 60);
       b = Math.min(t.length, a + 180);
       if (a) a = t.indexOf(" ", a) + 1;
@@ -372,7 +429,7 @@
     clearTimeout(timer);
     clearTimeout(slowTimer);
     selected = -1;
-    if (q.length < 2) { showExamples(); return Promise.resolve(); }
+    if (tooShort(q)) { showExamples(); return Promise.resolve(); }
     return pagesOf(lang).then(function (pages) {
       if (my !== run) return;
       var r = find(pages, q, lang);
@@ -438,7 +495,13 @@
       close(); /* so the panel is not open when the reader comes back */
     }
   });
-  input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(search, 90); });
+  input.addEventListener("input", function (e) {
+    clearTimeout(timer);
+    /* Chinese keyboards show the Latin letters first: wait for the characters */
+    if (lang === "zh" && e.isComposing && /[a-z]$/i.test(input.value)) return;
+    timer = setTimeout(search, 90);
+  });
+  if (lang === "zh") input.addEventListener("compositionend", function () { clearTimeout(timer); timer = setTimeout(search, 90); });
   /* Typing and scrolling in the panel must not turn slides behind it */
   ["wheel", "touchstart", "touchend"].forEach(function (ev) {
     panel.addEventListener(ev, function (e) { e.stopPropagation(); }, { passive: true });
@@ -539,7 +602,7 @@
     var args = new URLSearchParams(hash.slice(1));
     var q = (args.get("q") || "").slice(0, 100), nth = parseInt(args.get("n"), 10) || 1;
     var P = parse(q, lang);
-    if (!P || P.phrase.length < 2) return;
+    if (!P || tooShort(P.phrase)) return;
     var hits = [];
     liveBlocks().forEach(function (el) {
       var r = match(fold(el.textContent), P);

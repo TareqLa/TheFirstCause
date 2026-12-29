@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the search index files used by website/js/search.js.
 
-For each of the 10 languages this reads the HTML pages and writes their
+For each of the 11 languages this reads the HTML pages and writes their
 reading text, unchanged, into one file:
 
     website/search/<lang>.js
@@ -41,12 +41,15 @@ LABELS = {
     "da": ("Station", "Spørgsmål", "Forside", "Ressourcer"),
     "tr": ("Durak", "Soru", "Ana sayfa", "Kaynaklar"),
     "sv": ("Station", "Fråga", "Startsida", "Resurser"),
+    # {n} = station number in Chinese characters
+    "zh": ("第{n}站", "问题", "首页", "资源"),
 }
 NO_INDEX = {"404", "impressum", "datenschutz"}
 OVERVIEW = {"fragen", "questions", "preguntas", "perguntas", "domande",
-            "prashn", "spoergsmaal", "sorular", "fragor"}
+            "prashn", "spoergsmaal", "sorular", "fragor", "wenti"}
 ROMANS = ["", "I", "II", "III", "IV", "V", "VI"]
-STATION = re.compile(r"(?:kapitel|chapter|capitulo|capitolo|chapitre|adhyay|bolum)-(\d)$")
+HAN = "〇一二三四五六"
+STATION = re.compile(r"(?:kapitel|chapter|capitulo|capitolo|chapitre|adhyay|bolum|zhang)-(\d)$")
 
 INLINE = {"span", "a", "b", "strong", "em", "i", "small", "sup", "sub", "br",
           "q", "cite", "u", "abbr", "time", "wbr", "mark"}
@@ -157,7 +160,8 @@ def main():
                 continue
             m = STATION.match(stem)
             if m:
-                label = f"{station} {ROMANS[int(m[1])]}"
+                label = (station.format(n=HAN[int(m[1])]) if "{n}" in station
+                         else f"{station} {ROMANS[int(m[1])]}")
             elif stem == "index":
                 label = home
             elif stem == "signs":

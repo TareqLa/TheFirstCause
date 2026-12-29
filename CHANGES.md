@@ -294,3 +294,23 @@ The only changes to your text so far. You approved each one after the source che
 - **`kapitel-2.html` … `kapitel-6.html`** (changed): 11 links on the words that state a fact; the same 11 in each translation. The wording is unchanged.
 - **`css/style.css`** (changed): `.source-link`.
 - Held back until you decide: NASA eclipses, NASA habitable zone, NASA Earth facts, MacTutor on al-Khwarizmi, Ibn al-Haytham and Ibn Sina.
+
+---
+
+## Chinese edition (`zh/`, Simplified Chinese) (2026-12-29)
+
+The site now has 11 languages. Your texts in the other ten languages are unchanged (checked by script on all 314 pages).
+
+- **`zh/`** (new folder, 31 pages): homepage, 6 stations (`zhang-1.html` … `zhang-6.html`), resources (`ziyuan.html`), question overview (`wenti.html`) and 22 question pages (`wenti-….html`), translated directly from the German pages. Also `zh/llms-full.txt`.
+- **Verses:** Ma Jian, exactly as on quran.com, with a credit line under the verses.
+- **Narrations:** at-Tirmidhi 3540, Muslim 2577 and al-Bukhari 6016 as published in Chinese on hadeethenc.com. Translated by us from sunnah.com and labelled "译自": al-Bukhari 3470, 2444 and 3166 (with "forty years' distance", as you asked; the published Chinese text only says "ten thousand miles"), at-Tirmidhi 3895, Al-Adab al-Mufrad 112, an-Nasa’i 4995, Muslim 2807.
+- **Word for God:** 造物主 (Creator) and 神 (God) in the logical part, 真主 as soon as Islam speaks. A line under the verses explains that 真主 means "Allah".
+- **Typing monkey:** "DI YI YIN" (第一因, "First Cause", in Latin letters), 9 characters, 27 keys: more than 7.6万亿 (7.6 trillion) possibilities, on average more than 2 million years.
+- **`css/style.css`**, **`js/main.js`**, **`js/search.js`** (changed): Chinese fonts from the reader's own device (nothing is loaded from other companies), reading aloud in short pieces, and a search that works without spaces between words. Nothing changes for the other languages.
+- **All other `.html` files** (changed): Chinese in the language button, hidden language links for Google, `?v=20261229b`.
+- **`sitemap.xml`**, **`llms.txt`**, all **`llms-full.txt`**, **`.htaccess`**, **`404.html`** (changed); **`search/zh.js`**, **`img/og/zh/`** (new: search data and 31 share pictures).
+- **`tools/`** (changed): the scripts now know Chinese.
+- **To do for you:**
+  1. Ask a native Chinese speaker, best a Muslim, to read the pages before the upload, above all the religious words and the shahada in station 6.
+  2. Upload the whole `website/` folder with FileZilla, including the hidden `.htaccess`.
+  3. Good to know: the site may load slowly or not at all in mainland China. This has not been tested.

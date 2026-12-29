@@ -1,11 +1,11 @@
 # The First Cause (whygodexists.org)
 
-> A free website in 10 languages that walks through one question step by step: is there a Creator? It starts with five everyday examples and continues as a "journey" in six stations, from "Can something come from nothing?" to the Quran and Islam. Separate question pages give a short, plain answer to one question each (for example "Who created God?", "Is the Quran from God?", "Multiverse?").
+> A free website in 11 languages that walks through one question step by step: is there a Creator? It starts with five everyday examples and continues as a "journey" in six stations, from "Can something come from nothing?" to the Quran and Islam. Separate question pages give a short, plain answer to one question each (for example "Who created God?", "Is the Quran from God?", "Multiverse?").
 
 Notes:
 
 - The journey was originally written in German. All translations were made with AI, as were parts of the German website.
-- Every page exists in all 10 languages; each page links its translations with hreflang. Prefer the page in the user's language.
+- Every page exists in all 11 languages; each page links its translations with hreflang. Prefer the page in the user's language.
 - Each question page starts with a short answer, followed by the full answer.
 - Sitemap with all pages: https://whygodexists.org/sitemap.xml
 
@@ -23,6 +23,7 @@ The complete text of the six stations of the journey in one Markdown file per la
 - [Den Første Årsag — full text (Danish)](https://whygodexists.org/da/llms-full.txt)
 - [İlk Sebep — full text (Turkish)](https://whygodexists.org/tr/llms-full.txt)
 - [Den Första Orsaken — full text (Swedish)](https://whygodexists.org/sv/llms-full.txt)
+- [第一因 — full text (Chinese, Simplified)](https://whygodexists.org/zh/llms-full.txt)
 
 ## German (original) — Deutsch
 
@@ -354,3 +355,37 @@ The complete text of the six stations of the journey in one Markdown file per la
 - [Hur blir man muslim?](https://whygodexists.org/sv/fraga-hur-blir-man-muslim.html)
 - [Har Koranen ändrats?](https://whygodexists.org/sv/fraga-har-koranen-andrats.html)
 - [Användbara resurser — Koranen, sunna & mer](https://whygodexists.org/sv/resurser.html)
+
+## Chinese (Simplified) — 简体中文
+
+- [第一因——有造物主吗？通往万物起源的旅程](https://whygodexists.org/zh/)
+- [第一章——无中能生有吗？](https://whygodexists.org/zh/zhang-1.html)
+- [第二章——宇宙可能是它自己的原因吗？](https://whygodexists.org/zh/zhang-2.html)
+- [第三章——力量、偶然还是造物主？](https://whygodexists.org/zh/zhang-3.html)
+- [第四章——第一因的属性](https://whygodexists.org/zh/zhang-4.html)
+- [第五章——讯息](https://whygodexists.org/zh/zhang-5.html)
+- [新的开始——第六章](https://whygodexists.org/zh/zhang-6.html)
+- [重大的问题，直接的回答——神存在吗？《古兰经》来自真主吗？](https://whygodexists.org/zh/wenti.html)
+- [猴子能偶然写出一本书吗？](https://whygodexists.org/zh/wenti-houzi-daziji.html)
+- [真主需要我们的崇拜吗？——直接的回答](https://whygodexists.org/zh/wenti-zhenzhu-xuyao-chongbai-ma.html)
+- [如果神是良善的，为什么会有恶？](https://whygodexists.org/zh/wenti-weishenme-you-e.html)
+- [DNA可能是偶然产生的吗？](https://whygodexists.org/zh/wenti-dna-ouran.html)
+- [什么是精细调节论证？](https://whygodexists.org/zh/wenti-yuzhou-jingxi-tiaojie.html)
+- [什么是伊斯兰教的五大支柱？](https://whygodexists.org/zh/wenti-yisilanjiao-wuda-zhizhu.html)
+- [有造物主吗？](https://whygodexists.org/zh/wenti-you-zaowuzhu-ma.html)
+- [宇宙是自我创造的，还是永恒存在的？](https://whygodexists.org/zh/wenti-yuzhou-chuangzao-ziji-ma.html)
+- [什么是《古兰经》的挑战？](https://whygodexists.org/zh/wenti-gulanjing-de-tiaozhan.html)
+- [伊斯兰教会剥夺人的自由吗？](https://whygodexists.org/zh/wenti-yisilanjiao-ziyou.html)
+- [一切都只是偶然产生的吗？——直接的回答](https://whygodexists.org/zh/wenti-yiqie-dou-shi-ouran-ma.html)
+- [《古兰经》真的来自真主吗？——直接的回答](https://whygodexists.org/zh/wenti-gulanjing-laizi-zhenzhu-ma.html)
+- [无中能生有吗？——直接的回答](https://whygodexists.org/zh/wenti-wu-zhong-neng-sheng-you-ma.html)
+- [自然力量可能创造了宇宙吗？](https://whygodexists.org/zh/wenti-ziran-liliang-chuangzao-yuzhou-ma.html)
+- [可能有多个神吗？——直接的回答](https://whygodexists.org/zh/wenti-you-duoge-shen-ma.html)
+- [多重宇宙能解释我们为什么存在吗？](https://whygodexists.org/zh/wenti-duochong-yuzhou.html)
+- [量子物理学中的粒子是从虚无中产生的吗？](https://whygodexists.org/zh/wenti-liangzi-wuli-lizi.html)
+- [为什么不可能有无限的原因链条？](https://whygodexists.org/zh/wenti-wuxian-yuanyin-liantiao.html)
+- [大爆炸能证明有造物主吗？](https://whygodexists.org/zh/wenti-dabaozha-zaowuzhu.html)
+- [谁创造了神？——直接的回答](https://whygodexists.org/zh/wenti-shei-chuangzao-le-shen.html)
+- [怎样成为穆斯林？](https://whygodexists.org/zh/wenti-ruhe-chengwei-musilin.html)
+- [《古兰经》被改动过吗？](https://whygodexists.org/zh/wenti-gulanjing-bei-gaibian-ma.html)
+- [有用的资源——《古兰经》、圣行等](https://whygodexists.org/zh/ziyuan.html)
