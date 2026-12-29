@@ -4,11 +4,11 @@
   "rel": "index.html",
   "lang": "de",
   "brand": "Die Erste Ursache",
-  "title": "Gibt es einen Schöpfer?",
+  "title": "✦ Die Erste Ursache · Die Reise zum Anfang von allem",
   "kicker": "",
-  "sub": "Fünf Beispiele, Schritt für Schritt. Am Ende ergibt sich ein klares Bild.",
+  "sub": "Gibt es einen Schöpfer?",
   "img": "img/og/de/index.jpg",
-  "alt": "Die Erste Ursache — Gibt es einen Schöpfer?"
+  "alt": "Die Erste Ursache — ✦ Die Erste Ursache · Die Reise zum Anfang von allem"
  },
  {
   "url": "https://whygodexists.org/frage-affe-schreibmaschine.html",
@@ -20,6 +20,17 @@
   "sub": "",
   "img": "img/og/de/frage-affe-schreibmaschine.jpg",
   "alt": "Die Erste Ursache — Könnte ein Affe zufällig ein Buch schreiben?"
+ },
+ {
+  "url": "https://whygodexists.org/frage-warum-gibt-es-das-boese.html",
+  "rel": "frage-warum-gibt-es-das-boese.html",
+  "lang": "de",
+  "brand": "Die Erste Ursache",
+  "title": "Wenn Gott gut ist, warum gibt es dann das Böse?",
+  "kicker": "",
+  "sub": "",
+  "img": "img/og/de/frage-warum-gibt-es-das-boese.jpg",
+  "alt": "Die Erste Ursache — Wenn Gott gut ist, warum gibt es dann das Böse?"
  },
  {
   "url": "https://whygodexists.org/frage-braucht-gott-unsere-anbetung.html",
@@ -334,11 +345,11 @@
   "rel": "en/index.html",
   "lang": "en",
   "brand": "The First Cause",
-  "title": "Is there a Creator?",
+  "title": "✦ The First Cause · The Journey to the Beginning of Everything",
   "kicker": "",
-  "sub": "Five examples, step by step. In the end, a clear picture emerges.",
+  "sub": "Is there a Creator?",
   "img": "img/og/en/index.jpg",
-  "alt": "The First Cause — Is there a Creator?"
+  "alt": "The First Cause — ✦ The First Cause · The Journey to the Beginning of Everything"
  },
  {
   "url": "https://whygodexists.org/en/chapter-1.html",
@@ -493,6 +504,17 @@
   "sub": "",
   "img": "img/og/en/question-does-god-need-our-worship.jpg",
   "alt": "The First Cause — Does God need our worship?"
+ },
+ {
+  "url": "https://whygodexists.org/en/question-if-god-is-good-why-is-there-evil.html",
+  "rel": "en/question-if-god-is-good-why-is-there-evil.html",
+  "lang": "en",
+  "brand": "The First Cause",
+  "title": "If God is good, why is there evil?",
+  "kicker": "",
+  "sub": "",
+  "img": "img/og/en/question-if-god-is-good-why-is-there-evil.jpg",
+  "alt": "The First Cause — If God is good, why is there evil?"
  },
  {
   "url": "https://whygodexists.org/en/question-does-islam-take-away-freedom.html",
@@ -675,11 +697,11 @@
   "rel": "es/index.html",
   "lang": "es",
   "brand": "La Primera Causa",
-  "title": "¿Existe un Creador?",
+  "title": "✦ La Primera Causa · El viaje al origen de todo",
   "kicker": "",
-  "sub": "Cinco ejemplos, paso a paso. Al final surge una imagen clara.",
+  "sub": "¿Existe un Creador?",
   "img": "img/og/es/index.jpg",
-  "alt": "La Primera Causa — ¿Existe un Creador?"
+  "alt": "La Primera Causa — ✦ La Primera Causa · El viaje al origen de todo"
  },
  {
   "url": "https://whygodexists.org/es/capitulo-1.html",
@@ -902,6 +924,17 @@
   "alt": "La Primera Causa — ¿Explica un multiverso por qué existimos?"
  },
  {
+  "url": "https://whygodexists.org/es/pregunta-por-que-existe-el-mal.html",
+  "rel": "es/pregunta-por-que-existe-el-mal.html",
+  "lang": "es",
+  "brand": "La Primera Causa",
+  "title": "Si Dios es bueno, ¿por qué existe el mal?",
+  "kicker": "",
+  "sub": "",
+  "img": "img/og/es/pregunta-por-que-existe-el-mal.jpg",
+  "alt": "La Primera Causa — Si Dios es bueno, ¿por qué existe el mal?"
+ },
+ {
   "url": "https://whygodexists.org/es/pregunta-necesita-dios-nuestra-adoracion.html",
   "rel": "es/pregunta-necesita-dios-nuestra-adoracion.html",
   "lang": "es",
@@ -1005,11 +1038,11 @@
   "rel": "pt/index.html",
   "lang": "pt",
   "brand": "A Primeira Causa",
-  "title": "Existe um Criador?",
+  "title": "✦ A Primeira Causa · A viagem ao início de tudo",
   "kicker": "",
-  "sub": "Cinco exemplos, passo a passo. No fim, surge um quadro claro.",
+  "sub": "Existe um Criador?",
   "img": "img/og/pt/index.jpg",
-  "alt": "A Primeira Causa — Existe um Criador?"
+  "alt": "A Primeira Causa — ✦ A Primeira Causa · A viagem ao início de tudo"
  },
  {
   "url": "https://whygodexists.org/pt/capitulo-1.html",
@@ -1131,6 +1164,17 @@
   "sub": "",
   "img": "img/og/pt/pergunta-desafio-do-alcorao.jpg",
   "alt": "A Primeira Causa — Qual é o desafio do Alcorão?"
+ },
+ {
+  "url": "https://whygodexists.org/pt/pergunta-por-que-existe-o-mal.html",
+  "rel": "pt/pergunta-por-que-existe-o-mal.html",
+  "lang": "pt",
+  "brand": "A Primeira Causa",
+  "title": "Se Deus é bom, por que existe o mal?",
+  "kicker": "",
+  "sub": "",
+  "img": "img/og/pt/pergunta-por-que-existe-o-mal.jpg",
+  "alt": "A Primeira Causa — Se Deus é bom, por que existe o mal?"
  },
  {
   "url": "https://whygodexists.org/pt/pergunta-deus-precisa-da-nossa-adoracao.html",
@@ -1335,11 +1379,11 @@
   "rel": "fr/index.html",
   "lang": "fr",
   "brand": "La Cause Première",
-  "title": "Existe-t-il un Créateur ?",
+  "title": "✦ La Cause Première · Le voyage vers le commencement de tout",
   "kicker": "",
-  "sub": "Cinq exemples, pas à pas. À la fin, une image claire se dessine.",
+  "sub": "Existe-t-il un Créateur ?",
   "img": "img/og/fr/index.jpg",
-  "alt": "La Cause Première — Existe-t-il un Créateur ?"
+  "alt": "La Cause Première — ✦ La Cause Première · Le voyage vers le commencement de tout"
  },
  {
   "url": "https://whygodexists.org/fr/chapitre-1.html",
@@ -1472,6 +1516,17 @@
   "sub": "",
   "img": "img/og/fr/question-defi-du-coran.jpg",
   "alt": "La Cause Première — Quel est le défi du Coran ?"
+ },
+ {
+  "url": "https://whygodexists.org/fr/question-pourquoi-le-mal-existe-t-il.html",
+  "rel": "fr/question-pourquoi-le-mal-existe-t-il.html",
+  "lang": "fr",
+  "brand": "La Cause Première",
+  "title": "Si Dieu est bon, pourquoi le mal existe-t-il ?",
+  "kicker": "",
+  "sub": "",
+  "img": "img/og/fr/question-pourquoi-le-mal-existe-t-il.jpg",
+  "alt": "La Cause Première — Si Dieu est bon, pourquoi le mal existe-t-il ?"
  },
  {
   "url": "https://whygodexists.org/fr/question-dieu-a-t-il-besoin-de-notre-adoration.html",
@@ -1665,11 +1720,11 @@
   "rel": "it/index.html",
   "lang": "it",
   "brand": "La Causa Prima",
-  "title": "Esiste un Creatore?",
+  "title": "✦ La Causa Prima · Il viaggio verso l'inizio di tutto",
   "kicker": "",
-  "sub": "Cinque esempi, passo dopo passo. Alla fine emerge un quadro chiaro.",
+  "sub": "Esiste un Creatore?",
   "img": "img/og/it/index.jpg",
-  "alt": "La Causa Prima — Esiste un Creatore?"
+  "alt": "La Causa Prima — ✦ La Causa Prima · Il viaggio verso l'inizio di tutto"
  },
  {
   "url": "https://whygodexists.org/it/capitolo-1.html",
@@ -1791,6 +1846,17 @@
   "sub": "",
   "img": "img/og/it/domanda-come-diventare-musulmano.jpg",
   "alt": "La Causa Prima — Come si diventa musulmani?"
+ },
+ {
+  "url": "https://whygodexists.org/it/domanda-perche-esiste-il-male.html",
+  "rel": "it/domanda-perche-esiste-il-male.html",
+  "lang": "it",
+  "brand": "La Causa Prima",
+  "title": "Se Dio è buono, perché esiste il male?",
+  "kicker": "",
+  "sub": "",
+  "img": "img/og/it/domanda-perche-esiste-il-male.jpg",
+  "alt": "La Causa Prima — Se Dio è buono, perché esiste il male?"
  },
  {
   "url": "https://whygodexists.org/it/domanda-dio-ha-bisogno-della-nostra-adorazione.html",
@@ -1995,11 +2061,11 @@
   "rel": "hi/index.html",
   "lang": "hi",
   "brand": "प्रथम कारण",
-  "title": "क्या कोई सृष्टिकर्ता है?",
+  "title": "✦ प्रथम कारण · हर चीज़ की शुरुआत की ओर यात्रा",
   "kicker": "",
-  "sub": "पाँच उदाहरण, एक-एक कदम। अंत में एक स्पष्ट तस्वीर सामने आती है।",
+  "sub": "क्या कोई सृष्टिकर्ता है?",
   "img": "img/og/hi/index.jpg",
-  "alt": "प्रथम कारण — क्या कोई सृष्टिकर्ता है?"
+  "alt": "प्रथम कारण — ✦ प्रथम कारण · हर चीज़ की शुरुआत की ओर यात्रा"
  },
  {
   "url": "https://whygodexists.org/hi/adhyay-1.html",
@@ -2110,6 +2176,17 @@
   "sub": "",
   "img": "img/og/hi/prashn-karanon-ki-anant-shrinkhala.jpg",
   "alt": "प्रथम कारण — कारणों की अनंत शृंखला क्यों नहीं हो सकती?"
+ },
+ {
+  "url": "https://whygodexists.org/hi/prashn-burai-kyon-hai.html",
+  "rel": "hi/prashn-burai-kyon-hai.html",
+  "lang": "hi",
+  "brand": "प्रथम कारण",
+  "title": "अगर ईश्वर भला है, तो बुराई क्यों है?",
+  "kicker": "",
+  "sub": "",
+  "img": "img/og/hi/prashn-burai-kyon-hai.jpg",
+  "alt": "प्रथम कारण — अगर ईश्वर भला है, तो बुराई क्यों है?"
  },
  {
   "url": "https://whygodexists.org/hi/prashn-kya-bhagwan-ko-hamari-ibadat-ki-zaroorat-hai.html",
@@ -2325,11 +2402,11 @@
   "rel": "da/index.html",
   "lang": "da",
   "brand": "Den Første Årsag",
-  "title": "Findes der en Skaber?",
+  "title": "✦ Den Første Årsag · Rejsen til begyndelsen af alt",
   "kicker": "",
-  "sub": "Fem eksempler, trin for trin. Til sidst tegner der sig et klart billede.",
+  "sub": "Findes der en Skaber?",
   "img": "img/og/da/index.jpg",
-  "alt": "Den Første Årsag — Findes der en Skaber?"
+  "alt": "Den Første Årsag — ✦ Den Første Årsag · Rejsen til begyndelsen af alt"
  },
  {
   "url": "https://whygodexists.org/da/kapitel-1.html",
@@ -2497,6 +2574,17 @@
   "alt": "Den Første Årsag — Hvad er finjusteringsargumentet?"
  },
  {
+  "url": "https://whygodexists.org/da/spoergsmaal-hvorfor-findes-det-onde.html",
+  "rel": "da/spoergsmaal-hvorfor-findes-det-onde.html",
+  "lang": "da",
+  "brand": "Den Første Årsag",
+  "title": "Hvis Gud er god, hvorfor findes det onde så?",
+  "kicker": "",
+  "sub": "",
+  "img": "img/og/da/spoergsmaal-hvorfor-findes-det-onde.jpg",
+  "alt": "Den Første Årsag — Hvis Gud er god, hvorfor findes det onde så?"
+ },
+ {
   "url": "https://whygodexists.org/da/spoergsmaal-har-gud-brug-for-vores-tilbedelse.html",
   "rel": "da/spoergsmaal-har-gud-brug-for-vores-tilbedelse.html",
   "lang": "da",
@@ -2655,11 +2743,11 @@
   "rel": "tr/index.html",
   "lang": "tr",
   "brand": "İlk Sebep",
-  "title": "Bir Yaratıcı var mı?",
+  "title": "✦ İlk Sebep · Her şeyin başlangıcına yolculuk",
   "kicker": "",
-  "sub": "Beş örnek, adım adım. Sonunda net bir tablo ortaya çıkıyor.",
+  "sub": "Bir Yaratıcı var mı?",
   "img": "img/og/tr/index.jpg",
-  "alt": "İlk Sebep — Bir Yaratıcı var mı?"
+  "alt": "İlk Sebep — ✦ İlk Sebep · Her şeyin başlangıcına yolculuk"
  },
  {
   "url": "https://whygodexists.org/tr/soru-maymun-daktilo.html",
@@ -2671,6 +2759,17 @@
   "sub": "",
   "img": "img/og/tr/soru-maymun-daktilo.jpg",
   "alt": "İlk Sebep — Bir maymun tesadüfen bir kitap yazabilir mi?"
+ },
+ {
+  "url": "https://whygodexists.org/tr/soru-kotuluk-neden-var.html",
+  "rel": "tr/soru-kotuluk-neden-var.html",
+  "lang": "tr",
+  "brand": "İlk Sebep",
+  "title": "Tanrı iyiyse neden kötülük var?",
+  "kicker": "",
+  "sub": "",
+  "img": "img/og/tr/soru-kotuluk-neden-var.jpg",
+  "alt": "İlk Sebep — Tanrı iyiyse neden kötülük var?"
  },
  {
   "url": "https://whygodexists.org/tr/soru-tanrinin-ibadetimize-ihtiyaci-var-mi.html",
@@ -2985,11 +3084,11 @@
   "rel": "sv/index.html",
   "lang": "sv",
   "brand": "Den Första Orsaken",
-  "title": "Finns det en Skapare?",
+  "title": "✦ Den Första Orsaken · Resan till början av allt",
   "kicker": "",
-  "sub": "Fem exempel, steg för steg. I slutet framträder en tydlig bild.",
+  "sub": "Finns det en Skapare?",
   "img": "img/og/sv/index.jpg",
-  "alt": "Den Första Orsaken — Finns det en Skapare?"
+  "alt": "Den Första Orsaken — ✦ Den Första Orsaken · Resan till början av allt"
  },
  {
   "url": "https://whygodexists.org/sv/fraga-apa-skrivmaskin.html",
@@ -3001,6 +3100,17 @@
   "sub": "",
   "img": "img/og/sv/fraga-apa-skrivmaskin.jpg",
   "alt": "Den Första Orsaken — Kan en apa skriva en bok av en slump?"
+ },
+ {
+  "url": "https://whygodexists.org/sv/fraga-varfor-finns-ondskan.html",
+  "rel": "sv/fraga-varfor-finns-ondskan.html",
+  "lang": "sv",
+  "brand": "Den Första Orsaken",
+  "title": "Om Gud är god, varför finns då ondskan?",
+  "kicker": "",
+  "sub": "",
+  "img": "img/og/sv/fraga-varfor-finns-ondskan.jpg",
+  "alt": "Den Första Orsaken — Om Gud är god, varför finns då ondskan?"
  },
  {
   "url": "https://whygodexists.org/sv/fraga-behover-gud-var-dyrkan.html",

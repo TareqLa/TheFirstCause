@@ -37,6 +37,7 @@ The complete text of the six stations of the journey in one Markdown file per la
 - [Große Fragen, direkte Antworten — Gibt es Gott? Ist der Koran von Gott?](https://whygodexists.org/fragen.html): Du suchst die Antwort auf eine einzige Frage? Wer hat Gott erschaffen? Ist alles Zufall? Ist der Koran von Gott? Hier findest du die großen Fragen der Reise — jede Antwort aus der Reise.
 - [Könnte ein Affe zufällig ein Buch schreiben?](https://whygodexists.org/frage-affe-schreibmaschine.html): Selbstverständlich nicht. Schon für „IM ANFANG“ gibt es über 7,6 Billionen Möglichkeiten. Ein ganzes Buch braucht einen intelligenten Urheber.
 - [Braucht Gott unsere Anbetung? — Direkte Antwort](https://whygodexists.org/frage-braucht-gott-unsere-anbetung.html): Braucht Gott unsere Anbetung? Nein — Ihn anzubeten nützt nicht Ihm, sondern dem Menschen. Warum wir unseren Schöpfer anbeten müssen, mit den Überlieferungen des Propheten ﷺ von sunnah.com.
+- [Wenn Gott gut ist, warum gibt es dann das Böse?](https://whygodexists.org/frage-warum-gibt-es-das-boese.html): Weil dieses Leben eine Prüfung ist und nicht das Paradies. Gott lässt das Böse zu, aber Er heißt es nicht gut. Die Antwort auf das Problem des Bösen, mit Koranversen und Überlieferungen des Propheten ﷺ.
 - [Kann DNA durch Zufall entstanden sein?](https://whygodexists.org/frage-dna-zufall.html): Nein. Deine DNA enthält über 3,2 Milliarden Buchstaben kodierter Information, so viel wie 1000 Bücher. Information stammt immer von einem Urheber.
 - [Was ist das Feinabstimmungs-Argument?](https://whygodexists.org/frage-feinabstimmung-universum.html): Hunderte Bedingungen, von der Schwerkraft bis zum Abstand der Erde zur Sonne, mussten genau stimmen. Zufall kann das nicht erklären.
 - [Was sind die fünf Säulen des Islams?](https://whygodexists.org/frage-fuenf-saeulen-des-islams.html): Das Glaubensbekenntnis, die fünf täglichen Gebete, die Zakat, das Fasten im Ramadan und die Pilgerfahrt nach Mekka.
@@ -70,6 +71,7 @@ The complete text of the six stations of the journey in one Markdown file per la
 - [Big Questions, Direct Answers — Is there a God? Is the Quran from God?](https://whygodexists.org/en/questions.html): Looking for the answer to a single question? Who created God? Is everything chance? Is the Quran from God? Does God need our worship? Here you find the big questions of the journey — each answer from the journey.
 - [Could a monkey write a book by chance?](https://whygodexists.org/en/question-monkey-typewriter.html): Of course not. For just “THE FIRST” there are over 7.6 trillion possibilities. A whole book needs an intelligent author.
 - [Does God need our worship? — Direct Answer](https://whygodexists.org/en/question-does-god-need-our-worship.html): Does God need our worship? No — worshiping Him does not benefit Him, but the human. Why we need to worship our Creator, with the narrations of the Prophet ﷺ word for word from sunnah.com.
+- [If God is good, why is there evil?](https://whygodexists.org/en/question-if-god-is-good-why-is-there-evil.html): Because this life is a test and not Paradise. God allows evil, but He does not approve of it. The answer to the problem of evil, with verses of the Quran and narrations of the Prophet ﷺ.
 - [Could DNA have formed by chance?](https://whygodexists.org/en/question-dna-by-chance.html): No. Your DNA holds over 3.2 billion letters of coded information, as much as 1,000 books. Information always comes from an author.
 - [What is the fine-tuning argument?](https://whygodexists.org/en/question-fine-tuning-argument.html): Hundreds of conditions, from gravity to the distance of the Earth from the sun, had to be exactly right. Chance cannot explain that.
 - [What are the five pillars of Islam?](https://whygodexists.org/en/question-five-pillars-of-islam.html): The declaration of faith, the five daily prayers, Zakat, fasting in Ramadan and the pilgrimage to Mecca.
@@ -104,6 +106,7 @@ The complete text of the six stations of the journey in one Markdown file per la
 - [Grandes preguntas, respuestas directas — ¿Existe Dios? ¿Es el Corán de Dios?](https://whygodexists.org/es/preguntas.html)
 - [¿Podría un mono escribir un libro por azar?](https://whygodexists.org/es/pregunta-mono-maquina-de-escribir.html)
 - [¿Necesita Dios nuestra adoración? — Respuesta directa](https://whygodexists.org/es/pregunta-necesita-dios-nuestra-adoracion.html)
+- [Si Dios es bueno, ¿por qué existe el mal?](https://whygodexists.org/es/pregunta-por-que-existe-el-mal.html)
 - [¿Pudo el ADN surgir por azar?](https://whygodexists.org/es/pregunta-adn-por-azar.html)
 - [¿Qué es el argumento del ajuste fino?](https://whygodexists.org/es/pregunta-argumento-del-ajuste-fino.html)
 - [¿Cuáles son los cinco pilares del islam?](https://whygodexists.org/es/pregunta-cinco-pilares-del-islam.html)
@@ -137,6 +140,7 @@ The complete text of the six stations of the journey in one Markdown file per la
 - [Grandes perguntas, respostas diretas — Deus existe? O Alcorão é de Deus?](https://whygodexists.org/pt/perguntas.html)
 - [Um macaco poderia escrever um livro por acaso?](https://whygodexists.org/pt/pergunta-macaco-maquina-de-escrever.html)
 - [Deus precisa da nossa adoração? — Resposta direta](https://whygodexists.org/pt/pergunta-deus-precisa-da-nossa-adoracao.html)
+- [Se Deus é bom, por que existe o mal?](https://whygodexists.org/pt/pergunta-por-que-existe-o-mal.html)
 - [O DNA poderia ter surgido por acaso?](https://whygodexists.org/pt/pergunta-dna-por-acaso.html)
 - [O que é o argumento do ajuste fino?](https://whygodexists.org/pt/pergunta-argumento-do-ajuste-fino.html)
 - [Quais são os cinco pilares do Islã?](https://whygodexists.org/pt/pergunta-cinco-pilares-do-isla.html)
@@ -170,6 +174,7 @@ The complete text of the six stations of the journey in one Markdown file per la
 - [Grandes questions, réponses directes — Dieu existe-t-il ? Le Coran vient-il de Dieu ?](https://whygodexists.org/fr/questions.html)
 - [Un singe pourrait-il écrire un livre par hasard ?](https://whygodexists.org/fr/question-singe-machine-a-ecrire.html)
 - [Dieu a-t-il besoin de notre adoration ? — Réponse directe](https://whygodexists.org/fr/question-dieu-a-t-il-besoin-de-notre-adoration.html)
+- [Si Dieu est bon, pourquoi le mal existe-t-il ?](https://whygodexists.org/fr/question-pourquoi-le-mal-existe-t-il.html)
 - [L'ADN a-t-il pu apparaître par hasard ?](https://whygodexists.org/fr/question-adn-par-hasard.html)
 - [Qu'est-ce que l'argument du réglage fin ?](https://whygodexists.org/fr/question-argument-du-reglage-fin.html)
 - [Quels sont les cinq piliers de l'islam ?](https://whygodexists.org/fr/question-cinq-piliers-de-lislam.html)
@@ -203,6 +208,7 @@ The complete text of the six stations of the journey in one Markdown file per la
 - [Grandi domande, risposte dirette — Dio esiste? Il Corano viene da Dio?](https://whygodexists.org/it/domande.html)
 - [Una scimmia potrebbe scrivere un libro per caso?](https://whygodexists.org/it/domanda-scimmia-macchina-da-scrivere.html)
 - [Dio ha bisogno della nostra adorazione? — Risposta diretta](https://whygodexists.org/it/domanda-dio-ha-bisogno-della-nostra-adorazione.html)
+- [Se Dio è buono, perché esiste il male?](https://whygodexists.org/it/domanda-perche-esiste-il-male.html)
 - [Il DNA potrebbe essere nato per caso?](https://whygodexists.org/it/domanda-dna-per-caso.html)
 - [Che cos'è l'argomento della regolazione fine?](https://whygodexists.org/it/domanda-argomento-della-regolazione-fine.html)
 - [Quali sono i cinque pilastri dell'Islam?](https://whygodexists.org/it/domanda-cinque-pilastri-dellislam.html)
@@ -236,6 +242,7 @@ The complete text of the six stations of the journey in one Markdown file per la
 - [बड़े प्रश्न, सीधे उत्तर — क्या ईश्वर मौजूद हैं? क्या क़ुरआन ईश्वर की ओर से है?](https://whygodexists.org/hi/prashn.html)
 - [क्या कोई बंदर संयोग से एक किताब लिख सकता है?](https://whygodexists.org/hi/prashn-bandar-aur-typewriter.html)
 - [क्या ईश्वर को हमारी इबादत की ज़रूरत है? — सीधा उत्तर](https://whygodexists.org/hi/prashn-kya-bhagwan-ko-hamari-ibadat-ki-zaroorat-hai.html)
+- [अगर ईश्वर भला है, तो बुराई क्यों है?](https://whygodexists.org/hi/prashn-burai-kyon-hai.html)
 - [क्या डीएनए संयोग से बन सकता था?](https://whygodexists.org/hi/prashn-kya-dna-sanyog-se-bana.html)
 - [सूक्ष्म संतुलन का तर्क क्या है?](https://whygodexists.org/hi/prashn-sukshm-santulan-ka-tark.html)
 - [इस्लाम के पाँच स्तंभ क्या हैं?](https://whygodexists.org/hi/prashn-islam-ke-paanch-stambh.html)
@@ -269,6 +276,7 @@ The complete text of the six stations of the journey in one Markdown file per la
 - [Store spørgsmål, direkte svar — Findes Gud? Er Koranen fra Gud?](https://whygodexists.org/da/spoergsmaal.html)
 - [Kunne en abe tilfældigt skrive en bog?](https://whygodexists.org/da/spoergsmaal-abe-skrivemaskine.html)
 - [Har Gud brug for vores tilbedelse? — Direkte svar](https://whygodexists.org/da/spoergsmaal-har-gud-brug-for-vores-tilbedelse.html)
+- [Hvis Gud er god, hvorfor findes det onde så?](https://whygodexists.org/da/spoergsmaal-hvorfor-findes-det-onde.html)
 - [Kan DNA være opstået ved en tilfældighed?](https://whygodexists.org/da/spoergsmaal-dna-ved-tilfaeldighed.html)
 - [Hvad er finjusteringsargumentet?](https://whygodexists.org/da/spoergsmaal-finjustering-af-universet.html)
 - [Hvad er islams fem søjler?](https://whygodexists.org/da/spoergsmaal-islams-fem-soejler.html)
@@ -302,6 +310,7 @@ The complete text of the six stations of the journey in one Markdown file per la
 - [Büyük sorular, doğrudan cevaplar — Tanrı var mı? Kur’an Tanrı’dan mı?](https://whygodexists.org/tr/sorular.html)
 - [Bir maymun tesadüfen bir kitap yazabilir mi?](https://whygodexists.org/tr/soru-maymun-daktilo.html)
 - [Tanrı’nın ibadetimize ihtiyacı var mı? — Doğrudan cevap](https://whygodexists.org/tr/soru-tanrinin-ibadetimize-ihtiyaci-var-mi.html)
+- [Tanrı iyiyse neden kötülük var?](https://whygodexists.org/tr/soru-kotuluk-neden-var.html)
 - [DNA tesadüfen oluşmuş olabilir mi?](https://whygodexists.org/tr/soru-dna-tesadufen-mi-olustu.html)
 - [İnce ayar argümanı nedir?](https://whygodexists.org/tr/soru-ince-ayar-argumani.html)
 - [İslam’ın beş şartı nedir?](https://whygodexists.org/tr/soru-islamin-bes-sarti.html)
@@ -335,6 +344,7 @@ The complete text of the six stations of the journey in one Markdown file per la
 - [Stora frågor, direkta svar — Finns Gud? Är Koranen från Gud?](https://whygodexists.org/sv/fragor.html)
 - [Kan en apa skriva en bok av en slump?](https://whygodexists.org/sv/fraga-apa-skrivmaskin.html)
 - [Behöver Gud vår dyrkan? — Direkt svar](https://whygodexists.org/sv/fraga-behover-gud-var-dyrkan.html)
+- [Om Gud är god, varför finns då ondskan?](https://whygodexists.org/sv/fraga-varfor-finns-ondskan.html)
 - [Kan DNA ha uppstått av en slump?](https://whygodexists.org/sv/fraga-dna-av-en-slump.html)
 - [Vad är finjusteringsargumentet?](https://whygodexists.org/sv/fraga-finjusteringsargumentet.html)
 - [Vilka är islams fem pelare?](https://whygodexists.org/sv/fraga-islams-fem-pelare.html)

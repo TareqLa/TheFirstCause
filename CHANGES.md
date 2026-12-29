@@ -297,6 +297,17 @@ The only changes to your text so far. You approved each one after the source che
 
 ---
 
+## New question page: If God is good, why is there evil? (2026-12-29, all 10 languages)
+
+- **`en/question-if-god-is-good-why-is-there-evil.html`** (new): the answer to the problem of evil, about 11 minutes, with 16 Quran passages (The Clear Quran) and 10 narrations (Sahih al-Bukhari, Sahih Muslim, at-Tirmidhi, an-Nasa’i, Al-Adab al-Mufrad).
+- **`frage-warum-gibt-es-das-boese.html`** (new): the same answer in German. Verses: Bubenheim/Elyas, as on quran.com. Muslim 2577 and al-Bukhari 3166 as published on hadeethenc.com; the other quoted narrations are translated from sunnah.com and labelled "Übersetzt aus".
+- **Eight more languages** (new): `es/pregunta-por-que-existe-el-mal.html`, `pt/pergunta-por-que-existe-o-mal.html`, `fr/question-pourquoi-le-mal-existe-t-il.html`, `it/domanda-perche-esiste-il-male.html`, `hi/prashn-burai-kyon-hai.html`, `da/spoergsmaal-hvorfor-findes-det-onde.html`, `tr/soru-kotuluk-neden-var.html`, `sv/fraga-varfor-finns-ondskan.html`, translated from the German page. Verses use each language's existing Quran translation (Hindi and French in the corrected edition on quran.com). Narrations: hadeethenc.com where published, otherwise translated from sunnah.com and labelled. Each language also has a new entry in its question overview, search, sitemap and llms.txt, and a share picture. All ten pages link to each other.
+- **`en/questions.html`**, **`fragen.html`** (changed): new entry under "Beyond the journey" / "Über die Reise hinaus". **`sitemap.xml`**, **`llms.txt`** (changed): new pages added. **`img/og/en/`**, **`img/og/de/`**: share pictures. **`search/en.js`**, **`search/de.js`** (rebuilt).
+- **All `.html` files except `404.html`** (changed): `?v=20261229a`; the hidden structured data now has the right "last changed" dates (111 pages) and word counts (station pages).
+- **To do for you:** upload the whole `website/` folder with FileZilla.
+
+---
+
 ## Chinese edition (`zh/`, Simplified Chinese) (2026-12-29)
 
 The site now has 11 languages. Your texts in the other ten languages are unchanged (checked by script on all 314 pages).
